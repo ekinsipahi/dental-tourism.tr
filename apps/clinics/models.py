@@ -104,6 +104,10 @@ class Clinic(TranslatableModel):
     district = models.CharField(max_length=100, blank=True)
     neighborhood = models.CharField(max_length=100, blank=True)
     address = models.CharField(max_length=300)
+    street_address = models.CharField(
+        max_length=200, blank=True,
+        help_text="Yapılandırılmış veri (schema.org streetAddress) için sokak adresi — Google İşletme Profilindeki "
+                  "yazımla birebir aynı. Boşsa 'address' kullanılır; sayfada görünen adres bundan etkilenmez.")
     postal_code = models.CharField(max_length=10, blank=True)
     latitude = models.DecimalField(max_digits=9, decimal_places=6, null=True, blank=True)
     longitude = models.DecimalField(max_digits=9, decimal_places=6, null=True, blank=True)

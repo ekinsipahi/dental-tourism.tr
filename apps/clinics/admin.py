@@ -175,7 +175,7 @@ class ClinicAdmin(OwnerScopedMixin, TranslatableAdmin):
                                ("logo", "logo_url", "logo_preview"), ("cover_image", "cover_image_url", "cover_preview")]}),
         ("İçerik (kaynak dil)", {"fields": ["source_language", "auto_translate", "tagline", "short_description",
                                             "description", "faq", "meta_title", "meta_description", "translation_matrix"]}),
-        ("Konum", {"fields": ["city", "district", "neighborhood", "address", "postal_code", "latitude",
+        ("Konum", {"fields": ["city", "district", "neighborhood", "address", "street_address", "postal_code", "latitude",
                               "longitude", "maps_url", "maps_embed_url"]}),
         ("İletişim & profiller", {"fields": ["phone", "whatsapp", "email", "website", "google_business_url",
                                             "google_review_url", "instagram", "youtube_url", "facebook_url"],

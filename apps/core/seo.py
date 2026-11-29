@@ -4,6 +4,7 @@ SEO yardımcıları — her view bir `Seo` nesnesi üretir, base.html bunu rende
 İçerir: title, meta description, canonical, hreflang alternates (+x-default),
 robots, Open Graph / Twitter, JSON-LD schema listesi, breadcrumb.
 """
+import re
 import json
 from dataclasses import dataclass, field
 
@@ -173,6 +174,11 @@ def clinic_schema(clinic, loc=None, url=None, with_reviews=False):
                 lambda: _clinic_schema(clinic, loc, url, with_reviews), model=type(clinic))
 
 
+def _e164(phone):
+    """'+90 505 577 18 83' → '+905055771883' (şemada boşluksuz; sayfada görünen numara değişmez)."""
+    return re.sub(r"[^\d+]", "", phone or "") or None
+
+
 def _clinic_schema(clinic, loc, url, with_reviews):
     data = {
         "@context": "https://schema.org",
@@ -181,19 +187,21 @@ def _clinic_schema(clinic, loc, url, with_reviews):
         "name": clinic.name,
         "description": loc.short_description or loc.tagline,
         "url": absolute(url or clinic.get_absolute_url()),
-        "telephone": clinic.phone,
+        # Kimlik alanları Google İşletme Profili ile aynı biçimde verilir (kardeş sitelerle de aynı): telefon E.164,
+        # sokak adresi profildeki yazım (street_address), ilçe = addressLocality, il = addressRegion, kapanış 00:00.
+        "telephone": _e164(clinic.phone),
         "email": clinic.email or None,
         "priceRange": clinic.price_range,
-        "address": {
+        "address": {k: v for k, v in {
             "@type": "PostalAddress",
-            "streetAddress": clinic.address,
-            "addressLocality": clinic.city.name,
-            "addressRegion": clinic.district,
+            "streetAddress": clinic.street_address or clinic.address,
+            "addressLocality": clinic.district or clinic.city.name,
+            "addressRegion": clinic.city.name if clinic.district else None,
             "postalCode": clinic.postal_code,
             "addressCountry": clinic.city.country_code,
-        },
+        }.items() if v},
         "availableLanguage": clinic.languages_spoken or None,
-        "openingHours": clinic.opening_hours or None,
+        "openingHours": [h.replace("-23:59", "-00:00") for h in clinic.opening_hours] or None,
         # sameAs: Google Business Profile + sosyal hesaplar → varlık (entity) sinyali
         "sameAs": [link["url"] for link in clinic.social_links] or None,
         "hasMap": clinic.maps_url or None,
