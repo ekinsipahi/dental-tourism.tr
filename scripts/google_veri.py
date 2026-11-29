@@ -36,7 +36,9 @@ def erisim_anahtari():
     rt = e.get("GOOGLE_VERI_REFRESH_TOKEN")
     if not rt:
         sys.exit("İzin yok: önce  venv/bin/python scripts/google_veri_oauth.py  çalıştırılmalı.")
-    data = urllib.parse.urlencode({"client_id": e["GOOGLE_ADS_CLIENT_ID"], "client_secret": e["GOOGLE_ADS_CLIENT_KEY"],
+    cid = e.get("GOOGLE_VERI_CLIENT_ID") or e.get("GOOGLE_ADS_CLIENT_ID")
+    secret = e.get("GOOGLE_VERI_CLIENT_SECRET") or e.get("GOOGLE_ADS_CLIENT_KEY")
+    data = urllib.parse.urlencode({"client_id": cid, "client_secret": secret,
                                    "refresh_token": rt, "grant_type": "refresh_token"}).encode()
     try:
         with urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", data=data), timeout=30) as r:

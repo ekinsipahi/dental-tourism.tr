@@ -9,7 +9,8 @@ Ne yapar: tarayıcıda açacağın bağlantıda Search Console ve Analytics'in s
 dersin; betik yalnızca OKUMA yetkisi veren bir yenileme anahtarını .env'e GOOGLE_VERI_REFRESH_TOKEN olarak yazar.
 İzin istediğin an https://myaccount.google.com/permissions adresinden kaldırılır.
 
-Gerekenler: .env'de GOOGLE_ADS_CLIENT_ID ve GOOGLE_ADS_CLIENT_KEY (aynı OAuth istemcisi, "Desktop app" tipi);
+Gerekenler: .env'de GOOGLE_VERI_CLIENT_ID ve GOOGLE_VERI_CLIENT_SECRET ("Desktop app" tipi OAuth istemcisi; yoksa
+GOOGLE_ADS_CLIENT_ID / GOOGLE_ADS_CLIENT_KEY kullanılır);
 Google Cloud projesinde şu üç API açık olmalı: Search Console API, Google Analytics Data API, Google Analytics Admin API.
 İzin ekranı "Testing" durumundaysa hesabın "Test users" listesinde olmalı.
 """
@@ -86,9 +87,11 @@ def bekle_ve_al():
 
 def main():
     e = env()
-    cid, secret = e.get("GOOGLE_ADS_CLIENT_ID"), e.get("GOOGLE_ADS_CLIENT_KEY")
+    # Önce bu iş için açılmış istemci (GOOGLE_VERI_*), yoksa Ads istemcisi. İstemcinin projesinde üç API açık olmalı.
+    cid = e.get("GOOGLE_VERI_CLIENT_ID") or e.get("GOOGLE_ADS_CLIENT_ID")
+    secret = e.get("GOOGLE_VERI_CLIENT_SECRET") or e.get("GOOGLE_ADS_CLIENT_KEY")
     if not cid or not secret:
-        sys.exit(".env'de GOOGLE_ADS_CLIENT_ID / GOOGLE_ADS_CLIENT_KEY yok")
+        sys.exit(".env'de GOOGLE_VERI_CLIENT_ID / GOOGLE_VERI_CLIENT_SECRET (ya da GOOGLE_ADS_CLIENT_ID / _KEY) yok")
     if len(sys.argv) > 2 and sys.argv[1] == "code":
         m = re.search(r"[?&]code=([^&\s]+)", sys.argv[2])
         kodu_degistir(urllib.parse.unquote(m.group(1)) if m else sys.argv[2].strip(), cid, secret)
