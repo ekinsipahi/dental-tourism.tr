@@ -887,7 +887,9 @@ NOT_TARGETED = {
     "Başka ülkelerdeki klinik aramaları": "dental tourism mexico reviews, san jose del cabo, china, delhi, ahmedabad … (ülke karşılaştırma sayfasında sadece genel bahis)",
     "Dental dışı": "saç ekimi, estetik/cilt, hastane/genel tıp, diş hekimliği fakülteleri, dental tourism crm",
     "Alakasız (G11)": "sargodha, dar es salaam, dental market turkiye, dental clinic 34",
-    "Ortodonti": "dental braces price in turkey — klinik ortodonti (tel) yapmıyor",
+    # 1.12.2026: YANLIŞTI — hekim 26.11.2026: ortodonti YAPILIYOR (diş teli, şeffaf plak). Ortodonti hedeflenmeyenlerden çıktı;
+    # yeni sayfa adayı ("braces turkey" UK 210/ay, SD 18), hekim onayı bekliyor (docs/gsc/dentaltourism-sifir-gosterim-2026-12-01.md).
+    "Ortodonti (fiyat aramaları)": "dental braces price in turkey — fiyat araması; ortodontinin kendisi yeni sayfa adayı",
     "Taksim listesi — rakip markalar": "citydent dental clinic dentist istanbul taksim, globaldent istanbul taksim dental clinic, taksim park dental clinic",
     "Taksim listesi — alakasız": "taxim o / taxim-o 200 (antibiyotik), dental terms in turkish, turkey teeth meaning, dental clinic telefon",
 }
