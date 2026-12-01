@@ -3239,6 +3239,12 @@ msgstr ""
 "Alla behandlingar vi erbjuder, med ärlig information om förloppet, hur länge"
 " du behöver stanna i Istanbul och vad det kostar."
 
+#: templates/components/results.html:8
+msgid ""
+"Natural shades and shapes, matched to each face. Not bright-white teeth."
+msgstr ""
+"Naturlig färg och form, anpassad efter ansiktet. Inte kritvita tänder."
+
 #, python-format
 #~ msgid ""
 #~ "Implants, veneers and crowns in Istanbul from a mother-and-son dentist team "

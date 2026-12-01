@@ -3273,6 +3273,13 @@ msgstr ""
 "Toate tratamentele pe care le oferim, cu informații oneste despre procedură,"
 " cât timp trebuie să stați în Istanbul și cât costă."
 
+#: templates/components/results.html:8
+msgid ""
+"Natural shades and shapes, matched to each face. Not bright-white teeth."
+msgstr ""
+"Culoare și formă naturale, potrivite fiecărui chip. Nu dinți de un alb "
+"strălucitor."
+
 #, python-format
 #~ msgid ""
 #~ "Implants, veneers and crowns in Istanbul from a mother-and-son dentist team "

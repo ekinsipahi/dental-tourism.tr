@@ -3254,6 +3254,11 @@ msgstr ""
 "Все виды лечения, которые мы предлагаем, — с честной информацией о "
 "процедуре, сроке пребывания в Стамбуле и стоимости."
 
+#: templates/components/results.html:8
+msgid ""
+"Natural shades and shapes, matched to each face. Not bright-white teeth."
+msgstr "Естественный цвет и форма, подобранные под лицо. Не белоснежные зубы."
+
 #, python-format
 #~ msgid ""
 #~ "Implants, veneers and crowns in Istanbul from a mother-and-son dentist team "

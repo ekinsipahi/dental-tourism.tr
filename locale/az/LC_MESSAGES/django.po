@@ -3240,6 +3240,11 @@ msgstr ""
 "Təklif etdiyimiz bütün müalicələr — prosedur, İstanbulda qalma müddəti və "
 "qiymət haqqında dürüst məlumatla."
 
+#: templates/components/results.html:8
+msgid ""
+"Natural shades and shapes, matched to each face. Not bright-white teeth."
+msgstr "Hər üzə uyğun təbii rəng və forma. Ağappaq dişlər yox."
+
 #, python-format
 #~ msgid ""
 #~ "Implants, veneers and crowns in Istanbul from a mother-and-son dentist team "
