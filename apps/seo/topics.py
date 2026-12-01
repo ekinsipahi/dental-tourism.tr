@@ -899,7 +899,7 @@ We follow up on WhatsApp. We plan treatment so that problems do not arise after 
             "lead": "\"Turkey teeth\" is the name used, mostly in the UK, for crowns or veneers done in Turkey, often very "
                     "white and placed after healthy teeth were cut down. Teeth are usually cut to look better quickly. "
                     "With composite lamina or bonding, a better-looking result is possible without cutting the teeth.",
-            "meta_title": "What Are Turkey Teeth & Why Are Teeth Shaved? | 35 Years' Experience",
+            "meta_title": "What Are Turkey Teeth? Why Teeth Are Cut | 35 Years' Experience",
             "meta_description": "What Turkey teeth are, why healthy teeth get shaved or filed down, and how composite lamina and bonding give a natural result without cutting.",
             "body": """*Written by Dr. Dt. Devrim Biriken Sipahi (35 years in practice) and Dt. Ekin Sipahi, Istanbul. Updated December 2026.*
 

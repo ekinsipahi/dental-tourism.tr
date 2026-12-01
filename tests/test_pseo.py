@@ -132,6 +132,8 @@ class PseoTests(SeededTestCase):
                 html = r.content.decode()
                 self.assertEqual(html.count("<h1"), 1, url)
                 self.assertIn('content="index,follow', html, url)
+                self.assertLessEqual(len(TOPICS[key]["en"]["meta_title"]), 65, key)  # Seo.full_title 65'te "…" ile keser
+                self.assertNotIn("…</title>", html, url)
                 vis = _visible(html)
                 self.assertIsNone(MONEY.search(vis), url)
                 self.assertIsNone(re.search(r"(?i)guarant|emergenc|\bcheap", vis), url)
