@@ -31,9 +31,34 @@ class PseoTests(SeededTestCase):
         clinic.save()
 
     def test_all_topics_live_in_16_languages(self):
+        from apps.seo.topics import POSITIONING_LANGS
+
         self.assertEqual(SeoTopic.objects.count(), len(TOPICS))
         for t in SeoTopic.objects.all():
+            if t.key in POSITIONING_LANGS:  # konumlandırma rehberi: yalnız aranan dillerde
+                self.assertEqual(sorted(t.live_languages()), sorted(POSITIONING_LANGS[t.key]), t.key)
+                continue
             self.assertEqual(len(t.live_languages()), len(LANGUAGE_META), t.key)
+
+    def test_turkey_teeth_gone_wrong_guide(self):
+        t = SeoTopic.objects.get(key="turkey-teeth-gone-wrong")
+        r = self.client.get("/guide/turkey-teeth-gone-wrong/")
+        self.assertEqual(r.status_code, 200)
+        import html as htmllib
+
+        html = r.content.decode()
+        self.assertIn("<title>Turkey Teeth Gone Wrong? What Can Be Fixed | 35 Years' Experience", htmllib.unescape(html))
+        self.assertIn('content="index,follow', html)
+        self.assertIn("instagram.com/p/De126fAoJGH", html)
+        prose = re.search(r'<div class="prose">(.*?)</div>', html, re.S).group(1)
+        for bad in ("guarantee", "Guarantee", "emergency", "cheap", "£", "€", "$"):
+            self.assertNotIn(bad, prose, bad)
+        self.assertTrue(t.show_cases)
+        # başka dilde yazılmadı → o dilin adresi dizine girmez
+        with translation.override("de"):
+            de_url = reverse("guides:detail", kwargs={"slug": t.localized("de").slug})
+        r_de = self.client.get(de_url, follow=True)
+        self.assertIn("noindex", r_de.content.decode())
 
     def test_guide_pages_render_without_prices_with_photo_and_backlinks(self):
         for lang in ("en", "de", "ar", "tr", "bg"):

@@ -826,6 +826,86 @@ After implants or surgery, plan a quiet day: avoid alcohol, hot baths and intens
             "tr": ["istanbul'da kalınacak yerler diş tedavisi"],
         },
     },
+    # ── Konumlandırma: "Turkey teeth"e güvenilir alternatif (1.12.2026) ──────────────────────────────────
+    # Yalnız aramanın olduğu dillerde yazılır (bkz. POSITIONING_LANGS; docs/gsc/konumlandirma-anahtar-kelime-2026-12-01.md §7/§9).
+    # Klinik bilgiler hekimden (1.12.2026): Şebnem vakası, kesimsiz kompozit, porselen/e.max ~0,5 mm, WhatsApp takibi.
+    "turkey-teeth-gone-wrong": {
+        "group": "POS-8", "kind": "guide", "order": 30, "show_cases": True,
+        "slugs": {"en": "turkey-teeth-gone-wrong"},
+        "en": {
+            "h1": "Turkey teeth gone wrong: what can be fixed, and what can't",
+            "lead": "Many Turkey teeth problems start with healthy teeth being cut down for a quick result. Crowns that "
+                    "don't fit the gums, inflamed gums and pain can be repaired: the old crowns come off, the gums are "
+                    "treated and new teeth are made, as in the case below. Enamel that has been cut away does not grow back.",
+            "meta_title": "Turkey Teeth Gone Wrong? What Can Be Fixed | 35 Years' Experience",
+            "meta_description": "Ill-fitting crowns, inflamed gums, shaved-down teeth: what can be repaired after Turkey teeth and how to avoid it. A real case from our Istanbul clinic.",
+            "body": """*Written by Dr. Dt. Devrim Biriken Sipahi (35 years in practice) and Dt. Ekin Sipahi, Istanbul. Updated December 2026.*
+
+## What "Turkey teeth gone wrong" usually looks like
+
+- Healthy teeth cut down to make room for crowns or veneers, often only to look better
+- Crowns whose edges do not fit the gum line
+- Gums that stay red, swollen and painful around those crowns
+- A flat, very white shade that does not match the face
+
+## A case from our clinic: Şebnem, from Germany
+
+Şebnem came to us in a lot of pain. The crowns from her earlier treatment did not fit her gums: they were oversized at the edges, and the gum inflammation around them had become severe.
+
+We removed the old crowns and took a digital impression. A gingivectomy brought back a healthy gum line after the damage that had built up over time. Her new crowns were made in e.max and on zirconia frameworks. The whole treatment took one week in Istanbul.
+
+In [her video on Instagram](https://www.instagram.com/p/De126fAoJGH/) she tells the story in her own words, with English subtitles. Her before and after photos are further down this page.
+
+## What can be fixed, and what can't
+
+| Problem | Can it be fixed? |
+|---|---|
+| Crowns that don't fit the gums | Yes. They are removed and new ones are made on a digital impression. |
+| Inflamed gums around the crowns | Yes. The gums are treated and the gum line can be reshaped (gingivectomy). |
+| A shade that is too white | Yes. New restorations are made in a natural shade matched to the face. |
+| Tooth that was cut away | No. Enamel does not grow back. |
+
+## How to avoid it
+
+- Ask how much of each tooth will be cut, before anything starts
+- Ask whether composite lamina or bonding would be enough: in our clinic these are done without cutting the teeth
+- With porcelain or e.max veneers we remove only about 0.5 mm, less than 1 mm of the tooth surface
+- Ask for a natural shade matched to your face, not the whitest one
+- Ask how follow-up works after you fly home
+
+## Follow-up after you fly home
+
+We follow up on WhatsApp. We plan treatment so that problems do not arise after you leave; if one does, we fix it when you are back in Turkey.
+
+## How we work
+
+- Only the treatment you need
+- Natural shades and shapes, not bright-white teeth
+- [Composite veneers without cutting the teeth](/treatments/composite-veneers/) whenever they are enough
+- A family clinic in Şişli, Istanbul, with 35 years of experience
+- Patient reviews and videos on [Instagram](https://www.instagram.com/drdevrimbirikensipahi/)""",
+            "faq": [
+                ["Can Turkey teeth be fixed?", "Many problems can. Crowns that don't fit can be removed and remade, and "
+                 "inflamed gums can be treated, as in Şebnem's case. Enamel that has been cut away does not grow back."],
+                ["How long does it take to fix Turkey teeth?", "It depends on the case. Şebnem's treatment took one week "
+                 "in Istanbul. We plan each case after seeing your photos or X-ray."],
+                ["Do you cut healthy teeth?", "Composite lamina and bonding are done without cutting the teeth. Porcelain "
+                 "and e.max veneers need about 0.5 mm, less than 1 mm of the tooth surface. Which one suits you depends on "
+                 "your teeth and on habits such as grinding."],
+                ["What if a problem appears after I go home?", "We follow up on WhatsApp. If a problem appears, we fix it "
+                 "when you are back in Turkey."],
+            ],
+        },
+        "keywords": {
+            "en": ["turkey teeth gone wrong", "turkey teeth gone wrong pictures", "turkey teeth regret",
+                   "turkey teeth problems", "can turkey teeth be fixed", "turkey teeth repair uk"],
+        },
+    },
+}
+
+# Konumlandırma rehberleri yalnız bu dillerde yazılır (aranma verisi olan diller); diğer dillerde açılmaz/dizine girmez.
+POSITIONING_LANGS = {
+    "turkey-teeth-gone-wrong": ["en"],   # "turkey teeth gone wrong" 2.400/ay (UK); başka dilde aranmıyor
 }
 
 # G2 / G3: /prices/ ve /prices/<tedavi>/ sayfaları — RAKAM YOK, "uygun, telefonla/WhatsApp'tan kişisel fiyat"
