@@ -121,37 +121,30 @@ In Turkey you will find small dental offices, private dental practices, large de
 
 ## What makes our dental care different
 
-We save natural teeth first, explain every option openly and give you a fixed written quote before treatment. Implants, veneers and crowns are recommended only when you truly need them — dental work is more than a Hollywood smile.""",
-            "faq": [
-                ["Is dental care in Turkey safe?", "Yes, in licensed clinics inspected by the Ministry of Health. Ask for "
-                 "the dentist's qualifications, the brands of materials and a written treatment plan before you travel."],
-                ["Why is dental care in Turkey so affordable?", "Lower operating costs and the exchange rate make "
-                 "treatment much more affordable — the materials and techniques are the same as in Western Europe."],
-                ["Do you treat patients from the UK?", "Yes. Many of our patients travel from the UK and Ireland; we "
-                 "communicate in English and plan your appointments around your flights."],
-            ],
+We save natural teeth first, explain every option openly and give you a fixed written quote before treatment. Implants, veneers and crowns are recommended only when you truly need them — dental work is more than a Hollywood smile.
+
+## Should I get my teeth done in Turkey?
+
+It is a good choice if you pick an experienced dentist, accept a treatment plan based on a real diagnosis and allow enough time. It is a bad choice if you buy a fixed "teeth package" before anyone has seen your teeth. Dental work is more than a Hollywood smile.
+
+## Where to get teeth done in Turkey
+
+Istanbul and Antalya are the main centres. More important than the city is the dentist: experience, transparency and real reviews.
+
+## How do I get my teeth done in Turkey? Step by step
+
+1. Send photos or an X-ray on WhatsApp
+2. Receive a personal plan and a fixed written quote
+3. Book flights — we plan appointments around them
+4. Examination and 3D scan on day one, then treatment
+5. Aftercare on WhatsApp when you are home
+
+## Dental travel insurance and payment
+
+Standard travel insurance usually does not cover planned dental treatment; ask your insurer about optional complication cover — this is what "dental tourism insurance" policies offer. We accept cash or bank transfer. We do not accept credit cards. You receive an invoice for your payment.""",
+            "faq": [["Is dental care in Turkey safe?", "Yes, in licensed clinics inspected by the Ministry of Health. Ask for the dentist's qualifications, the brands of materials and a written treatment plan before you travel."], ["Why is dental care in Turkey so affordable?", "Lower operating costs and the exchange rate make treatment much more affordable — the materials and techniques are the same as in Western Europe."], ["Do you treat patients from the UK?", "Yes. Many of our patients travel from the UK and Ireland; we communicate in English and plan your appointments around your flights."], ["Where is the best place to get teeth done in Turkey?", "Istanbul and Antalya are the main centres. Choose the dentist first: experience, transparency and real reviews."], ["Do I need travel insurance for dental treatment in Turkey?", "Travel insurance is recommended for the trip itself; planned dental work is usually excluded, so ask about cover for complications."]],
         },
-        "keywords": {
-            "en": ["dental care in turkey", "dental clinic turkey", "dentist clinic turkey", "dental tourism turkey",
-                   "dental tourism in turkey", "dental tourism to turkey", "best dental tourism turkey",
-                   "dental travel to turkey", "dental medical tourism turkey", "teeth clinic in turkey",
-                   "dental care center turkey", "dental office in turkey", "dental practice in turkey",
-                   "dental hospital in turkey", "dental clinic turkish hospital", "dental clinics turkey facebook",
-                   "turkey dental clinic uk", "dental care turkey"],
-            "de": ["zahnbehandlung türkei", "zahnklinik türkei", "zahnarzt türkei", "zahnarztpraxis türkei"],
-            "nl": ["tandarts turkije", "tandartskliniek turkije", "tandheelkundige zorg turkije"],
-            "fr": ["soins dentaires turquie", "clinique dentaire turquie", "dentiste turquie"],
-            "it": ["cure dentali turchia", "clinica dentale turchia", "dentista turchia"],
-            "es": ["tratamiento dental turquía", "clínica dental turquía", "dentista turquía"],
-            "pl": ["leczenie zębów turcja", "klinika stomatologiczna turcja", "dentysta turcja"],
-            "ru": ["лечение зубов в турции", "стоматология в турции", "стоматологическая клиника турция"],
-            "uk": ["лікування зубів у туреччині", "стоматологія туреччина"],
-            "ar": ["علاج الأسنان في تركيا", "عيادة أسنان في تركيا", "طبيب أسنان في تركيا"],
-            "sv": ["tandvård turkiet", "tandklinik turkiet"], "da": ["tandbehandling tyrkiet", "tandklinik tyrkiet"],
-            "no": ["tannbehandling tyrkia", "tannklinikk tyrkia"], "ro": ["tratament dentar turcia", "clinica dentara turcia"], "bg": ["лечение на зъби в турция", "зъболекар в турция", "дентална клиника турция"],
-            "az": ["türkiyədə diş müalicəsi", "türkiyədə diş klinikası"],
-            "tr": ["türkiye diş kliniği", "yabancı hastalar için diş kliniği", "diş turizmi türkiye"],
-        },
+        "keywords": {"en": ["dental care in turkey", "dental clinic turkey", "dentist clinic turkey", "dental tourism turkey", "dental tourism in turkey", "dental tourism to turkey", "best dental tourism turkey", "dental travel to turkey", "dental medical tourism turkey", "teeth clinic in turkey", "dental care center turkey", "dental office in turkey", "dental practice in turkey", "dental hospital in turkey", "dental clinic turkish hospital", "dental clinics turkey facebook", "turkey dental clinic uk", "dental care turkey", "where to get teeth done in turkey", "how do i get my teeth done in turkey", "should i get my teeth done in turkey", "dental travel insurance turkey", "dental care turkey finance", "best dental tourism insurance"], "de": ["zahnbehandlung türkei", "zahnklinik türkei", "zahnarzt türkei", "zahnarztpraxis türkei", "zähne machen lassen türkei", "zahnbehandlung türkei versicherung", "zahnbehandlung türkei ablauf"], "nl": ["tandarts turkije", "tandartskliniek turkije", "tandheelkundige zorg turkije", "tanden laten doen turkije", "tandarts turkije verzekering"], "fr": ["soins dentaires turquie", "clinique dentaire turquie", "dentiste turquie", "se faire refaire les dents en turquie", "soins dentaires turquie assurance"], "it": ["cure dentali turchia", "clinica dentale turchia", "dentista turchia", "rifarsi i denti in turchia"], "es": ["tratamiento dental turquía", "clínica dental turquía", "dentista turquía", "hacerse los dientes en turquía", "seguro dental turquía"], "pl": ["leczenie zębów turcja", "klinika stomatologiczna turcja", "dentysta turcja", "zrobić zęby w turcji"], "ru": ["лечение зубов в турции", "стоматология в турции", "стоматологическая клиника турция", "сделать зубы в турции", "лечение зубов в турции страховка"], "uk": ["лікування зубів у туреччині", "стоматологія туреччина", "зробити зуби в туреччині"], "ar": ["علاج الأسنان في تركيا", "عيادة أسنان في تركيا", "طبيب أسنان في تركيا", "تركيب الأسنان في تركيا", "أين أعمل أسناني في تركيا"], "sv": ["tandvård turkiet", "tandklinik turkiet", "fixa tänderna i turkiet"], "da": ["tandbehandling tyrkiet", "tandklinik tyrkiet", "få lavet tænder i tyrkiet"], "no": ["tannbehandling tyrkia", "tannklinikk tyrkia", "fikse tennene i tyrkia"], "ro": ["tratament dentar turcia", "clinica dentara turcia", "sa-ti faci dintii in turcia"], "bg": ["лечение на зъби в турция", "зъболекар в турция", "дентална клиника турция", "правене на зъби в турция", "зъби в турция"], "az": ["türkiyədə diş müalicəsi", "türkiyədə diş klinikası", "türkiyədə diş etdirmək"], "tr": ["türkiye diş kliniği", "yabancı hastalar için diş kliniği", "diş turizmi türkiye", "türkiyede diş yaptırmak", "yurt dışından türkiyeye diş tedavisi"]},
     },
     # ── L2-G2 ─────────────────────────────────────────────────────────────
     "best-dental-clinic-istanbul": {
@@ -545,63 +538,6 @@ Discussions about the best dental tourism countries on Reddit agree on one thing
         },
     },
     # ── G7 + L2-G5 sigorta ────────────────────────────────────────────────
-    "teeth-done-in-turkey": {
-        "group": "G7+L2-G5", "kind": "guide", "order": 10,
-        "slugs": {"en": "getting-teeth-done-in-turkey", "de": "zaehne-machen-lassen-tuerkei",
-                  "nl": "tanden-laten-doen-in-turkije", "fr": "se-faire-soigner-les-dents-en-turquie",
-                  "it": "rifarsi-i-denti-in-turchia", "es": "arreglarse-los-dientes-en-turquia",
-                  "pl": "leczenie-zebow-w-turcji-poradnik", "ru": "sdelat-zuby-v-turcii", "uk": "zrobyty-zuby-v-turechchyni",
-                  "ar": "tarkib-al-asnan-fi-turkiya", "sv": "fixa-tanderna-i-turkiet", "da": "faa-lavet-taender-i-tyrkiet",
-                  "no": "fikse-tennene-i-tyrkia", "ro": "sa-iti-faci-dintii-in-turcia", "bg": "zabi-v-turtsiya", "az": "turkiyede-dis-etdirmek",
-                  "tr": "turkiyede-dis-yaptirmak-rehber"},
-        "en": {
-            "h1": "Getting your teeth done in Turkey — an honest guide",
-            "lead": "Should you get your teeth done in Turkey, and where? The questions to ask, how the process works, "
-                    "insurance and payment — explained by a dentist.",
-            "meta_title": "Getting Teeth Done in Turkey: Worth It? A Dentist Answers",
-            "meta_description": "Thinking of getting your teeth done in Turkey? Where to go, how the process works, insurance and payment — and when it's not the right choice for you.",
-            "body": """## Should I get my teeth done in Turkey?
-
-It is a good choice if you pick an experienced dentist, accept a treatment plan based on a real diagnosis and allow enough time. It is a bad choice if you buy a fixed "teeth package" before anyone has seen your teeth. Dental work is more than a Hollywood smile.
-
-## Where to get teeth done in Turkey
-
-Istanbul and Antalya are the main centres. More important than the city is the dentist: experience, transparency and real reviews.
-
-## How do I get my teeth done in Turkey? Step by step
-
-1. Send photos or an X-ray on WhatsApp
-2. Receive a personal plan and a fixed written quote
-3. Book flights — we plan appointments around them
-4. Examination and 3D scan on day one, then treatment
-5. Aftercare on WhatsApp when you are home
-
-## Dental travel insurance and finance
-
-Standard travel insurance usually does not cover planned dental treatment; ask your insurer about optional complication cover — this is what "dental tourism insurance" policies offer. We accept cash and credit card; ask us about paying in instalments for larger treatment plans. Our prices are very affordable — call us for your personal quote.""",
-            "faq": [
-                ["Where is the best place to get teeth done in Turkey?", "Istanbul and Antalya are the main centres. "
-                 "Choose the dentist first: experience, transparency and real reviews."],
-                ["Do I need travel insurance for dental treatment in Turkey?", "Travel insurance is recommended for the "
-                 "trip itself; planned dental work is usually excluded, so ask about cover for complications."],
-            ],
-        },
-        "keywords": {
-            "en": ["where to get teeth done in turkey", "how do i get my teeth done in turkey",
-                   "should i get my teeth done in turkey", "dental travel insurance turkey", "dental care turkey finance",
-                   "best dental tourism insurance"],
-            "de": ["zähne machen lassen türkei", "zahnbehandlung türkei versicherung", "zahnbehandlung türkei ablauf"],
-            "nl": ["tanden laten doen turkije", "tandarts turkije verzekering"],
-            "fr": ["se faire refaire les dents en turquie", "soins dentaires turquie assurance"],
-            "it": ["rifarsi i denti in turchia"], "es": ["hacerse los dientes en turquía", "seguro dental turquía"],
-            "pl": ["zrobić zęby w turcji"], "ru": ["сделать зубы в турции", "лечение зубов в турции страховка"],
-            "uk": ["зробити зуби в туреччині"], "ar": ["تركيب الأسنان في تركيا", "أين أعمل أسناني في تركيا"],
-            "sv": ["fixa tänderna i turkiet"], "da": ["få lavet tænder i tyrkiet"], "no": ["fikse tennene i tyrkia"],
-            "ro": ["sa-ti faci dintii in turcia"], "bg": ["правене на зъби в турция", "зъби в турция"], "az": ["türkiyədə diş etdirmək"],
-            "tr": ["türkiyede diş yaptırmak", "yurt dışından türkiyeye diş tedavisi"],
-        },
-    },
-    # ── G3/G4 cerrahi ─────────────────────────────────────────────────────
     "dental-surgery-turkey": {
         "group": "G3+G4", "kind": "service", "order": 11,
         "slugs": {"en": "dental-surgery-turkey", "de": "zahnchirurgie-tuerkei", "nl": "kaakchirurgie-turkije",
@@ -1070,6 +1006,10 @@ Dr. Dt. Devrim Biriken Sipahi has been practising for 35 years; Dt. Ekin Sipahi 
                             "turkey teeth alternatives", "minimally invasive dentistry turkey"]},
     },
 }
+
+# Birleşen rehberler (1.12.2026, Search Console 90 gün): teeth-done'ın gösterimlerinin %71'i başka rehberle ortak,
+# en çok dental-care-turkey ile (1.228). Bölümleri dental-care-turkey'e taşındı; eski adresler 301 (seo/0008).
+MERGED_TOPICS = {"teeth-done-in-turkey": "dental-care-turkey"}
 
 # Konumlandırma rehberleri yalnız bu dillerde yazılır (aranma verisi olan diller); diğer dillerde açılmaz/dizine girmez.
 POSITIONING_LANGS = {

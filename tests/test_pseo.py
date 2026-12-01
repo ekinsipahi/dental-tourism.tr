@@ -162,6 +162,25 @@ class PseoTests(SeededTestCase):
         guide = self.client.get("/guide/composite-bonding-vs-veneers/").content.decode()
         self.assertIn("shorts/iVhUafgUj10", guide)  # 4'lü video ızgarasında kompozit videosu öne alındı
 
+    def test_teeth_done_merged_into_dental_care_turkey(self):
+        # 1.12.2026 birleştirme: eski adresler 301, bölümler dental-care-turkey'de, yanlış ödeme cümlesi yok.
+        r = self.client.get("/guide/getting-teeth-done-in-turkey/")
+        self.assertEqual(r.status_code, 301)
+        self.assertEqual(r["Location"], "/guide/dental-care-turkey/")
+        dc = SeoTopic.objects.get(key="dental-care-turkey")
+        for lang in ("en", "de", "fr", "tr"):
+            with translation.override(lang):
+                url = reverse("guides:detail", kwargs={"slug": dc.localized(lang).slug})
+            html = self.client.get(url).content.decode()
+            self.assertGreaterEqual(html.count("<h2"), 7, url)
+            vis = _visible(html)
+            m = re.search(r"(?i)instal|ratenzahlung|kreditkarte;|garanti", vis)
+            self.assertIsNone(m, f"{url}: …{vis[max(0, m.start() - 200):m.start() + 60] if m else ''}")
+        html = self.client.get("/guide/dental-care-turkey/").content.decode()
+        self.assertIn("Where to get teeth done in Turkey", html)
+        self.assertIn("We do not accept credit cards", html)
+        self.assertFalse(SeoTopic.objects.filter(key="teeth-done-in-turkey", is_active=True).exists())
+
     def test_composite_page_says_no_cutting_and_minimal_porcelain(self):
         # Hekim 1.12.2026: kompozit laminada hiç kesilmez; porselen/e.max ~0,5 mm (<1 mm). Eski "In most cases…" yok.
         from apps.treatments.models import Treatment
