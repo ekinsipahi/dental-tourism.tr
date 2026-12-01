@@ -214,9 +214,10 @@ class OriginSitemap(I18nSitemap):
         return [c for c in ORIGINS if c != "TR"]
 
     def _languages_for(self, item):
+        from apps.seo.dizin_disi import origin_indexable
         from apps.seo.package_data import langs_for_origin
 
-        return langs_for_origin(item)
+        return [lg for lg in langs_for_origin(item) if origin_indexable(lg, item)]
 
     def location(self, item):
         from apps.seo.package_data import country_slug
@@ -232,7 +233,15 @@ class AreaSitemap(I18nSitemap):
     def items(self):
         from apps.seo.area_data import ordered_keys
 
-        return [""] + ordered_keys()
+        from apps.seo.dizin_disi import area_indexable
+
+        # 90 günde hiçbir dilde gösterim almayan semt haritaya hiç girmez (dil listesi boş kalırdı)
+        return [""] + [k for k in ordered_keys() if any(area_indexable(lg, k) for lg in self.languages)]
+
+    def _languages_for(self, item):
+        from apps.seo.dizin_disi import area_indexable
+
+        return self.languages if not item else [lg for lg in self.languages if area_indexable(lg, item)]
 
     def location(self, item):
         if not item:

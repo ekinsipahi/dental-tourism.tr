@@ -95,11 +95,25 @@ class PseoTests(SeededTestCase):
         self.assertNotIn(url, xml)
         self.assertIn("/packages/</loc>", xml)  # paket dizin sayfası haritada kalır
 
+    def test_zero_impression_area_and_origin_pages_are_noindex(self):
+        # 90 gün 0 gösterim alan dil/sayfa çiftleri (apps/seo/dizin_disi.py) dizin dışı, haritada yok; sayfa açık kalır.
+        xml = self.client.get("/sitemap.xml").content.decode()
+        for dead, alive in [("/dental-clinic/taksim/", "/tr/dis-klinigi/nisantasi/"),
+                            ("/dental-holidays-from/new-zealand/", "/dental-holidays-from/australia/")]:
+            r = self.client.get(dead)
+            self.assertEqual(r.status_code, 200, dead)
+            self.assertIn('content="noindex,follow"', r.content.decode(), dead)
+            self.assertNotIn(f"https://dentaltourism.tr{dead}", xml)
+            html = self.client.get(alive).content.decode()
+            self.assertNotIn("noindex", html, alive)
+            self.assertNotIn(f'href="https://dentaltourism.tr{dead}"', html)  # hreflang'da ölü sürüm yok
+            self.assertIn(f"https://dentaltourism.tr{alive}", xml)
+
     def test_single_sitemap_contains_every_section(self):
         xml = self.client.get("/sitemap.xml").content.decode()
         self.assertIn("<urlset", xml)
         self.assertNotIn("<sitemapindex", xml)                    # indeks değil, tek sitemap
-        for path in ("/guide/", "/packages/", "/prices/", "/dental-holidays-from/", "/treatments/", "/dental-clinic/taksim/"):
+        for path in ("/guide/", "/packages/", "/prices/", "/dental-holidays-from/", "/treatments/", "/tr/dis-klinigi/nisantasi/"):
             self.assertIn(path, xml)
         self.assertGreaterEqual(xml.count("<url>"), len(TOPICS) * len(LANGUAGE_META))
         self.assertIn('hreflang="x-default"', xml)

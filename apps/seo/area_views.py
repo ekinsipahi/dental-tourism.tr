@@ -82,7 +82,9 @@ def area_detail(request, area):
     name = A.area_name(area, lang)
     km = _num(A.area_km(area))
     near = a["kind"] == "near"
-    alternates = {lg: absolute(reverse_in(lg, "areas:detail", {"area": area})) for lg in LANGS}
+    from apps.seo.dizin_disi import area_indexable
+
+    alternates = {lg: absolute(reverse_in(lg, "areas:detail", {"area": area})) for lg in LANGS if area_indexable(lg, area)}
     if near:
         h1 = _("Dental clinic near %(area)s, Istanbul") % {"area": name}
         title = _("Dentist near %(area)s ★%(rating)s — Family Clinic, Open 7 Days") % {"area": name, **proof()}
@@ -104,9 +106,11 @@ def area_detail(request, area):
     clinic = ctx.get("clinic")
     if len(ctx.get("gallery") or []) > 3:
         ctx["inline_photo"] = ctx["gallery"].pop()
+    indexable = area_indexable(lang, area)
     seo = Seo(
         title=title, description=desc,
-        canonical=alternates.get(lang) or absolute(request.path), alternates=alternates,
+        canonical=alternates.get(lang) or absolute(request.path), alternates=alternates if indexable else {},
+        robots="index,follow,max-image-preview:large" if indexable else "noindex,follow",
         breadcrumbs=[(_("Home"), reverse("core:home")), (_("Dental clinic by district"), hub_url), (name, request.path)],
         schema=[s for s in [faq_schema(faq), clinic_schema(clinic) if clinic else None] if s],
     )

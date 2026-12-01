@@ -145,8 +145,11 @@ def package_origin(request, country):
         raise Http404
     info = P.ORIGINS[code]
     name = P.country_name(code, lang)
+    from apps.seo.dizin_disi import origin_indexable
+
     alternates = {lg: absolute(reverse_in(lg, "origins:detail", {"country": P.country_slug(code, lg)}))
-                  for lg in P.langs_for_origin(code)}
+                  for lg in P.langs_for_origin(code) if origin_indexable(lg, code)}
+    indexable = origin_indexable(lang, code)
     h1 = _("Dental holiday packages from %(country)s to Istanbul") % {"country": name}
     from apps.clinics.models import Clinic
 
@@ -159,7 +162,8 @@ def package_origin(request, country):
         description=_("Travelling from %(country)s for dental treatment? Flight time, how many trips you need, what a "
                       "fair package includes and how aftercare works at home.") % {"country": name},
         canonical=alternates.get(lang) or absolute(request.path),
-        alternates=alternates,
+        alternates=alternates if indexable else {},
+        robots="index,follow,max-image-preview:large" if indexable else "noindex,follow",
         breadcrumbs=[(_("Home"), reverse("core:home")), (_("Dental packages"), reverse("packages:index")),
                      (name, request.path)],
         schema=[faq_schema(_origin_faq(name, info))],
