@@ -130,10 +130,18 @@ A treated back tooth usually needs a crown to protect it from breaking.""",
         "meta_description": "Composite veneers in Istanbul: reshape and brighten your teeth without grinding, often in a single session. ★ {rating} on Google. Free smile assessment on WhatsApp.",
         "kw": "composite veneers turkey",
         "body": """## What are composite veneers?
-Composite veneers are made from tooth-coloured resin applied and shaped directly on your teeth. In most cases no enamel needs to be removed.
+Composite veneers are made from tooth-coloured resin applied and shaped directly on your teeth. We do not cut the teeth for composite veneers.
 
 ## Pros and cons
-They are faster and more affordable than porcelain and fully reversible. With a good composite material and sensible eating habits they keep their colour for years — often no yellowing even after 5–6 or 10 years — and we have patients who have worn their composite veneers for 20 years. They need no separate maintenance schedule: the small polishing touches are simply part of your routine scaling visits.""",
+They are faster and more affordable than porcelain and fully reversible. With a good composite material and sensible eating habits they keep their colour for years — often no yellowing even after 5–6 or 10 years — and we have patients who have worn their composite veneers for 20 years. They need no separate maintenance schedule: the small polishing touches are simply part of your routine scaling visits.
+
+## Without cutting the teeth
+
+We do not cut the teeth for composite lamina, bonding or edge bonding. When porcelain or e.max veneers are the better choice, we remove only about 0.5 mm, less than 1 mm of the tooth surface. Which one suits you depends on your teeth and on habits such as grinding or clenching.
+
+We match colour and shape to your face: the aim is a natural look, not bright-white teeth.
+
+Read more: [composite bonding vs veneers](/guide/composite-bonding-vs-veneers/)""",
         "faq": [
             {"question": "How long do composite veneers last?", "answer": "With a good composite material and proper care, many years — we have patients who have worn theirs for 20 years. There is no fixed polishing or replacement interval; minor polishing is done during routine scaling visits."},
         ],

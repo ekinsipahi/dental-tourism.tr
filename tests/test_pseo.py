@@ -162,6 +162,17 @@ class PseoTests(SeededTestCase):
         guide = self.client.get("/guide/composite-bonding-vs-veneers/").content.decode()
         self.assertIn("shorts/iVhUafgUj10", guide)  # 4'lü video ızgarasında kompozit videosu öne alındı
 
+    def test_composite_page_says_no_cutting_and_minimal_porcelain(self):
+        # Hekim 1.12.2026: kompozit laminada hiç kesilmez; porselen/e.max ~0,5 mm (<1 mm). Eski "In most cases…" yok.
+        from apps.treatments.models import Treatment
+
+        t = Treatment.objects.get(slug="composite-veneers")
+        with translation.override("en"):
+            html = self.client.get(reverse("treatments:detail", kwargs={"slug": t.localized("en").slug})).content.decode()
+        self.assertIn("We do not cut the teeth for composite veneers.", html)
+        self.assertIn("about 0.5 mm, less than 1 mm", html)
+        self.assertNotIn("In most cases no enamel needs to be removed", html)
+
     def test_aftercare_guide_replaces_guarantee_wording(self):
         # Hekim 1.12.2026: "garanti" yok; takip WhatsApp, ödeme nakit/havale, kredi kartı yok. Eski adresler 301.
         r = self.client.get("/guide/dental-guarantee-aftercare-turkey/")

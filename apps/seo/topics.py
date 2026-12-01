@@ -893,7 +893,7 @@ We follow up on WhatsApp. We plan treatment so that problems do not arise after 
     # bonding ile kesmeden, daha güzel olur. Porselen/e.max ~0,5 mm (<1 mm).
     "what-are-turkey-teeth": {
         "group": "POS-2", "kind": "guide", "order": 31, "show_cases": True,
-        "slugs": {"en": "what-are-turkey-teeth"},
+        "slugs": {"en": "what-are-turkey-teeth", "de": "tuerkei-zaehne-abschleifen", "sv": "slipa-ner-tander-turkiet"},
         "en": {
             "h1": "What are Turkey teeth, and why do healthy teeth get shaved down?",
             "lead": "\"Turkey teeth\" is the name used, mostly in the UK, for crowns or veneers done in Turkey, often very "
@@ -932,16 +932,13 @@ Problems such as crowns that don't fit the gums or inflamed gums can often be tr
                  "shade to your face so the teeth look natural."],
             ],
         },
-        "keywords": {
-            "en": ["what are turkey teeth", "what is turkey teeth", "turkey teeth shaved down", "turkey teeth filed down",
-                   "turkey teeth meaning", "turkey teeth shaved", "turkey teeth filed"],
-        },
+        "keywords": {"en": ["what are turkey teeth", "what is turkey teeth", "turkey teeth shaved down", "turkey teeth filed down", "turkey teeth meaning", "turkey teeth shaved", "turkey teeth filed"], "de": ["Türkei Zähne abschleifen", "Türkei Zähne", "Zähne abschleifen Veneers", "Turkey Teeth", "Türkei Zähne Veneers abgeschliffen"], "sv": ["slipa ner tänder Turkiet", "tänder Turkiet", "Turkey teeth", "slipa ner tänder fasader", "Turkiet-tänder"]},
     },
     # S3 — niyet 1/4. Hekim 1.12: "veneer tabii ki ama duruma göre değerlendirilir, hastanın parafonksiyonel
     # alışkanlıklarına göre".
     "veneers-vs-crowns": {
         "group": "POS-1", "kind": "guide", "order": 32,
-        "slugs": {"en": "veneers-vs-crowns"},
+        "slugs": {"en": "veneers-vs-crowns", "es": "carillas-o-coronas"},
         "en": {
             "h1": "Veneers vs crowns: how a dentist decides",
             "lead": "For healthy front teeth our answer is usually veneers, not crowns. The final choice depends on your "
@@ -974,7 +971,7 @@ If you are offered crowns on healthy front teeth, ask why veneers or composite l
                  "of the tooth surface. Composite lamina needs no cutting."],
             ],
         },
-        "keywords": {"en": ["veneers vs crowns", "crowns vs veneers", "veneer or crown", "difference between veneers and crowns"]},
+        "keywords": {"en": ["veneers vs crowns", "crowns vs veneers", "veneer or crown", "difference between veneers and crowns"], "es": ["carillas o coronas", "carillas vs coronas", "diferencia entre carillas y coronas", "coronas o carillas", "carillas dentales o coronas"]},
     },
     # S4 — niyet 1 "alternatif arıyor". Hekim 1.12: "bonding tabii"; edge bonding, bonding, kompozit lamina kesmeden.
     "composite-bonding-vs-veneers": {
@@ -1019,14 +1016,68 @@ Read more: [composite veneers without cutting the teeth](/treatments/composite-v
         "keywords": {"en": ["composite bonding vs veneers", "bonding vs veneers", "edge bonding",
                             "veneers without shaving teeth", "no prep veneers turkey"]},
     },
+    # Merkez — niyet 4 "koruyucu tedavi" (aranma hacmi yok; marka sayfası). 4 ilke: hekimin onayladığı konumlandırma
+    # metninden (1.12.2026). Hazan / Sanem cümleleri sitedeki onaylı vaka açıklamalarından (apps/clinics/case_content.json).
+    "save-your-natural-teeth": {
+        "group": "POS-HUB", "kind": "pillar", "order": 29, "show_cases": True,
+        "slugs": {"en": "save-your-natural-teeth"},
+        "en": {
+            "h1": "Save your natural teeth",
+            "lead": "We are a family clinic in Şişli, Istanbul. Our approach is simple: keep your own teeth whenever "
+                    "possible, and do only the treatment you need.",
+            "meta_title": "Save Your Natural Teeth | 35 Years' Experience, Istanbul",
+            "meta_description": "A family dental clinic in Istanbul that keeps your own teeth first: no cutting for composite, natural shades, and only the treatment you need.",
+            "body": """*Dr. Dt. Devrim Biriken Sipahi (35 years in practice) and Dt. Ekin Sipahi, Istanbul.*
+
+## Four principles
+
+### 1. Your natural tooth comes first
+
+We treat and keep your own tooth whenever we can. Hazan came to us with a front tooth that had turned pink after a trauma; we made it look better than before without spoiling the aesthetics of her teeth.
+
+### 2. Aesthetics made for you
+
+Shade and shape are matched to your face: natural, not bright white. Sanem's teeth were made more beautiful with composite only, without cutting them.
+
+### 3. Dentist-led care
+
+You are examined and treated by the dentist personally, and your questions are answered by the dentist, not a call centre.
+
+### 4. Treatment based on clinical need
+
+We recommend a treatment only when the examination shows it is needed. Veneers or crowns, composite or porcelain: the choice depends on your teeth and on habits such as grinding or clenching.
+
+## Guides
+
+- [What are Turkey teeth, and why do healthy teeth get shaved down?](/guide/what-are-turkey-teeth/)
+- [Turkey teeth gone wrong: what can be fixed](/guide/turkey-teeth-gone-wrong/)
+- [Veneers vs crowns: how a dentist decides](/guide/veneers-vs-crowns/)
+- [Composite bonding vs veneers](/guide/composite-bonding-vs-veneers/)
+- [Composite veneers without cutting the teeth](/treatments/composite-veneers/)
+- [Aftercare and payment](/guide/dental-aftercare-payment-turkey/)
+
+## Who we are
+
+Dr. Dt. Devrim Biriken Sipahi has been practising for 35 years; Dt. Ekin Sipahi is the second generation of the family in dentistry. The clinic is in Şişli, Istanbul, open every day from 05:00 to midnight. Patient reviews and videos are on [Instagram](https://www.instagram.com/drdevrimbirikensipahi/).""",
+            "faq": [
+                ["Do you cut healthy teeth for veneers?", "Composite lamina, bonding and edge bonding are done without "
+                 "cutting the teeth. Porcelain or e.max veneers need about 0.5 mm, less than 1 mm of the tooth surface."],
+                ["How do I know which treatment I need?", "Send us photos or an X-ray on WhatsApp. The dentist answers "
+                 "personally and suggests only what is needed."],
+            ],
+        },
+        "keywords": {"en": ["save natural teeth", "conservative dentistry turkey", "ethical dentist turkey",
+                            "turkey teeth alternatives", "minimally invasive dentistry turkey"]},
+    },
 }
 
 # Konumlandırma rehberleri yalnız bu dillerde yazılır (aranma verisi olan diller); diğer dillerde açılmaz/dizine girmez.
 POSITIONING_LANGS = {
     "turkey-teeth-gone-wrong": ["en"],        # "turkey teeth gone wrong" 2.400/ay (UK); başka dilde aranmıyor
-    "what-are-turkey-teeth": ["en"],          # what are 1.320 + shaved/filed down 760 (de/sv sürümü sonra)
-    "veneers-vs-crowns": ["en"],              # 1.600/ay UK (es "carillas o coronas" 70 — sonra)
+    "what-are-turkey-teeth": ["en", "de", "sv"],          # what are 1.320 + shaved/filed down 760 (de/sv sürümü sonra)
+    "veneers-vs-crowns": ["en", "es"],              # 1.600/ay UK (es "carillas o coronas" 70 — sonra)
     "composite-bonding-vs-veneers": ["en"],   # 1.300/ay UK + edge bonding 720
+    "save-your-natural-teeth": ["en"],        # merkez (aranma hedefi yok; senin 4 ilken)
 }
 
 # Rehberde öne alınacak hasta videolarının tedavisi (kompozit: Marissa — hekim 1.12.2026 "gömülü koy, çok iyi")
