@@ -1,0 +1,29 @@
+{% load i18n site_tags %}{% if videos %}
+{# Hasta video yorumları — gömülü oynatıcı (tıklayınca yüklenir: sayfa hızı için önce kapak). youtube-nocookie. #}
+<div class="grid grid-3" data-track-section="video">
+  {% for v in videos %}
+  <figure class="video-embed" style="margin:0">
+    <button type="button" class="video-card" data-yt="{{ v.video_id }}" data-track="youtube"
+            aria-label="{% blocktrans with name=v.author_name %}{{ name }} — patient video review{% endblocktrans %}"
+            style="border:0;padding:0;width:100%;cursor:pointer;background:none">
+      <img src="https://i.ytimg.com/vi/{{ v.video_id }}/hqdefault.jpg" alt="{% blocktrans with name=v.author_name %}{{ name }} — patient video review{% endblocktrans %}" loading="lazy" width="480" height="360">
+      <span class="play" aria-hidden="true"><svg width="18" height="18" fill="#fff" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+    </button>
+    <figcaption class="info"><strong>{{ v.author_name }}</strong> {{ v.country_code|flag }}</figcaption>
+  </figure>
+  {% endfor %}
+</div>
+<script>
+document.querySelectorAll("button[data-yt]").forEach(function (b) {
+  b.addEventListener("click", function () {
+    var f = document.createElement("iframe");
+    f.src = "https://www.youtube-nocookie.com/embed/" + b.dataset.yt + "?autoplay=1&rel=0";
+    f.title = b.getAttribute("aria-label");
+    f.allow = "autoplay; encrypted-media; picture-in-picture";
+    f.allowFullscreen = true;
+    f.style.cssText = "width:100%;aspect-ratio:9/16;max-height:80vh;border:0;border-radius:var(--radius)";
+    b.replaceWith(f);
+  }, { once: true });
+});
+</script>
+{% endif %}

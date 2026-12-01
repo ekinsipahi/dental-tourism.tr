@@ -889,11 +889,150 @@ We follow up on WhatsApp. We plan treatment so that problems do not arise after 
                    "turkey teeth problems", "can turkey teeth be fixed", "turkey teeth repair uk"],
         },
     },
+    # S2 — niyet 2 "dişlerini kestirmek istemiyor". Hekim 1.12: dişler güzellik uğruna kestiriliyor; kompozit lamina ve
+    # bonding ile kesmeden, daha güzel olur. Porselen/e.max ~0,5 mm (<1 mm).
+    "what-are-turkey-teeth": {
+        "group": "POS-2", "kind": "guide", "order": 31, "show_cases": True,
+        "slugs": {"en": "what-are-turkey-teeth"},
+        "en": {
+            "h1": "What are Turkey teeth, and why do healthy teeth get shaved down?",
+            "lead": "\"Turkey teeth\" is the name used, mostly in the UK, for crowns or veneers done in Turkey, often very "
+                    "white and placed after healthy teeth were cut down. Teeth are usually cut to look better quickly. "
+                    "With composite lamina or bonding, a better-looking result is possible without cutting the teeth.",
+            "meta_title": "What Are Turkey Teeth & Why Are Teeth Shaved? | 35 Years' Experience",
+            "meta_description": "What Turkey teeth are, why healthy teeth get shaved or filed down, and how composite lamina and bonding give a natural result without cutting.",
+            "body": """*Written by Dr. Dt. Devrim Biriken Sipahi (35 years in practice) and Dt. Ekin Sipahi, Istanbul. Updated December 2026.*
+
+## What "Turkey teeth" means
+
+"Turkey teeth" is a nickname, used mostly in the UK, for crowns or veneers done in Turkey. The typical picture is a full row of very white teeth, placed after the natural teeth were cut down to make room for them.
+
+## Why healthy teeth get shaved down
+
+Teeth are shaved or filed down mainly to look better, quickly: crowns and thick veneers need space, so the healthy tooth is made smaller to fit them. Enamel that has been cut away does not grow back.
+
+## The same goal without cutting
+
+With composite lamina and bonding we shape and lengthen teeth without cutting them, and the result looks more natural. When porcelain or e.max veneers are the better choice, we remove only about 0.5 mm, less than 1 mm of the tooth surface.
+
+## A natural shade, not the whitest one
+
+We match colour and shape to your face. The aim is teeth that look like your own, not bright-white teeth.
+
+## If you already have Turkey teeth
+
+Problems such as crowns that don't fit the gums or inflamed gums can often be treated. See [Turkey teeth gone wrong: what can be fixed](/guide/turkey-teeth-gone-wrong/).""",
+            "faq": [
+                ["Do Turkey teeth ruin your real teeth?", "When healthy teeth are cut down for crowns or veneers, the "
+                 "enamel that was removed does not grow back. That is why we avoid cutting whenever composite lamina or "
+                 "bonding is enough."],
+                ["Can I get a nicer smile without shaving my teeth?", "Often, yes. Composite lamina and bonding are done "
+                 "without cutting the teeth. Porcelain or e.max veneers need about 0.5 mm, less than 1 mm of the surface."],
+                ["Why are Turkey teeth so white?", "Many people choose, or are offered, the whitest shade. We match the "
+                 "shade to your face so the teeth look natural."],
+            ],
+        },
+        "keywords": {
+            "en": ["what are turkey teeth", "what is turkey teeth", "turkey teeth shaved down", "turkey teeth filed down",
+                   "turkey teeth meaning", "turkey teeth shaved", "turkey teeth filed"],
+        },
+    },
+    # S3 — niyet 1/4. Hekim 1.12: "veneer tabii ki ama duruma göre değerlendirilir, hastanın parafonksiyonel
+    # alışkanlıklarına göre".
+    "veneers-vs-crowns": {
+        "group": "POS-1", "kind": "guide", "order": 32,
+        "slugs": {"en": "veneers-vs-crowns"},
+        "en": {
+            "h1": "Veneers vs crowns: how a dentist decides",
+            "lead": "For healthy front teeth our answer is usually veneers, not crowns. The final choice depends on your "
+                    "teeth and on habits such as grinding or clenching.",
+            "meta_title": "Veneers vs Crowns: How a Dentist Decides | 35 Years' Experience",
+            "meta_description": "Veneers or crowns? How much of the tooth each one needs, why grinding and clenching matter, and when no cutting is needed at all.",
+            "body": """*Written by Dr. Dt. Devrim Biriken Sipahi (35 years in practice) and Dt. Ekin Sipahi, Istanbul. Updated December 2026.*
+
+## The short answer
+
+For healthy front teeth we usually choose veneers rather than crowns. We decide case by case, and habits such as grinding or clenching (parafunctional habits) are part of that decision.
+
+## The difference
+
+- A crown covers the whole tooth.
+- A veneer covers the front surface. With porcelain or e.max veneers we remove only about 0.5 mm, less than 1 mm of the tooth surface.
+- Composite lamina covers the front surface too, and we do it without cutting the tooth at all.
+
+## Why grinding and clenching matter
+
+Grinding and clenching put extra load on the teeth and on whatever is bonded to them. We look for these habits before choosing between veneers and crowns.
+
+## Before you agree to crowns
+
+If you are offered crowns on healthy front teeth, ask why veneers or composite lamina would not be enough. Enamel that has been cut away does not grow back. See [what Turkey teeth are and why teeth get shaved down](/guide/what-are-turkey-teeth/).""",
+            "faq": [
+                ["Are veneers better than crowns?", "For healthy front teeth, usually yes: a veneer needs much less of "
+                 "the tooth. We still decide case by case and check for grinding or clenching."],
+                ["How much tooth is removed for a veneer?", "With porcelain or e.max veneers about 0.5 mm, less than 1 mm "
+                 "of the tooth surface. Composite lamina needs no cutting."],
+            ],
+        },
+        "keywords": {"en": ["veneers vs crowns", "crowns vs veneers", "veneer or crown", "difference between veneers and crowns"]},
+    },
+    # S4 — niyet 1 "alternatif arıyor". Hekim 1.12: "bonding tabii"; edge bonding, bonding, kompozit lamina kesmeden.
+    "composite-bonding-vs-veneers": {
+        "group": "POS-1", "kind": "guide", "order": 33, "show_cases": True,
+        "slugs": {"en": "composite-bonding-vs-veneers"},
+        "en": {
+            "h1": "Composite bonding vs veneers: which do you need?",
+            "lead": "When bonding is enough, we choose bonding: it is done without cutting the teeth. Porcelain or e.max "
+                    "veneers need a minimal reduction of about 0.5 mm and are chosen case by case.",
+            "meta_title": "Composite Bonding vs Veneers: Which One? | 35 Years' Experience",
+            "meta_description": "Bonding, edge bonding and composite lamina without cutting the teeth, or porcelain and e.max veneers with about 0.5 mm reduction: how we choose.",
+            "body": """*Written by Dr. Dt. Devrim Biriken Sipahi (35 years in practice) and Dt. Ekin Sipahi, Istanbul. Updated December 2026.*
+
+## The short answer
+
+When composite bonding can do the job, we choose bonding. It is done without cutting the teeth.
+
+## Bonding, edge bonding and composite lamina
+
+- **Bonding:** composite material shaped directly on the tooth, without cutting it.
+- **Edge bonding:** rebuilds worn or chipped edges and brings back the natural shape.
+- **Composite lamina:** composite veneers over the front of the teeth, also without cutting.
+
+## When porcelain or e.max veneers make sense
+
+Porcelain and e.max veneers need a minimal reduction: about 0.5 mm, less than 1 mm of the tooth surface. Whether they suit you depends on your teeth and on habits such as grinding or clenching.
+
+## A natural result
+
+We match colour and shape to your face, not the whitest shade on the chart. Before and after photos of our own patients are further down this page.
+
+Read more: [composite veneers without cutting the teeth](/treatments/composite-veneers/) · [veneers vs crowns](/guide/veneers-vs-crowns/)""",
+            "faq": [
+                ["Is composite bonding done without cutting the teeth?", "Yes. In our clinic bonding, edge bonding and "
+                 "composite lamina are done without cutting the teeth."],
+                ["What is edge bonding?", "Composite is added to worn or chipped edges to rebuild them and bring back "
+                 "the natural shape, without cutting the tooth."],
+                ["Do porcelain veneers need my teeth to be shaved?", "A minimal reduction: about 0.5 mm, less than 1 mm "
+                 "of the tooth surface."],
+            ],
+        },
+        "keywords": {"en": ["composite bonding vs veneers", "bonding vs veneers", "edge bonding",
+                            "veneers without shaving teeth", "no prep veneers turkey"]},
+    },
 }
 
 # Konumlandırma rehberleri yalnız bu dillerde yazılır (aranma verisi olan diller); diğer dillerde açılmaz/dizine girmez.
 POSITIONING_LANGS = {
-    "turkey-teeth-gone-wrong": ["en"],   # "turkey teeth gone wrong" 2.400/ay (UK); başka dilde aranmıyor
+    "turkey-teeth-gone-wrong": ["en"],        # "turkey teeth gone wrong" 2.400/ay (UK); başka dilde aranmıyor
+    "what-are-turkey-teeth": ["en"],          # what are 1.320 + shaved/filed down 760 (de/sv sürümü sonra)
+    "veneers-vs-crowns": ["en"],              # 1.600/ay UK (es "carillas o coronas" 70 — sonra)
+    "composite-bonding-vs-veneers": ["en"],   # 1.300/ay UK + edge bonding 720
+}
+
+# Rehberde öne alınacak hasta videolarının tedavisi (kompozit: Marissa — hekim 1.12.2026 "gömülü koy, çok iyi")
+POSITIONING_VIDEO = {
+    "what-are-turkey-teeth": "composite-veneers",
+    "composite-bonding-vs-veneers": "composite-veneers",
 }
 
 # G2 / G3: /prices/ ve /prices/<tedavi>/ sayfaları — RAKAM YOK, "uygun, telefonla/WhatsApp'tan kişisel fiyat"

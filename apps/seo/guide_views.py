@@ -74,7 +74,10 @@ def guide_detail(request, slug):
     alternates = {lg: absolute(reverse_in(lg, "guides:detail", {"slug": s})) for lg, s in slugs.items()}
     indexable = not loc.is_fallback and not topic.noindex
     faq = _faq(loc)
-    ctx = pseo_context(request, offset=topic.order, show_cases=topic.show_cases)
+    from apps.seo.topics import POSITIONING_VIDEO
+
+    ctx = pseo_context(request, offset=topic.order, show_cases=topic.show_cases,
+                       prefer_treatment=POSITIONING_VIDEO.get(topic.key))
     if topic.image_id:
         ctx["hero_photo"] = topic.image
     seo = Seo(

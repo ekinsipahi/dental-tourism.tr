@@ -56,7 +56,8 @@
 
 {% page_faq faq=t.faq %}
 
-{% if reviews %}<section class="section section-alt"><div class="wrap"><h2>{% trans "What patients say" %}</h2>{% include "components/reviews.html" %}</div></section>{% endif %}
+{% if videos %}<section class="section"><div class="wrap"><h2>{% trans "What patients say" %}</h2>{% include "components/video_embed.html" %}</div></section>{% endif %}
+{% if reviews %}<section class="section section-alt"><div class="wrap">{% if not videos %}<h2>{% trans "What patients say" %}</h2>{% endif %}{% include "components/reviews.html" %}</div></section>{% endif %}
 
 {% if posts %}
 <section class="section"><div class="wrap">

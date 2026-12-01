@@ -128,14 +128,14 @@ def clinic_bundle(clinic, lang):
             "doctor_loc": doctor.localized(lang) if doctor else None,
             "proof_reviews": list(light_reviews(Review.objects.filter(is_published=True, clinic=clinic).exclude(text=""), lang)
                                   .order_by("-rating", "-created_at")[:3]),
-            "videos": list(light_reviews(Review.objects.filter(is_published=True, clinic=clinic).exclude(video_id=""), lang)[:4]),
+            "videos": list(light_reviews(Review.objects.filter(is_published=True, clinic=clinic).exclude(video_id=""), lang)[:24]),  # öne alma (prefer_treatment) için tamamı; sayfada 4
             "cases": list(BeforeAfterCase.objects.filter(clinic=clinic, is_published=True, patient_consent=True)[:8]),
         }
         caches["local"].set(key, data, 300)
     return data
 
 
-def pseo_context(request, *, offset=0, show_cases=False, photos=6):
+def pseo_context(request, *, offset=0, show_cases=False, photos=6, prefer_treatment=None):
     from apps.clinics.models import Clinic
 
     lang = request.LANGUAGE_CODE
@@ -164,7 +164,11 @@ def pseo_context(request, *, offset=0, show_cases=False, photos=6):
         "tel_url": "tel:" + "".join(ch for ch in (clinic.phone if clinic else "") if ch.isdigit() or ch == "+"),
     }
     if clinic:  # hasta video yorumları (YouTube Shorts kapakları) — her pSEO sayfasında fotoğraf + video
-        ctx["videos"] = bundle.get("videos", [])
+        # Sayfanın tedavisine ait hasta videoları öne (ör. kompozit sayfalarında Marissa) — 1.12.2026
+        vids = bundle.get("videos", [])
+        if prefer_treatment:
+            vids = sorted(vids, key=lambda v: 0 if v.treatment_id and v.treatment.slug == prefer_treatment else 1)
+        ctx["videos"] = vids[:4]
     if show_cases and clinic:
         ctx["cases"] = bundle.get("cases", [])
     return ctx

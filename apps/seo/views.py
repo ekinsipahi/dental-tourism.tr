@@ -150,7 +150,8 @@ def treatment_price(request, slug):
         schema=[s for s in [faq_schema(faq)] if s],
     )
     ctx = pseo_context(request, offset=t.pk + 3, show_cases=t.slug in {"composite-veneers", "hollywood-smile",
-                                                                        "porcelain-veneers", "teeth-whitening"})
+                                                                        "porcelain-veneers", "teeth-whitening"},
+                       prefer_treatment=t.slug)
     if t_loc.image_src:
         ctx["hero_photo"] = {"src": t_loc.image_src, "alt": t_loc.image_alt or t_loc.name}
     ctx.update({

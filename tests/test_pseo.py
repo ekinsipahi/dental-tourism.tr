@@ -119,6 +119,47 @@ class PseoTests(SeededTestCase):
         self.assertNotIn(url, xml)
         self.assertIn("/packages/</loc>", xml)  # paket dizin sayfası haritada kalır
 
+    def test_positioning_guides_render_clean(self):
+        from apps.seo.topics import POSITIONING_LANGS
+
+        for key, langs in POSITIONING_LANGS.items():
+            t = SeoTopic.objects.get(key=key)
+            for lang in langs:
+                with translation.override(lang):
+                    url = reverse("guides:detail", kwargs={"slug": t.localized(lang).slug})
+                r = self.client.get(url)
+                self.assertEqual(r.status_code, 200, url)
+                html = r.content.decode()
+                self.assertEqual(html.count("<h1"), 1, url)
+                self.assertIn('content="index,follow', html, url)
+                vis = _visible(html)
+                self.assertIsNone(MONEY.search(vis), url)
+                self.assertIsNone(re.search(r"(?i)guarant|emergenc|\bcheap", vis), url)
+
+    def test_treatment_videos_embedded_and_preferred(self):
+        # Hekim 1.12.2026: Marissa'nın kompozit lamina videosu gömülü. Tedavi sayfası o tedavinin videolarını
+        # gömülü (tıklayınca youtube-nocookie) gösterir; rehber/fiyat sayfalarında aynı tedavinin videosu öne alınır.
+        from apps.clinics.models import Review
+        from apps.treatments.models import Treatment
+
+        clinic = Clinic.primary()
+        comp = Treatment.objects.get(slug="composite-veneers")
+        other = Treatment.objects.exclude(pk=comp.pk).filter(is_active=True).first()
+        for i in range(5):  # önde duran 5 başka tedavi videosu
+            Review.objects.create(clinic=clinic, treatment=other, author_name=f"P{i}.", video_id=f"other{i}", order=i)
+        Review.objects.create(clinic=clinic, treatment=comp, author_name="Marissa G.", video_id="iVhUafgUj10", order=99)
+        from django.core.cache import caches
+
+        caches["local"].clear()  # klinik paketi (videolar) 5 dk süreç içi önbellekte — önceki testlerden kalmasın
+        with translation.override("en"):
+            url = reverse("treatments:detail", kwargs={"slug": comp.localized("en").slug})
+        html = self.client.get(url).content.decode()
+        self.assertIn('data-yt="iVhUafgUj10"', html)
+        self.assertNotIn('data-yt="other0"', html)
+        self.assertIn("youtube-nocookie.com/embed/", html)
+        guide = self.client.get("/guide/composite-bonding-vs-veneers/").content.decode()
+        self.assertIn("shorts/iVhUafgUj10", guide)  # 4'lü video ızgarasında kompozit videosu öne alındı
+
     def test_aftercare_guide_replaces_guarantee_wording(self):
         # Hekim 1.12.2026: "garanti" yok; takip WhatsApp, ödeme nakit/havale, kredi kartı yok. Eski adresler 301.
         r = self.client.get("/guide/dental-guarantee-aftercare-turkey/")

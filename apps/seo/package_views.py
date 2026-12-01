@@ -121,7 +121,7 @@ def package_treatment(request, slug):
                      (h1, request.path)],
         schema=[s for s in [faq_schema(faq)] + [clinic_schema(o.clinic) for o in offers[:3]] if s],
     )
-    ctx = pseo_context(request, offset=t.pk, show_cases=t.slug in CASE_TREATMENTS)
+    ctx = pseo_context(request, offset=t.pk, show_cases=t.slug in CASE_TREATMENTS, prefer_treatment=t.slug)
     if loc.image_src:
         ctx["hero_photo"] = {"src": loc.image_src, "alt": loc.image_alt or loc.name}
     ctx.update({
