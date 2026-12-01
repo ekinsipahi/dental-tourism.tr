@@ -280,7 +280,7 @@ def sitemap_xml(request):
 SITEMAPS = {
     "pages": StaticSitemap,
     "treatments": TreatmentSitemap,
-    "packages": PackageSitemap,
+    # "packages": tedavi paketi sayfaları noindex (package_views.treatment) — haritada yer almaz.
     "prices": PriceSitemap,
     "origins": OriginSitemap,
     "areas": AreaSitemap,

@@ -82,6 +82,19 @@ class PseoTests(SeededTestCase):
         self.assertIn("Taksim", self.client.get("/dental-clinic/taksim/").content.decode())
         self.assertEqual(self.client.get("/dental-clinic/kadikoy/").status_code, 404)
 
+    def test_treatment_package_pages_are_noindex_and_out_of_sitemap(self):
+        # Paket sayfaları tedavi sayfasıyla aynı sorgularda yarışıyordu (GSC 90 gün, %92 ortak) → dizin dışı.
+        with translation.override("en"):
+            url = reverse("packages:treatment", kwargs={"slug": "dental-implants"})
+            treatment_url = reverse("treatments:detail", kwargs={"slug": "dental-implants"})
+        html = self.client.get(url).content.decode()
+        self.assertIn('content="noindex,follow"', html)
+        self.assertNotIn('<link rel="alternate" hreflang="de"', html)
+        self.assertNotIn("noindex", self.client.get(treatment_url).content.decode())
+        xml = self.client.get("/sitemap.xml").content.decode()
+        self.assertNotIn(url, xml)
+        self.assertIn("/packages/</loc>", xml)  # paket dizin sayfası haritada kalır
+
     def test_single_sitemap_contains_every_section(self):
         xml = self.client.get("/sitemap.xml").content.decode()
         self.assertIn("<urlset", xml)

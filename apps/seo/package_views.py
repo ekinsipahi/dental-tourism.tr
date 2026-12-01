@@ -112,8 +112,11 @@ def package_treatment(request, slug):
         description=_("%(treatment)s package in Istanbul: examination, treatment and aftercare planned around your case "
                       "and travel dates. Fixed written quote, free WhatsApp assessment.") % {"treatment": loc.name},
         canonical=alternates.get(lang) or absolute(request.path),
-        alternates={} if loc.is_fallback else alternates,
-        robots="noindex,follow" if loc.is_fallback else "index,follow,max-image-preview:large",
+        # Tedavi paketi sayfaları dizine girmez (1.12.2026): Search Console 90 gün — gösterimlerinin %92'si aynı
+        # tedavinin tedavi/fiyat sayfasıyla AYNI sorguda (yalnız kendine ait sorgu %8), 80 sayfa 1 tık. "X istanbul"
+        # aramasının tek sahibi tedavi sayfası olsun. Sayfa sitede kalır, bağlantıları izlenir (follow).
+        alternates={},
+        robots="noindex,follow",
         breadcrumbs=[(_("Home"), reverse("core:home")), (_("Dental packages"), reverse("packages:index")),
                      (h1, request.path)],
         schema=[s for s in [faq_schema(faq)] + [clinic_schema(o.clinic) for o in offers[:3]] if s],
