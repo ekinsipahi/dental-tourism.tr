@@ -3266,6 +3266,24 @@ msgid ""
 msgstr ""
 "Naturalny kolor i kształt, dopasowane do twarzy. Nie śnieżnobiałe zęby."
 
+#: templates/components/cta.html:1
+msgid ""
+"Materials, follow-up, what happens if something goes wrong: you get honest "
+"answers directly from the dentist, not a call centre."
+msgstr ""
+"Materiały, opieka po leczeniu, co się dzieje, gdy coś pójdzie nie tak: "
+"uczciwe odpowiedzi otrzymujesz bezpośrednio od dentysty, a nie z call "
+"center."
+
+#: apps/seo/guide_views.py:1
+msgid ""
+"Choosing a clinic, reviews, safety, travel and aftercare — honest guides to "
+"dental treatment in Turkey, written by dentists in Istanbul."
+msgstr ""
+"Wybór kliniki, opinie, bezpieczeństwo, podróż i opieka po leczeniu: rzetelne"
+" poradniki o leczeniu stomatologicznym w Turcji, pisane przez dentystów ze "
+"Stambułu."
+
 #, python-format
 #~ msgid ""
 #~ "Implants, veneers and crowns in Istanbul from a mother-and-son dentist team "

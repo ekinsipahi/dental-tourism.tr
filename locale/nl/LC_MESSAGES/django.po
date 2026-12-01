@@ -3276,6 +3276,23 @@ msgid ""
 msgstr ""
 "Natuurlijke kleur en vorm, passend bij elk gezicht. Geen spierwitte tanden."
 
+#: templates/components/cta.html:1
+msgid ""
+"Materials, follow-up, what happens if something goes wrong: you get honest "
+"answers directly from the dentist, not a call centre."
+msgstr ""
+"Materialen, nazorg, wat er gebeurt als er iets misgaat: u krijgt eerlijke "
+"antwoorden rechtstreeks van de tandarts, niet van een callcenter."
+
+#: apps/seo/guide_views.py:1
+msgid ""
+"Choosing a clinic, reviews, safety, travel and aftercare — honest guides to "
+"dental treatment in Turkey, written by dentists in Istanbul."
+msgstr ""
+"Een kliniek kiezen, beoordelingen, veiligheid, reizen en nazorg: eerlijke "
+"gidsen over tandheelkundige behandeling in Turkije, geschreven door "
+"tandartsen in Istanbul."
+
 #, python-format
 #~ msgid ""
 #~ "Implants, veneers and crowns in Istanbul from a mother-and-son dentist team "

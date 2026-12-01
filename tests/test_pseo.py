@@ -50,9 +50,8 @@ class PseoTests(SeededTestCase):
         self.assertIn("<title>Turkey Teeth Gone Wrong? What Can Be Fixed | 35 Years' Experience", htmllib.unescape(html))
         self.assertIn('content="index,follow', html)
         self.assertIn("instagram.com/p/De126fAoJGH", html)
-        prose = re.search(r'<div class="prose">(.*?)</div>', html, re.S).group(1)
         for bad in ("guarantee", "Guarantee", "emergency", "cheap", "£", "€", "$"):
-            self.assertNotIn(bad, prose, bad)
+            self.assertNotIn(bad, _visible(html), bad)
         self.assertTrue(t.show_cases)
         # başka dilde yazılmadı → o dilin adresi dizine girmez
         with translation.override("de"):
@@ -119,6 +118,50 @@ class PseoTests(SeededTestCase):
         xml = self.client.get("/sitemap.xml").content.decode()
         self.assertNotIn(url, xml)
         self.assertIn("/packages/</loc>", xml)  # paket dizin sayfası haritada kalır
+
+    def test_aftercare_guide_replaces_guarantee_wording(self):
+        # Hekim 1.12.2026: "garanti" yok; takip WhatsApp, ödeme nakit/havale, kredi kartı yok. Eski adresler 301.
+        r = self.client.get("/guide/dental-guarantee-aftercare-turkey/")
+        self.assertEqual(r.status_code, 301)
+        self.assertEqual(r["Location"], "/guide/dental-aftercare-payment-turkey/")
+        r_de = self.client.get("/de/ratgeber/garantie-nachsorge-zahnbehandlung-tuerkei/")
+        self.assertEqual(r_de.status_code, 301)
+        self.assertIn("nachsorge-und-zahlung", r_de["Location"])
+        for lang in ("en", "de", "tr", "ru", "ar"):
+            t = SeoTopic.objects.get(key="dental-guarantee-aftercare")
+            with translation.override(lang):
+                url = reverse("guides:detail", kwargs={"slug": t.localized(lang).slug})
+            html = _visible(self.client.get(url).content.decode())
+            self.assertIsNone(re.search(r"(?i)guarant|garanti|гарант|ضمان", html), url)
+        html = self.client.get("/guide/dental-aftercare-payment-turkey/").content.decode()
+        self.assertIn("bank transfer", html)
+        self.assertIn("We do not accept credit cards", html)
+        with translation.override("en"):
+            price = self.client.get(reverse("prices:detail", kwargs={"slug": "dental-implants"})).content.decode()
+        self.assertNotIn("guarantee", _visible(price).lower())
+
+    def test_aftercare_migration_fixes_clinic_payment_faq(self):
+        import importlib
+
+        from django.apps import apps as django_apps
+
+        from apps.clinics.models import ClinicTranslation
+
+        mig = importlib.import_module("apps.seo.migrations.0006_aftercare_odeme_2026_12_01")
+        clinic = Clinic.primary()
+        faq = [{"question": f"Q{i}", "answer": "x"} for i in range(8)]
+        faq.append({"question": "What payment methods do you accept?", "answer": "We accept cash and credit card payments."})
+        Clinic.objects.filter(pk=clinic.pk).update(faq=faq)
+        de_faq = [dict(f) for f in faq]
+        de_faq[8]["answer"] = "Wir akzeptieren Barzahlung und Kreditkartenzahlung."
+        ClinicTranslation.objects.update_or_create(clinic=clinic, language_code="de", defaults={"faq": de_faq})
+        mig.forwards(django_apps, None)
+        clinic.refresh_from_db()
+        self.assertEqual(clinic.faq[8]["answer"], mig.PAYMENT["en"])
+        self.assertIn("credit cards", clinic.faq[8]["answer"])
+        de = ClinicTranslation.objects.get(clinic=clinic, language_code="de")
+        self.assertEqual(de.faq[8]["answer"], mig.PAYMENT["de"])
+        self.assertNotIn("Kreditkartenzahlung", de.faq[8]["answer"])
 
     def test_zero_impression_area_and_origin_pages_are_noindex(self):
         # 90 gün 0 gösterim alan dil/sayfa çiftleri (apps/seo/dizin_disi.py) dizin dışı, haritada yok; sayfa açık kalır.

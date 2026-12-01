@@ -192,10 +192,10 @@
     "nl": "Welke betaalmethoden accepteert u?"
    },
    "a": {
-    "tr": "Nakit ve kredi kartı ile ödeme kabul ediyoruz.",
-    "en": "We accept cash and credit card payments.",
-    "de": "Wir akzeptieren Barzahlung und Kreditkartenzahlung.",
-    "nl": "Wij accepteren contante betalingen en creditcards."
+    "tr": "Nakit veya banka havalesi kabul ediyoruz. Kredi kartı kabul etmiyoruz. Ödemeniz için fatura alırsınız.",
+    "en": "We accept cash or bank transfer. We do not accept credit cards. You receive an invoice for your payment.",
+    "de": "Wir akzeptieren Barzahlung oder Banküberweisung. Kreditkarten akzeptieren wir nicht. Für Ihre Zahlung erhalten Sie eine Rechnung.",
+    "nl": "We accepteren contant geld of bankoverschrijving. Creditcards accepteren we niet. U ontvangt een factuur voor uw betaling."
    }
   }
  ],

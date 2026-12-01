@@ -3280,6 +3280,22 @@ msgid ""
 "Natural shades and shapes, matched to each face. Not bright-white teeth."
 msgstr "Colore e forma naturali, adatti a ogni viso. Non denti bianchissimi."
 
+#: templates/components/cta.html:1
+msgid ""
+"Materials, follow-up, what happens if something goes wrong: you get honest "
+"answers directly from the dentist, not a call centre."
+msgstr ""
+"Materiali, follow-up, cosa succede se qualcosa va storto: ricevete risposte "
+"oneste direttamente dal dentista, non da un call center."
+
+#: apps/seo/guide_views.py:1
+msgid ""
+"Choosing a clinic, reviews, safety, travel and aftercare — honest guides to "
+"dental treatment in Turkey, written by dentists in Istanbul."
+msgstr ""
+"Scegliere una clinica, recensioni, sicurezza, viaggio e follow-up: guide "
+"oneste sulle cure dentali in Turchia, scritte da dentisti di Istanbul."
+
 #, python-format
 #~ msgid ""
 #~ "Implants, veneers and crowns in Istanbul from a mother-and-son dentist team "

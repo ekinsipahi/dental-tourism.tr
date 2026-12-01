@@ -33,7 +33,7 @@ def guide_index(request):
     lang = get_language()
     guides = _guide_links(lang)
     title, desc = page_meta("guides", _("Dental Tourism Guides 2026 — Turkey & Istanbul, by Dentists"),
-                            _("Choosing a clinic, reviews, safety, travel, guarantee and aftercare — honest guides to "
+                            _("Choosing a clinic, reviews, safety, travel and aftercare — honest guides to "
                               "dental treatment in Turkey, written by dentists in Istanbul."))
     seo = Seo(title=title, description=desc, canonical=absolute(request.path), alternates=alternates_for("guides:index"),
               breadcrumbs=[(_("Home"), reverse("core:home")), (_("Guides"), request.path)],

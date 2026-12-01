@@ -648,47 +648,35 @@ Dental surgery in Turkey is very affordable compared with Western Europe. The co
     # ── G10 ───────────────────────────────────────────────────────────────
     "dental-guarantee-aftercare": {
         "group": "G10", "kind": "trust", "order": 12,
-        "slugs": {"en": "dental-guarantee-aftercare-turkey", "de": "garantie-nachsorge-zahnbehandlung-tuerkei",
-                  "nl": "garantie-nazorg-tandarts-turkije", "fr": "garantie-suivi-soins-dentaires-turquie",
-                  "it": "garanzia-assistenza-dentista-turchia", "es": "garantia-seguimiento-dental-turquia",
-                  "pl": "gwarancja-opieka-leczenie-zebow-turcja", "ru": "garantiya-lechenie-zubov-turciya",
-                  "uk": "garantiya-likuvannya-zubiv-turechchyna", "ar": "daman-wa-mutabaat-ilaj-al-asnan",
-                  "sv": "garanti-eftervard-tandvard-turkiet", "da": "garanti-efterbehandling-tyrkiet",
-                  "no": "garanti-oppfolging-tannbehandling-tyrkia", "ro": "garantie-tratament-dentar-turcia", "bg": "garantsiya-dentalno-lechenie-turtsiya",
-                  "az": "dis-mualicesi-zemanet", "tr": "dis-tedavisi-garanti-takip"},
+        "slugs": {"en": "dental-aftercare-payment-turkey", "de": "nachsorge-und-zahlung-zahnbehandlung-tuerkei", "nl": "nazorg-en-betaling-tandbehandeling-turkije", "fr": "suivi-et-paiement-soins-dentaires-turquie", "it": "assistenza-post-cura-e-pagamento-dentista-turchia", "es": "seguimiento-y-pago-tratamiento-dental-turquia", "pl": "opieka-po-leczeniu-i-platnosc-stomatolog-turcja", "ru": "posleduyushchee-nablyudenie-i-oplata-lechenie-zubov-turtsiya", "uk": "pislya-likuvannya-ta-oplata-likuvannya-zubiv-turechchyna", "ar": "mutabaat-wa-dafa-ilaj-asnan-turkiya", "sv": "eftervard-och-betalning-tandbehandling-turkiet", "da": "efterbehandling-og-betaling-tandbehandling-tyrkiet", "no": "oppfolging-og-betaling-tannbehandling-tyrkia", "ro": "ingrijire-ulterioara-plata-tratament-dentar-turcia", "bg": "nablyudenie-i-plashtane-lechenie-na-zubi-turtsiya", "az": "turkiyede-dis-mualicesi-sonrasi-izleme-ve-odenis", "tr": "turkiyede-dis-tedavisi-sonrasi-takip-ve-odeme"},
+        # 1.12.2026 hekimden: takip WhatsApp'ta; sorun çıkmayacak şekilde planlanır, çıkarsa hasta Türkiye'ye
+        # döndüğünde düzeltilir (implant dahil); ödeme nakit veya banka havalesi, kredi kartı YOK, fatura kesilir.
+        # "Garanti" ifadesi kullanılmaz (eski metindeki yazılı garanti / kredi kartı / taksit / yerel hekim koordinasyonu
+        # hekimden gelmemişti — kaldırıldı). Eski adresler 301 (seo/migrations/0006_aftercare).
         "en": {
-            "h1": "Guarantee, aftercare and payment for dental treatment in Turkey",
-            "lead": "What happens after you fly home matters as much as the treatment. Here is how our written guarantee, "
-                    "aftercare and payment work.",
-            "meta_title": "Dental Treatment in Turkey: Guarantee & Aftercare Explained",
-            "meta_description": "What a written dental guarantee should cover, how aftercare works once you're home and how payment is handled — with fixed quotes and no hidden costs.",
-            "body": """## Written guarantee
+            "h1": "Aftercare and payment for dental treatment in Turkey",
+            "lead": "What happens after you fly home matters as much as the treatment itself. Here is how follow-up and "
+                    "payment work at our clinic in Istanbul.",
+            "meta_title": "Dental Treatment in Turkey: Aftercare & Payment Explained",
+            "meta_description": "How follow-up works once you are home, what happens if a problem appears, and how to pay: cash or bank transfer, with an invoice.",
+            "body": """## Follow-up on WhatsApp
 
-You receive a written treatment plan and the guarantee information for your treatment before it starts. If there is a technical problem with our work, we fix it.
+After your treatment we stay in touch on WhatsApp. Send us a message or a photo whenever you have a question.
 
-## Aftercare when you are back home
+## If a problem appears
 
-Follow-up continues on WhatsApp and email. If needed, we coordinate with a local dentist in your country and guide you by video call.
+We plan and finish every treatment so that problems do not arise after you leave. If one does, we fix it when you are back in Turkey. This applies to implants as well as other treatments.
 
-## Payment options
+## Payment
 
-We accept cash and credit card. Your quote is fixed — the price agreed at the start is the price you pay. Ask us about paying in instalments for larger plans.""",
+We accept cash or bank transfer. We do not accept credit cards. You receive an invoice for your payment.""",
             "faq": [
-                ["What if something goes wrong after I return home?", "Message us on WhatsApp with photos. We assess the "
-                 "situation, coordinate with a local dentist if needed and plan any correction with you."],
+                ["What if something goes wrong after I return home?", "Message us on WhatsApp with photos. If treatment "
+                 "is needed, we fix it when you are back in Turkey."],
+                ["Can I pay by credit card?", "No. We accept cash or bank transfer, and you receive an invoice."],
             ],
         },
-        "keywords": {
-            "en": ["dental treatment turkey guarantee", "dental work turkey warranty", "dental aftercare turkey",
-                   "dental treatment turkey payment plan", "dental treatment turkey finance"],
-            "de": ["zahnbehandlung türkei garantie", "zahnbehandlung türkei nachsorge"],
-            "nl": ["tandarts turkije garantie", "tandarts turkije nazorg"], "fr": ["soins dentaires turquie garantie"],
-            "it": ["dentista turchia garanzia"], "es": ["tratamiento dental turquía garantía"],
-            "pl": ["leczenie zębów turcja gwarancja"], "ru": ["лечение зубов турция гарантия"],
-            "uk": ["лікування зубів туреччина гарантія"], "ar": ["ضمان علاج الأسنان في تركيا"],
-            "sv": ["tandvård turkiet garanti"], "da": ["tandbehandling tyrkiet garanti"], "no": ["tannbehandling tyrkia garanti"],
-            "ro": ["tratament dentar turcia garantie"], "bg": ["лечение на зъби турция гаранция"], "az": ["diş müalicəsi zəmanət"], "tr": ["diş tedavisi garanti", "implant garantisi"],
-        },
+        "keywords": {"en": ["dental aftercare turkey", "what if dental work in turkey goes wrong", "dental treatment turkey payment"], "de": ["Nachsorge Zahnbehandlung Türkei", "Probleme nach Zahnbehandlung in der Türkei"], "nl": ["nazorg tandbehandeling Turkije", "problemen na tandarts in Turkije"], "fr": ["suivi après soins dentaires en Turquie", "problème après dentiste en Turquie"], "it": ["controlli dopo cure dentali in Turchia", "problemi dopo dentista in Turchia"], "es": ["seguimiento tratamiento dental en Turquía", "problemas después del dentista en Turquía"], "pl": ["opieka po leczeniu zębów w Turcji", "problemy po leczeniu stomatologicznym w Turcji"], "ru": ["наблюдение после лечения зубов в Турции", "проблемы после лечения зубов в Турции"], "uk": ["спостереження після лікування зубів у Туреччині", "проблеми після лікування зубів у Туреччині"], "ar": ["المتابعة بعد علاج الأسنان في تركيا", "مشاكل بعد علاج الأسنان في تركيا"], "sv": ["eftervård tandbehandling Turkiet", "problem efter tandläkare i Turkiet"], "da": ["opfølgning efter tandbehandling i Tyrkiet", "problemer efter tandlæge i Tyrkiet"], "no": ["oppfølging etter tannbehandling i Tyrkia", "problemer etter tannlege i Tyrkia"], "ro": ["îngrijire după tratament dentar în Turcia", "probleme după dentist în Turcia"], "bg": ["проследяване след лечение на зъби в Турция", "проблеми след зъболекар в Турция"], "az": ["Türkiyədə diş müalicəsindən sonra izləmə", "Türkiyədə diş müalicəsindən sonra problem"], "tr": ["Türkiye'de diş tedavisi sonrası takip", "Türkiye'de diş tedavisi sonrası sorun"]},
     },
     "smile-gallery": {
         "group": "G10", "kind": "gallery", "order": 13, "show_cases": True,

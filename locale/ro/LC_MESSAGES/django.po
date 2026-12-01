@@ -3280,6 +3280,23 @@ msgstr ""
 "Culoare și formă naturale, potrivite fiecărui chip. Nu dinți de un alb "
 "strălucitor."
 
+#: templates/components/cta.html:1
+msgid ""
+"Materials, follow-up, what happens if something goes wrong: you get honest "
+"answers directly from the dentist, not a call centre."
+msgstr ""
+"Materiale, monitorizare, ce se întâmplă dacă ceva nu merge bine: primiți "
+"răspunsuri sincere direct de la medicul stomatolog, nu de la un call center."
+
+#: apps/seo/guide_views.py:1
+msgid ""
+"Choosing a clinic, reviews, safety, travel and aftercare — honest guides to "
+"dental treatment in Turkey, written by dentists in Istanbul."
+msgstr ""
+"Alegerea unei clinici, recenzii, siguranță, călătorie și îngrijire "
+"ulterioară: ghiduri sincere despre tratamentul dentar în Turcia, scrise de "
+"medici stomatologi din Istanbul."
+
 #, python-format
 #~ msgid ""
 #~ "Implants, veneers and crowns in Istanbul from a mother-and-son dentist team "
