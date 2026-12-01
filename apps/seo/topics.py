@@ -260,7 +260,7 @@ A luxury waiting room does not make a better dentist. What you should expect fro
             "fr": ["meilleure clinique dentaire turquie", "clinique dentaire turquie avis"],
             "it": ["migliore clinica dentale turchia", "clinica dentale turchia recensioni"],
             "es": ["mejor clínica dental turquía", "clínica dental turquía opiniones"],
-            "pl": ["najlepsza klinika stomatologiczna turcja", "dentysta turcja opinie"],
+            "pl": ["najlepsza klinika stomatologiczna turcja", "dentysta turcja opinie", "zęby w turcji opinie"],
             "ru": ["лучшая стоматология в турции", "стоматология турция отзывы"],
             "uk": ["краща стоматологія туреччини", "стоматологія туреччина відгуки"],
             "ar": ["أفضل عيادة أسنان في تركيا", "تقييمات عيادات الأسنان في تركيا"],
@@ -762,7 +762,7 @@ After implants or surgery, plan a quiet day: avoid alcohol, hot baths and intens
                     "don't fit the gums, inflamed gums and pain can be repaired: the old crowns come off, the gums are "
                     "treated and new teeth are made, as in the case below. Enamel that has been cut away does not grow back.",
             "meta_title": "Turkey Teeth Gone Wrong? What Can Be Fixed | 35 Years' Experience",
-            "meta_description": "Ill-fitting crowns, inflamed gums, shaved-down teeth: what can be repaired after Turkey teeth and how to avoid it. A real case from our Istanbul clinic.",
+            "meta_description": "Turkey teeth gone wrong? Ill-fitting crowns, inflamed gums, shaved-down teeth: what can be repaired and how to avoid it. A real case from our Istanbul clinic.",
             "body": """*Written by Dr. Dt. Devrim Biriken Sipahi (35 years in practice) and Dt. Ekin Sipahi, Istanbul. Updated December 2026.*
 
 ## What "Turkey teeth gone wrong" usually looks like
@@ -778,9 +778,11 @@ After implants or surgery, plan a quiet day: avoid alcohol, hot baths and intens
 
 We removed the old crowns and took a digital impression. A gingivectomy brought back a healthy gum line after the damage that had built up over time. Her new crowns were made in e.max and on zirconia frameworks. The whole treatment took one week in Istanbul.
 
-In [her video on Instagram](https://www.instagram.com/p/De126fAoJGH/) she tells the story in her own words, with English subtitles. Her before and after photos are further down this page.
+In [her video on Instagram](https://www.instagram.com/p/De126fAoJGH/) she tells the story in her own words, with English subtitles. Her Turkey teeth before and after pictures are further down this page.
 
 ## What can be fixed, and what can't
+
+If you regret your Turkey teeth, it helps to know what Turkey teeth repair can and cannot do.
 
 | Problem | Can it be fixed? |
 |---|---|
@@ -836,14 +838,14 @@ We follow up on WhatsApp. We plan treatment so that problems do not arise after 
                     "white and placed after healthy teeth were cut down. Teeth are usually cut to look better quickly. "
                     "With composite lamina or bonding, a better-looking result is possible without cutting the teeth.",
             "meta_title": "What Are Turkey Teeth? Why Teeth Are Cut | 35 Years' Experience",
-            "meta_description": "What Turkey teeth are, why healthy teeth get shaved or filed down, and how composite lamina and bonding give a natural result without cutting.",
+            "meta_description": "What are Turkey teeth? Why healthy teeth get shaved or filed down, and how composite lamina and bonding give a natural result without cutting.",
             "body": """*Written by Dr. Dt. Devrim Biriken Sipahi (35 years in practice) and Dt. Ekin Sipahi, Istanbul. Updated December 2026.*
 
-## What "Turkey teeth" means
+## Turkey teeth meaning
 
 "Turkey teeth" is a nickname, used mostly in the UK, for crowns or veneers done in Turkey. The typical picture is a full row of very white teeth, placed after the natural teeth were cut down to make room for them.
 
-## Why healthy teeth get shaved down
+## Turkey teeth shaved down or filed down: why it happens
 
 Teeth are shaved or filed down mainly to look better, quickly: crowns and thick veneers need space, so the healthy tooth is made smaller to fit them. Enamel that has been cut away does not grow back.
 
@@ -859,6 +861,8 @@ We match colour and shape to your face. The aim is teeth that look like your own
 
 Problems such as crowns that don't fit the gums or inflamed gums can often be treated. See [Turkey teeth gone wrong: what can be fixed](/guide/turkey-teeth-gone-wrong/).""",
             "faq": [
+                ["What is Turkey teeth?", "A nickname, used mostly in the UK, for crowns or veneers done in Turkey, often very "
+                 "white and placed after the natural teeth were cut down."],
                 ["Do Turkey teeth ruin your real teeth?", "When healthy teeth are cut down for crowns or veneers, the "
                  "enamel that was removed does not grow back. That is why we avoid cutting whenever composite lamina or "
                  "bonding is enough."],
@@ -880,14 +884,14 @@ Problems such as crowns that don't fit the gums or inflamed gums can often be tr
             "lead": "For healthy front teeth our answer is usually veneers, not crowns. The final choice depends on your "
                     "teeth and on habits such as grinding or clenching.",
             "meta_title": "Veneers vs Crowns: How a Dentist Decides | 35 Years' Experience",
-            "meta_description": "Veneers or crowns? How much of the tooth each one needs, why grinding and clenching matter, and when no cutting is needed at all.",
+            "meta_description": "Veneers vs crowns: how much of the tooth each one needs, why grinding and clenching matter, and when no cutting is needed at all.",
             "body": """*Written by Dr. Dt. Devrim Biriken Sipahi (35 years in practice) and Dt. Ekin Sipahi, Istanbul. Updated December 2026.*
 
 ## The short answer
 
 For healthy front teeth we usually choose veneers rather than crowns. We decide case by case, and habits such as grinding or clenching (parafunctional habits) are part of that decision.
 
-## The difference
+## The difference between veneers and crowns
 
 - A crown covers the whole tooth.
 - A veneer covers the front surface. With porcelain or e.max veneers we remove only about 0.5 mm, less than 1 mm of the tooth surface.
@@ -903,6 +907,8 @@ If you are offered crowns on healthy front teeth, ask why veneers or composite l
             "faq": [
                 ["Are veneers better than crowns?", "For healthy front teeth, usually yes: a veneer needs much less of "
                  "the tooth. We still decide case by case and check for grinding or clenching."],
+                ["Veneer or crown: which should I choose?", "For healthy front teeth, usually a veneer. We decide case by "
+                 "case after the examination, also looking at habits such as grinding or clenching."],
                 ["How much tooth is removed for a veneer?", "With porcelain or e.max veneers about 0.5 mm, less than 1 mm "
                  "of the tooth surface. Composite lamina needs no cutting."],
             ],
@@ -918,20 +924,20 @@ If you are offered crowns on healthy front teeth, ask why veneers or composite l
             "lead": "When bonding is enough, we choose bonding: it is done without cutting the teeth. Porcelain or e.max "
                     "veneers need a minimal reduction of about 0.5 mm and are chosen case by case.",
             "meta_title": "Composite Bonding vs Veneers: Which One? | 35 Years' Experience",
-            "meta_description": "Bonding, edge bonding and composite lamina without cutting the teeth, or porcelain and e.max veneers with about 0.5 mm reduction: how we choose.",
+            "meta_description": "Composite bonding vs veneers: bonding, edge bonding and composite lamina without cutting, or porcelain and e.max veneers with about 0.5 mm reduction.",
             "body": """*Written by Dr. Dt. Devrim Biriken Sipahi (35 years in practice) and Dt. Ekin Sipahi, Istanbul. Updated December 2026.*
 
 ## The short answer
 
 When composite bonding can do the job, we choose bonding. It is done without cutting the teeth.
 
-## Bonding, edge bonding and composite lamina
+## Veneers without shaving teeth: bonding, edge bonding and composite lamina
 
 - **Bonding:** composite material shaped directly on the tooth, without cutting it.
 - **Edge bonding:** rebuilds worn or chipped edges and brings back the natural shape.
 - **Composite lamina:** composite veneers over the front of the teeth, also without cutting.
 
-## When porcelain or e.max veneers make sense
+## No-prep veneers? Porcelain and e.max need a minimal reduction
 
 Porcelain and e.max veneers need a minimal reduction: about 0.5 mm, less than 1 mm of the tooth surface. Whether they suit you depends on your teeth and on habits such as grinding or clenching.
 
@@ -945,8 +951,8 @@ Read more: [composite veneers without cutting the teeth](/treatments/composite-v
                  "composite lamina are done without cutting the teeth."],
                 ["What is edge bonding?", "Composite is added to worn or chipped edges to rebuild them and bring back "
                  "the natural shape, without cutting the tooth."],
-                ["Do porcelain veneers need my teeth to be shaved?", "A minimal reduction: about 0.5 mm, less than 1 mm "
-                 "of the tooth surface."],
+                ["Do they shave your teeth for veneers?", "For composite lamina and bonding, no. For porcelain or e.max veneers "
+                 "we remove only about 0.5 mm, less than 1 mm of the tooth surface."],
             ],
         },
         "keywords": {"en": ["composite bonding vs veneers", "bonding vs veneers", "edge bonding",
@@ -962,8 +968,10 @@ Read more: [composite veneers without cutting the teeth](/treatments/composite-v
             "lead": "We are a family clinic in Şişli, Istanbul. Our approach is simple: keep your own teeth whenever "
                     "possible, and do only the treatment you need.",
             "meta_title": "Save Your Natural Teeth | 35 Years' Experience, Istanbul",
-            "meta_description": "A family dental clinic in Istanbul that keeps your own teeth first: no cutting for composite, natural shades, and only the treatment you need.",
+            "meta_description": "An alternative to Turkey teeth: a family dental clinic in Istanbul that keeps your own teeth first, with no cutting for composite and natural shades.",
             "body": """*Dr. Dt. Devrim Biriken Sipahi (35 years in practice) and Dt. Ekin Sipahi, Istanbul.*
+
+Looking for an alternative to Turkey teeth? We practise conservative, minimally invasive dentistry with an ethical approach: your natural teeth come first.
 
 ## Four principles
 
@@ -1018,6 +1026,14 @@ POSITIONING_LANGS = {
     "veneers-vs-crowns": ["en", "es"],              # 1.600/ay UK (es "carillas o coronas" 70 — sonra)
     "composite-bonding-vs-veneers": ["en"],   # 1.300/ay UK + edge bonding 720
     "save-your-natural-teeth": ["en"],        # merkez (aranma hedefi yok; senin 4 ilken)
+}
+
+# Tedavi sayfasından ilgili konumlandırma rehberlerine iç bağlantı (yalnız rehberin yazıldığı dillerde görünür)
+TREATMENT_GUIDES = {
+    "composite-veneers": ["composite-bonding-vs-veneers", "what-are-turkey-teeth"],
+    "porcelain-veneers": ["veneers-vs-crowns", "composite-bonding-vs-veneers"],
+    "zirconia-crowns": ["veneers-vs-crowns"],
+    "hollywood-smile": ["what-are-turkey-teeth", "turkey-teeth-gone-wrong"],
 }
 
 # Rehberde öne alınacak hasta videolarının tedavisi (kompozit: Marissa — hekim 1.12.2026 "gömülü koy, çok iyi")

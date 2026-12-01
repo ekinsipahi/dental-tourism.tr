@@ -181,6 +181,23 @@ class PseoTests(SeededTestCase):
         self.assertIn("We do not accept credit cards", html)
         self.assertFalse(SeoTopic.objects.filter(key="teeth-done-in-turkey", is_active=True).exists())
 
+    def test_treatment_pages_link_to_positioning_guides(self):
+        # İç bağlantı: tedavi sayfası → ilgili rehber (yalnız rehberin yazıldığı dilde)
+        from apps.treatments.models import Treatment
+
+        t = Treatment.objects.get(slug="porcelain-veneers")
+        with translation.override("en"):
+            en = self.client.get(reverse("treatments:detail", kwargs={"slug": t.localized("en").slug})).content.decode()
+        self.assertIn('href="/guide/veneers-vs-crowns/"', en)
+        self.assertIn('href="/guide/composite-bonding-vs-veneers/"', en)
+        with translation.override("es"):
+            es = self.client.get(reverse("treatments:detail", kwargs={"slug": t.localized("es").slug})).content.decode()
+        self.assertIn("carillas-o-coronas", es)                    # es sürümü var
+        self.assertNotIn("composite-bonding-vs-veneers", es)        # es sürümü yok → bağlantı da yok
+        guide = self.client.get("/guide/composite-bonding-vs-veneers/").content.decode()
+        self.assertIn("Veneers without shaving teeth", guide)
+        self.assertIn("Do they shave your teeth for veneers?", guide)
+
     def test_composite_page_says_no_cutting_and_minimal_porcelain(self):
         # Hekim 1.12.2026: kompozit laminada hiç kesilmez; porselen/e.max ~0,5 mm (<1 mm). Eski "In most cases…" yok.
         from apps.treatments.models import Treatment

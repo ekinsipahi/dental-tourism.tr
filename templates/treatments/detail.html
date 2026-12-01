@@ -56,6 +56,8 @@
 
 {% page_faq faq=t.faq %}
 
+{% if guides %}<section class="section" style="padding-top:0"><div class="wrap"><h2>{% trans "Guides" %}</h2>
+  <div class="chips">{% for g in guides %}<a class="chip" href="{{ g.url }}" data-track="nav">{{ g.h1 }}</a>{% endfor %}</div></div></section>{% endif %}
 {% if videos %}<section class="section"><div class="wrap"><h2>{% trans "What patients say" %}</h2>{% include "components/video_embed.html" %}</div></section>{% endif %}
 {% if reviews %}<section class="section section-alt"><div class="wrap">{% if not videos %}<h2>{% trans "What patients say" %}</h2>{% endif %}{% include "components/reviews.html" %}</div></section>{% endif %}
 

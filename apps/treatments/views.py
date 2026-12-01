@@ -74,6 +74,20 @@ def treatment_detail(request, slug):
     reviews = memo(f"treatment-reviews:{t.pk}:{lang}", 300,
                    lambda: list(light_reviews(Review.objects.filter(is_published=True, treatment=t).exclude(text=""), lang)[:6]),
                    model=Treatment)
+    # İlgili konumlandırma rehberleri (iç bağlantı) — yalnız bu dilde yazılmış olanlar
+    from apps.seo.topics import TREATMENT_GUIDES
+
+    def _guides():
+        from apps.seo.models import SeoTopic
+
+        keys = TREATMENT_GUIDES.get(t.slug, [])
+        if not keys:
+            return []
+        qs = with_translations(SeoTopic.objects.filter(key__in=keys, is_active=True, noindex=False), lang)
+        locs = {loc.object.key: loc for loc in localize_list(qs, lang, fallback=False)}
+        return [{"url": reverse("guides:detail", kwargs={"slug": locs[k].slug}), "h1": locs[k].h1} for k in keys if k in locs]
+
+    guides = memo(f"treatment-guides:{t.pk}:{lang}", 300, _guides, model=Treatment)
     # Bu tedavinin hasta video yorumları — sayfaya gömülü (ör. kompozit veneer: Marissa; hekim 1.12.2026)
     videos = memo(f"treatment-videos:{t.pk}:{lang}", 300,
                   lambda: list(light_reviews(Review.objects.filter(is_published=True, treatment=t).exclude(video_id=""), lang)[:3]),
@@ -110,7 +124,7 @@ def treatment_detail(request, slug):
     bundle = clinic_bundle(clinic, lang) if clinic else {}
     return render(request, "treatments/detail.html", {
         "seo": seo, "t": loc, "offers": offers, "doctor": bundle.get("doctor"), "doctor_loc": bundle.get("doctor_loc"),
-        "city_pages": city_pages, "posts": posts, "reviews": reviews, "videos": videos,
+        "city_pages": city_pages, "posts": posts, "reviews": reviews, "videos": videos, "guides": guides,
         "related": related_treatments(t, lang), "page_type": "treatment",
         "package_url": reverse("packages:treatment", kwargs={"slug": loc.slug}),
     })
