@@ -88,3 +88,18 @@ class ClinicIdentityTests(SeededTestCase):
         mig.forwards(django_apps, None)
         c.refresh_from_db()
         self.assertEqual((c.street_address, float(c.longitude), c.maps_url), ("Elle yazılan", 29.0, "https://example.com/harita"))
+
+
+class Saatler0723Tests(SeededTestCase):
+    """Hekim 5.12.2026: klinik her gün 07:00–23:00 açık — klinik kaydı ve merkez rehberi (clinics/0015)."""
+
+    def test_migration_updates_hours(self):
+        import importlib
+
+        from django.apps import apps as django_apps
+
+        mig = importlib.import_module("apps.clinics.migrations.0015_saatler_07_23_2026_12_05")
+        c = Clinic.primary()
+        Clinic.objects.filter(pk=c.pk).update(opening_hours=["Mo-Su 05:00-23:59"])
+        mig.ileri(django_apps, None)
+        self.assertEqual(Clinic.objects.get(pk=c.pk).opening_hours, ["Mo-Su 07:00-23:00"])

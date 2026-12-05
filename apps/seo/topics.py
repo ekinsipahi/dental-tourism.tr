@@ -1002,7 +1002,7 @@ We recommend a treatment only when the examination shows it is needed. Veneers o
 
 ## Who we are
 
-Dr. Dt. Devrim Biriken Sipahi has been practising for 35 years; Dt. Ekin Sipahi is the second generation of the family in dentistry. The clinic is in Şişli, Istanbul, open every day from 05:00 to midnight. Patient reviews and videos are on [Instagram](https://www.instagram.com/drdevrimbirikensipahi/).""",
+Dr. Dt. Devrim Biriken Sipahi has been practising for 35 years; Dt. Ekin Sipahi is the second generation of the family in dentistry. The clinic is in Şişli, Istanbul, open every day from 07:00 to 23:00. Patient reviews and videos are on [Instagram](https://www.instagram.com/drdevrimbirikensipahi/).""",
             "faq": [
                 ["Do you cut healthy teeth for veneers?", "Composite lamina, bonding and edge bonding are done without "
                  "cutting the teeth. Porcelain or e.max veneers need about 0.5 mm, less than 1 mm of the tooth surface."],
