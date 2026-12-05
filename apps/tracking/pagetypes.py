@@ -24,7 +24,8 @@ _RULES = {
     "drd": [  # drdevrim.com (Nuxt): TR kökte, diğer diller /lang/<kod>/
         (r"^/(?:lang/[a-z]{2}/?)?$", "home"),
         (r"^/(?:en/dentist|de/zahnarzt|ru/stomatolog|uk/stomatolog|bg/zabolekar|disci|haftasonu|en-iyi-disci|"
-         r"uzman-dis-hekimi|prof-dis-hekimi|estetik-dis-klinigi)(?:/|$)", "pseo-area"),
+         r"uzman-dis-hekimi|prof-dis-hekimi|estetik-dis-klinigi|acik-disci|pazar-acik-disci|bayramda-acik-disci)(?:/|$)",
+         "pseo-area"),
         (r"^/hizmetler/", "treatment"),
         (r"^/doktorlar", "doctor"),
         (r"^/iletisim", "contact"),
@@ -41,22 +42,48 @@ _RULES = {
         (r"/(?:acil-dis|emergency|notfall|urgence|urgenza|urgencia)", "emergency"),   # "acil diş hekimi" — şimdi, hemen
         (r"/(?:neden-biz|why-us|warum-wir|waarom-wij|pourquoi|perche|por-que|dlaczego|pochemu|zashto)", "about"),
         (r"/sisli-dis-(?:hekimi|klinigi)", "pseo-area"),
+        (r"^/(?:(?:hafta-sonu|bayramda|gece|pazar)-)?acik-disci(?:/|$)", "pseo-area"),   # niyet + açık dişçi aileleri
         (r"/(?:kvkk|privacy|accounts|gizlilik)/", "page"),
         (r"/(?:soru-cevap|question-and-answer)/", "qa"),
         (r"/blog/", "blog"),
         (r"^/(?:[a-z]{2}/)?[a-z0-9-]+/?$", "treatment"),  # kategori sayfaları (8 tedavi slug'ı)
+        # pSEO (pseo uygulaması, 26.11.2026): /<aile>/<ilçe>/[<semt>/] — bölge ya da tedavi+bölge; ayrımı pseo_kind yapar
+        (r"^/[a-z0-9-]{3,}/[a-z0-9-]+/(?:[a-z0-9-]+/)?$", "pseo-area"),
     ],
 }
 _COMPILED = {site: [(re.compile(p), t) for p, t in rules] for site, rules in _RULES.items()}
 
 
-def page_type_for(site, path, hint=""):
-    """hint: sayfanın kendi bildirdiği tür (dentaltourism şablonları PAGE_TYPE gönderir) — varsa o kazanır."""
-    if hint:
-        return str(hint)[:40]
-    if site == "drd":   # /lang/en/hizmetler/… → /hizmetler/… (dil öneki tür belirlemez)
-        path = re.sub(r"^/lang/[a-z]{2}(?=/|$)", "", path or "/") or "/"
+# Kardeş sitelerin anlam taşımayan ipuçları: devrimbirikensipahi pSEO şablonu "pseo", drdevrim bilinmeyen rota "other".
+# Bunlarda türü yol kuralları belirler; yoksa motor sayfayı tanımaz ve hiç kanıt üretmez (5.12.2026: dbs'in 374 pSEO
+# sayfasının tamamı — /implant-tedavisi/<ilçe>/ dahil — bu yüzden boştu).
+_GENERIC_HINTS = {"pseo", "other", "page", "legal"}
+
+
+def _by_rules(site, path):
     for pattern, kind in _COMPILED.get(site, ()):
         if pattern.search(path or "/"):
             return kind
     return "page"
+
+
+def page_type_for(site, path, hint=""):
+    """hint: sayfanın kendi bildirdiği tür (dentaltourism şablonları PAGE_TYPE gönderir) — anlamlıysa o kazanır.
+    Kardeş sitelerde bölge sayfası tedavi ailesindeyse (/implant-tedavisi/fatih/) tür "treatment-city" olur."""
+    hint = str(hint or "")[:40]
+    path = path or "/"
+    if site == "drd":   # /lang/en/hizmetler/… → /hizmetler/… (dil öneki tür belirlemez)
+        path = re.sub(r"^/lang/[a-z]{2}(?=/|$)", "", path) or "/"
+    if site == "dt":
+        return hint or _by_rules(site, path)
+    if hint and hint not in _GENERIC_HINTS:
+        kind = hint
+    else:
+        kind = _by_rules(site, path)
+        if hint == "pseo" and kind != "emergency":   # /acil-disci/<ilçe>/ ve /acil-dis-hekimi/ "emergency" kalır
+            kind = "pseo-area"
+    if kind == "pseo-area":
+        from apps.persona.pages import pseo_kind
+
+        kind = pseo_kind(path)
+    return kind

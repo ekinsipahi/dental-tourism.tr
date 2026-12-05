@@ -510,14 +510,12 @@ def _page_type(session, page_url, hint=""):
 
     from .pages import page_type_of
 
-    if hint:
-        return str(hint)[:30]
     if not page_url:
-        return ""
-    try:
-        return page_type_of(getattr(session, "site", "dt"), urlparse(page_url).path or "/")
+        return str(hint or "")[:30]
+    try:   # ipucu da aynı sözlükten geçer: kardeş sitenin "pseo" / "other" ipucu yol kurallarıyla anlamlandırılır
+        return page_type_of(getattr(session, "site", "dt"), urlparse(page_url).path or "/", hint)[:30]
     except Exception:  # noqa: BLE001
-        return ""
+        return str(hint or "")[:30]
 
 
 # İletişim tıklamaları → kanıt: (persona ağırlıkları, etiket, sayaçla zaten puanlanıyor mu?).

@@ -27,8 +27,10 @@ Her sayfa ziyaret başına en fazla REPEAT_CAP kez sayılır (yenilemek skoru ş
 """
 import re
 
+from django.conf import settings
 from django.core.cache import cache
 from django.urls import Resolver404, resolve
+from django.utils import translation
 
 from .models import (PERSONA_FEAR, PERSONA_PREMIUM, PERSONA_PRICE, PERSONA_QUALITY, PERSONA_READY,
                      PERSONA_SHAME, PERSONA_SKEPTIC, PERSONA_TRUST, PERSONA_URGENCY)
@@ -77,17 +79,41 @@ PSEO_FAMILY_SIGNALS = {
     "prof-dis-hekimi": {PERSONA_QUALITY: 0.7, PERSONA_PREMIUM: 0.4, PERSONA_TRUST: 0.3},
     "estetik-dis-klinigi": {PERSONA_SHAME: 0.6, PERSONA_PREMIUM: 0.5, PERSONA_READY: 0.2},
     "disci": {PERSONA_READY: 0.5, PERSONA_URGENCY: 0.3},
+    # 5.12.2026 — devrimbirikensipahi pSEO aileleri + iki sitenin "açık dişçi" niyet sayfaları (önceden sinyalsizdi)
+    "dis-klinigi": {PERSONA_READY: 0.5, PERSONA_URGENCY: 0.3},
+    "dis-hekimi-tavsiye": {PERSONA_QUALITY: 0.6, PERSONA_TRUST: 0.5, PERSONA_SKEPTIC: 0.3},
+    "acik-disci": {PERSONA_URGENCY: 0.8, PERSONA_READY: 0.5},
+    "pazar-acik-disci": {PERSONA_URGENCY: 1.0, PERSONA_READY: 0.4},
+    "hafta-sonu-acik-disci": {PERSONA_URGENCY: 1.0, PERSONA_READY: 0.4},
+    "bayramda-acik-disci": {PERSONA_URGENCY: 1.0, PERSONA_READY: 0.4},
+    "gece-acik-disci": {PERSONA_URGENCY: 1.1, PERSONA_READY: 0.4, PERSONA_FEAR: 0.2},
 }
+TREATMENT_CITY_EXTRA = {PERSONA_READY: 0.3}     # "implant tedavisi Fatih": tedaviyi araştırıyor + yakınında arıyor
 
 
-def pseo_family(path):
-    """/haftasonu/cekmekoy/ → 'haftasonu'; /lang/en/… ve /en/… önekleri atlanır; bilinmeyen aile → ''."""
+def family_segment(path):
+    """/haftasonu/cekmekoy/ → 'haftasonu'; /lang/en/… ve /en/… önekleri atlanır."""
     parts = [p for p in (path or "").split("/") if p]
     if parts and parts[0] == "lang":
         parts = parts[1:]
     if parts and len(parts[0]) == 2 and parts[0].isalpha():
         parts = parts[1:]
-    return parts[0] if parts and parts[0] in PSEO_FAMILY_SIGNALS else ""
+    return parts[0] if parts else ""
+
+
+def pseo_family(path):
+    """Bilinen pSEO ailesi (PSEO_FAMILY_SIGNALS anahtarı); bilinmeyen aile → ''."""
+    fam = family_segment(path)
+    return fam if fam in PSEO_FAMILY_SIGNALS else ""
+
+
+def pseo_kind(path):
+    """Kardeş site bölge sayfası: aile bir TEDAVİ ise (/implant-tedavisi/fatih/, /kanal-tedavisi/…) 'treatment-city',
+    değilse 'pseo-area'. Yalnızca aile parçasına bakılır — ilçe/semt adındaki kelimeler (Gümüşpala → "gum") sayılmaz."""
+    fam = family_segment(path)
+    if not fam or fam in PSEO_FAMILY_SIGNALS:
+        return "pseo-area"
+    return "treatment-city" if ext_treatment(fam) else "pseo-area"
 
 # Kardeş sitelerin tedavi URL'leri (TR / EN / DE / RU slug parçaları) → kanonik tedavi anahtarı
 EXT_TREATMENT_WORDS = (
@@ -136,6 +162,12 @@ TOPIC_SIGNALS = {
     "dental-clinic-ankara": {PERSONA_READY: 0.3},
     "istanbul-guide": {PERSONA_READY: 0.8, PERSONA_PREMIUM: 0.3},
     "dental-tourism-agency": {PERSONA_READY: 0.4},
+    # Konumlandırma rehberleri (1.12.2026) — 5.12'ye kadar sinyalsizdi
+    "turkey-teeth-gone-wrong": {PERSONA_FEAR: 1.0, PERSONA_SKEPTIC: 0.6, PERSONA_TRUST: 0.3},
+    "what-are-turkey-teeth": {PERSONA_SKEPTIC: 0.7, PERSONA_FEAR: 0.4},
+    "veneers-vs-crowns": {PERSONA_QUALITY: 0.6, PERSONA_SKEPTIC: 0.5},
+    "composite-bonding-vs-veneers": {PERSONA_QUALITY: 0.5, PERSONA_SKEPTIC: 0.5, PERSONA_SHAME: 0.2},
+    "save-your-natural-teeth": {PERSONA_QUALITY: 0.7, PERSONA_TRUST: 0.5, PERSONA_FEAR: 0.3},
 }
 
 VIEW_SIGNALS = {
@@ -150,6 +182,14 @@ VIEW_SIGNALS = {
     "core:contact": {PERSONA_READY: 1.3},
     "blog:post_detail": {PERSONA_SKEPTIC: 0.5},
     "guides:index": {PERSONA_SKEPTIC: 0.4},
+    # 5.12.2026 — liste / bölge sayfaları (önceden sinyalsizdi; bölge sayfaları sıra kurallarına da girmiyordu)
+    "core:home": {PERSONA_TRUST: 0.2, PERSONA_SKEPTIC: 0.2},
+    "areas:detail": {PERSONA_READY: 0.5, PERSONA_URGENCY: 0.2},
+    "areas:index": {PERSONA_READY: 0.3},
+    "treatments:list": {PERSONA_SKEPTIC: 0.4},
+    "clinics:list": {PERSONA_TRUST: 0.4, PERSONA_SKEPTIC: 0.3},
+    "blog:post_list": {PERSONA_SKEPTIC: 0.3},
+    "blog:category": {PERSONA_SKEPTIC: 0.3},
 }
 
 # Blog kategorisi (EN slug; 17 dildeki slug'lar _slug_map ile çözülür) → persona. Yeni persona yok, mevcut 8 tipe bağlanır:
@@ -194,7 +234,7 @@ _DT_KIND_TYPES = (
     ("treatments:city", "treatment-city"), ("treatments:detail", "treatment"), ("treatments:list", "treatment"),
     ("prices:", "price"), ("packages:", "package"), ("guide:", "guide"), ("guides:", "guide"), ("origins:", "origin"),
     ("doctors:", "doctor"), ("clinics:", "clinic"), ("core:about", "about"), ("core:contact", "contact"),
-    ("core:thanks", "thanks"), ("core:home", "home"), ("blog:", "blog"),
+    ("core:thanks", "thanks"), ("core:home", "home"), ("blog:", "blog"), ("areas:", "pseo-area"),
 )
 
 # Gezinme sırası → bonus. (bu sayfanın türü, koşul(önceki türler, bu türden kaçıncı sayfa), sinyal, kanıt etiketi)
@@ -288,15 +328,25 @@ def kind_type(kind):
     return ""
 
 
+def path_language(path):
+    """/de/ratgeber/… → 'de'; dil öneki yoksa varsayılan dil (dentaltourism: önek yok = İngilizce)."""
+    seg = (path or "/").lstrip("/").split("/", 1)[0].lower()
+    return seg if seg in {code for code, _ in settings.LANGUAGES} else settings.LANGUAGE_CODE
+
+
 def page_signal(path, site="dt", page_type=""):
     """(sayfa anahtarı, {persona: ağırlık}) — eşleşme yoksa (None, {}).
     dentaltourism: URL çözümlenir; kardeş siteler: sayfa türü (+ yoldaki tedavi kelimesi)."""
     site = site or "dt"
     if site == "dt":
-        try:
-            match = resolve(path)
-        except Resolver404:
-            match = None
+        # Çevrilmiş URL kalıpları (/de/behandlungen/…, /uk/tsiny/…) yalnızca KENDİ dilinde çözülür. Beacon isteği dil
+        # öneksiz /api/… yolundan gelir (etkin dil = tarayıcı dili ya da varsayılan); sayfanın dili yoldan alınmazsa
+        # İngilizce dışındaki sayfalar hiç kanıt üretmez (5.12.2026: sitemap'teki 883 URL'nin 816'sı çözülemiyordu).
+        with translation.override(path_language(path)):
+            try:
+                match = resolve(path)
+            except Resolver404:
+                match = None
         if match is not None:
             name = match.view_name or ""
             slug = match.kwargs.get("slug", "")
@@ -309,6 +359,13 @@ def page_signal(path, site="dt", page_type=""):
             if name == "guides:detail" and slug:
                 topic = _slug_map("topic").get(slug, slug)
                 return f"guide:{topic}", dict(TOPIC_SIGNALS.get(topic, {}))
+            if name == "blog:category":
+                cat_slug = match.kwargs.get("category_slug", "")
+                cat = _slug_map("blog-category").get(cat_slug, cat_slug)
+                sig = dict(VIEW_SIGNALS.get(name, {}))
+                for p, w in BLOG_CATEGORY_SIGNALS.get(cat, {}).items():
+                    sig[p] = round(sig.get(p, 0) + w, 3)
+                return f"blog:category:{cat}", sig
             if name == "blog:post_detail":
                 cat_slug = match.kwargs.get("category_slug", "")
                 cat = _slug_map("blog-category").get(cat_slug, cat_slug)
@@ -324,6 +381,10 @@ def page_signal(path, site="dt", page_type=""):
     if ptype == "treatment":
         canonical = ext_treatment(path)
         sig = dict(TREATMENT_SIGNALS.get(canonical) or PAGE_TYPE_SIGNALS["treatment"])
+    elif ptype == "treatment-city":      # kardeş site: /implant-tedavisi/fatih/ → tedavi sinyali + "yakınında arıyor"
+        sig = dict(TREATMENT_SIGNALS.get(ext_treatment(family_segment(path))) or PAGE_TYPE_SIGNALS["treatment"])
+        for p, w in TREATMENT_CITY_EXTRA.items():
+            sig[p] = round(sig.get(p, 0) + w, 3)
     elif ptype == "pseo-area":
         sig = dict(PSEO_FAMILY_SIGNALS.get(pseo_family(path)) or PAGE_TYPE_SIGNALS["pseo-area"])
     else:
