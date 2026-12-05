@@ -123,3 +123,25 @@ class ReplayTests(SeededTestCase):
         p = PersonaSession.objects.get(session_key=f"dbs:{sid}")
         self.assertIn("treatment-city@/implant-tedavisi/sisli — 50 sn", " | ".join(e["l"] for e in (p.evidence or [])))
         self.assertGreater(p.page_scores.get("skeptic", 0), 0.3)
+
+    def test_rebuild_uses_every_session_of_the_visitor(self):
+        """Persona satırı ziyaretçi başınadır ve son oturuma bağlanır; önceki oturumda bakılan sayfa kaybolmamalı."""
+        from apps.persona.rebuild import rebuild_many
+
+        c, vid, ilk, son = Client(), "f" * 32, "6" * 24, "7" * 24
+        ext(c, "/api/t/pageview/", {"site": "dbs", "vid": vid, "sid": ilk, "url": DBS + "/implant-tedavisi/fatih/", "title": "t",
+                                    "page_type": "pseo"})
+        ext(c, "/api/t/event/", {"site": "dbs", "vid": vid, "sid": ilk, "events": [
+            {"event_type": "engaged", "data": {"kind": "touch"}, "page_url": "/implant-tedavisi/fatih/"},
+            {"event_type": "time_on_page", "data": {"seconds": 45, "segment": 0}, "page_url": "/implant-tedavisi/fatih/"}]})
+        ext(c, "/api/t/pageview/", {"site": "dbs", "vid": vid, "sid": son, "url": DBS + "/", "title": "t", "page_type": "home"})
+        ext(c, "/api/t/event/", {"site": "dbs", "vid": vid, "sid": son, "events": [
+            {"event_type": "phone_click", "data": {"label": "Hemen Ara", "position": "hero"}, "page_url": "/"}]})
+        self.assertEqual(PersonaSession.objects.filter(visitor_id=vid).count(), 1)
+        self.assertEqual(PersonaSession.objects.get(visitor_id=vid).session_key, f"dbs:{son}")   # son oturuma bağlı
+        PersonaSession.objects.filter(visitor_id=vid).update(page_scores={}, pages_seen=[], evidence=[], phone_clicks=0)
+        rebuild_many(days=30)
+        p = PersonaSession.objects.get(visitor_id=vid)
+        why = " | ".join(e["l"] for e in (p.evidence or []))
+        self.assertIn("treatment-city@/implant-tedavisi/fatih — 45 sn", why)     # önceki oturumun sayfası
+        self.assertEqual(p.phone_clicks, 1)                                          # son oturumun tıklaması

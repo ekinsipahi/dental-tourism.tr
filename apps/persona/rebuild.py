@@ -32,6 +32,15 @@ def needs_repair(psession, tsession) -> bool:
     return n_evidence < n_contact
 
 
+def visitor_sessions(tsession) -> list:
+    """Aynı ziyaretçinin (dt_vid) tüm insan oturumları, eskiden yeniye; kimlik yoksa yalnızca verilen oturum."""
+    from apps.tracking.models import HUMAN_Q, VisitorSession as TSession
+
+    if not tsession.visitor_id:
+        return [tsession]
+    return list(TSession.objects.filter(HUMAN_Q, visitor_id=tsession.visitor_id).order_by("created_at")) or [tsession]
+
+
 def rebuild_session(psession, tsession) -> dict:
     """Tek oturumu ham veriden yeniden kur. Döner: {'pages','events','persona','confidence'}."""
     from .engine import (EVENT_ALIASES, VISIT_GAP, _count_evidence, _page_type, _rediagnose, _update_aggregates,
@@ -40,8 +49,12 @@ def rebuild_session(psession, tsession) -> dict:
     from .pages import apply_page
 
     valid = {c for c, _ in BehaviorEvent.EVENT_TYPES}
-    timeline = [(pv.timestamp, 0, pv) for pv in tsession.pageviews.all().order_by("timestamp")]
-    timeline += [(ev.timestamp, 1, ev) for ev in tsession.events.all().order_by("timestamp")]
+    # Persona satırı ZİYARETÇİ başınadır (dönen ziyaretçide son oturuma bağlanır); kanıt da ziyaretçinin TÜM insan
+    # oturumlarından kurulur. Yalnızca son oturum okunursa önceki ziyaretlerde bakılan sayfalar (ör. implant) kaybolur.
+    timeline = []
+    for ts in visitor_sessions(tsession):
+        timeline += [(pv.timestamp, 0, pv, ts.site) for pv in ts.pageviews.all()]
+        timeline += [(ev.timestamp, 1, ev, ts.site) for ev in ts.events.all()]
     timeline.sort(key=lambda x: (x[0], x[1]))
     if not timeline:
         return {}
@@ -51,7 +64,9 @@ def rebuild_session(psession, tsession) -> dict:
     psession.page_scores, psession.pages_seen, psession.evidence = {}, [], []
     psession.visit_started_at = timeline[0][0]
     last, visits, n_pages, n_events = None, 1, 0, 0
-    for t, kind, obj in timeline:
+    for t, kind, obj, site in timeline:
+        if site and site != psession.site:
+            psession.site = site           # sayfa anlamı oturumun sitesine göre çözülür (ziyaretçi siteler arası geçebilir)
         if last is not None and t - last > VISIT_GAP:
             decay_evidence(psession)
             visits += 1
@@ -96,13 +111,19 @@ def rebuild_many(days=30, site="", only_missing=False, limit=None, log=None) -> 
     if limit:
         qs = qs[:limit]
     stats = {"scanned": 0, "rebuilt": 0, "skipped_no_persona": 0, "skipped_ok": 0, "changed": 0}
+    done = set()      # ziyaretçi başına tek persona satırı: birden fazla oturumu olan ziyaretçi bir kez kurulur
     for ts in qs.iterator(chunk_size=200):
         stats["scanned"] += 1
         with transaction.atomic():
             ps = PSession.objects.select_for_update().filter(session_key=ts.session_key).first()
+            if ps is None and ts.visitor_id:   # persona satırı ziyaretçinin başka (daha yeni) oturumuna bağlı
+                ps = PSession.objects.select_for_update().filter(visitor_id=ts.visitor_id).order_by("-last_seen").first()
             if ps is None:
                 stats["skipped_no_persona"] += 1
                 continue
+            if ps.pk in done:
+                continue
+            done.add(ps.pk)
             if only_missing and not needs_repair(ps, ts):
                 stats["skipped_ok"] += 1
                 continue
