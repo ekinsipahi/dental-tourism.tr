@@ -4,7 +4,7 @@
 3|Blog
 4|%(category)s — Tandheelkundig toerisme blog
 5|Tandartsklinieken in Istanbul voor internationale patiënten
-6|Gecontroleerde tandartsklinieken in Turkije: ervaring van de tandartsen, gesproken talen, prijzen en patiëntbeoordelingen. Gratis consult.
+6|Gecontroleerde tandartsklinieken in Turkije: ervaring van de tandartsen, gesproken talen, prijzen en patiëntbeoordelingen.
 7|Klinieken
 8|%(clinic)s — tandartskliniek in %(city)s
 9|%(doctor)s — tandarts in %(city)s
@@ -16,7 +16,7 @@
 15|Ik wil graag een afspraak maken.
 16|Ik wil graag informatie over materialen en certificaten.
 17|Ik wil graag meer weten.
-18|Hallo, ik wil graag een gratis consult.
+18|Hallo, ik wil graag een consult.
 19|Volledige naam
 20|Uw voor- en achternaam
 21|Telefoon / WhatsApp
@@ -49,20 +49,20 @@
 48|Hoeveel ervaring heeft de tandarts?
 49|Onze hoofdtandarts heeft %(years)s jaar klinische ervaring.
 50|Tandarts in Istanbul — implantaten, facings & kronen in Turkije
-51|Ethische tandheelkunde in Istanbul bij een ervaren tandarts. Implantaten, facings, zirkonia kronen 50–70% goedkoper dan in Europa. Vaste prijs. Gratis WhatsApp-consult.
+51|Ethische tandheelkunde in Istanbul bij een ervaren tandarts. Implantaten, facings, zirkonia kronen 50–70% goedkoper dan in Europa. Vaste prijs.
 52|Over ons — ethische tandheelkunde in Istanbul
 53|Maak kennis met de tandarts en de kliniek achter dentaltourism.tr: tientallen jaren ervaring, transparante diagnose en alleen de behandeling die u echt nodig heeft.
 54|Over ons
 55|Controleer het formulier en probeer het opnieuw.
-56|Gratis consult — neem contact op met onze tandarts in Istanbul
-57|Stuur uw röntgenfoto of foto's en ontvang een gratis behandelplan en vaste prijsofferte. Antwoord binnen 24 uur. WhatsApp, telefoon of formulier.
+56|Consult — neem contact op met onze tandarts in Istanbul
+57|Stuur uw röntgenfoto of foto's en ontvang een behandelplan en vaste prijsofferte. Antwoord binnen 24 uur. WhatsApp, telefoon of formulier.
 58|Bedankt — we nemen spoedig contact met u op
 59|Privacybeleid
 60|Hoe wij uw persoonsgegevens verwerken en beschermen (AVG / KVKK).
 61|Pagina niet gevonden
 62|%(treatment)s in %(city)s
 63|%(treatment)s %(city)s — prijzen vanaf €%(price)s
-64|Vergelijk %(treatment)s in %(city)s: kliniekprijzen, verblijfsduur, ervaring van de tandarts en patiëntbeoordelingen. Gratis consult via WhatsApp.
+64|Vergelijk %(treatment)s in %(city)s: kliniekprijzen, verblijfsduur, ervaring van de tandarts en patiëntbeoordelingen. Consult via WhatsApp.
 65|Behandelingen
 66|Tandartsprijzen Turkije vs %(country)s — prijslijst 2026
 67|Vergelijk tandartsprijzen in Istanbul met %(country)s: implantaten, facings, kronen, All-on-4. Vaste prijzen in EUR, geen verborgen kosten.
@@ -148,7 +148,7 @@
 147|Een persoonlijk behandelplan, discrete planning en één tandarts die van begin tot eind verantwoordelijk is voor uw zorg.
 148|Bekijk de beschikbaarheid deze week
 149|Geef ons uw reisdata door en we plannen uw afspraken daaromheen.
-150|Gratis beoordeling — vrijblijvend
+150|Beoordeling — vrijblijvend
 151|Stuur ons een foto of röntgenfoto. Onze tandarts antwoordt met een eerlijk behandelplan en een vaste prijs.
 152|Contactformulier
 153|Veelgestelde vragen
@@ -159,20 +159,19 @@
 158|Hoofdnavigatie
 159|Over ons
 160|Taal wijzigen
-161|Gratis offerte
+161|Offerte
 162|Nu boeken
 163|Privéconsult
-164|Gratis consult
+164|Consult
 165|Menu
 166|vanaf
 167|Prijs op aanvraag
 168|Details
 169|%(name)s — videobeoordeling van patiënt
-170|Ontvang uw gratis behandelplan
+170|Ontvang uw behandelplan
 171|Stuur ons uw gegevens — en indien beschikbaar een foto of röntgenfoto via WhatsApp. De tandarts antwoordt persoonlijk binnen 24 uur.
 172|Snelste antwoord — meestal binnen 30 minuten tijdens openingstijden.
 173|Kliniek
-174|Waarom gratis?
 175|Geen verplichtingen
 176|Behandelplan en vaste prijs
 177|Antwoord binnen 24 uur
@@ -184,7 +183,7 @@
 183|implantaat
 184|Istanbul
 185|Uw besparing
-186|Gratis prijsofferte
+186|Prijsofferte
 187|%(years)s+ jaar — ethisch protocol
 188|Ethisch protocol
 189|Veilige tandheelkundige behandeling in Istanbul —
@@ -234,13 +233,13 @@
 233|Wij zijn klaar wanneer u dat bent
 234|Boek uw tandheelkundige behandeling in Istanbul —
 235|bent u er klaar voor?
-236|Gratis beoordeling, persoonlijk behandelplan, vaste prijs. Antwoord binnen 24 uur.
+236|Beoordeling, persoonlijk behandelplan, vaste prijs. Antwoord binnen 24 uur.
 237|Afspraak maken
 238|Evidence-based tandheelkunde
 239|Is een tandheelkundige behandeling in Turkije veilig?
 240|Wij beantwoorden alles.
 241|Materialen, kwalificaties, wat er gebeurt als er iets misgaat — u krijgt op elke vraag een transparant antwoord.
-242|Stel elke vraag — gratis
+242|Stel elke vraag
 243|Wat patiënten echt zeggen
 244|Tandheelkundig toerisme Turkije
 245|Tandheelkundige behandeling in Istanbul —
@@ -248,7 +247,7 @@
 247|Goede geneeskunde betekent weten wanneer je nee zegt. Ethisch protocol, transparante diagnose en één tandarts die verantwoordelijk is voor uw zorg — met direct WhatsApp-contact, geen callcenter.
 248|Transparante diagnose
 249|Eén tandarts — volledige verantwoordelijkheid
-250|Gratis beoordeling — WhatsApp
+250|Beoordeling — WhatsApp
 251|Behandelingen met de beste prijs-kwaliteit
 252|Onze specialiteiten
 253|Behandelingen voor een natuurlijke glimlach
@@ -271,7 +270,7 @@
 270|We plannen de afspraken rond uw vluchten en helpen met de logistiek.
 271|Behandeling & nazorg
 272|Na uw terugkeer gaat de begeleiding via WhatsApp door — u staat er nooit alleen voor.
-273|Gratis eerste beoordeling
+273|Eerste beoordeling
 274|Wij bellen u
 275|Waar u ook bent, vul het formulier in voor een kort consult. Vrijblijvend, zonder druk.
 276|Geen enkele verplichting
@@ -290,7 +289,7 @@
 289|Prijzen in het thuisland zijn gangbare marktgemiddelden en dienen alleen ter vergelijking.
 290|%(d)s dagen in Istanbul
 291|%(n)s kliniek‖%(n)s klinieken
-292|Gratis beoordeling via WhatsApp
+292|Beoordeling via WhatsApp
 293|Prijzen vergelijken
 294|Klinieken voor %(t)s in %(c)s
 295|In deze stad biedt nog geen kliniek deze behandeling aan.
@@ -387,7 +386,7 @@
 386|Reactie van de kliniek
 387|Wat kost een tandheelkundige behandeling in Istanbul?
 388|Zeer betaalbaar vergeleken met West-Europa – met dezelfde materialen en technieken. We publiceren geen standaardprijzen: bel ons of stuur foto’s via WhatsApp en u ontvangt vóór de behandeling een schriftelijke vaste prijs.
-389|Ethische tandheelkundige zorg in Istanbul bij een ervaren tandarts. Implantaten, facings, zirkonia kronen – zeer betaalbaar, schriftelijke vaste prijs. Gratis advies via WhatsApp.
+389|Ethische tandheelkundige zorg in Istanbul bij een ervaren tandarts. Implantaten, facings, zirkonia kronen – zeer betaalbaar, schriftelijke vaste prijs. Advies via WhatsApp.
 390|Google-reviews
 391|Rustig, pijnloos en stap voor stap uitgelegd
 392|Plaatselijke verdoving, een tandarts die eerst alles uitlegt, en geen beslissing onder druk.
@@ -445,7 +444,7 @@
 444|Hoe krijg ik een prijs voor mijn tandartspakket?
 445|Stuur uw foto’s of röntgenfoto via WhatsApp. Nadat de tandarts uw situatie heeft bekeken, ontvangt u een persoonlijk plan met een schriftelijke vaste prijs – standaardprijzen publiceren we nooit.
 446|%(treatment)s in %(city)s – persoonlijk plan
-447|Vergelijk %(treatment)s in %(city)s: betaalbare persoonlijke prijzen, verblijfsduur, ervaring van de tandarts en patiëntreviews. Gratis advies via WhatsApp.
+447|Vergelijk %(treatment)s in %(city)s: betaalbare persoonlijke prijzen, verblijfsduur, ervaring van de tandarts en patiëntreviews. Advies via WhatsApp.
 448|Wat kost een tandheelkundige behandeling in Turkije?
 449|Tandheelkundige behandeling in Turkije is zeer betaalbaar vergeleken met West-Europa. De exacte kosten hangen af van uw tanden, dus u krijgt een persoonlijke vaste prijs nadat de tandarts uw foto’s of röntgenfoto heeft gezien – bel ons of stuur ze via WhatsApp.
 450|Waarom publiceert u geen prijslijst?
@@ -524,7 +523,7 @@
 523|Reist u vanuit
 524|%(n)s Google-review‖%(n)s Google-reviews
 525|lees ze op Google
-526|Stuur een foto – gratis beoordeling
+526|Stuur een foto voor een beoordeling
 527|Vrijblijvend · antwoord van de tandarts, geen callcenter · 7 dagen per week open
 528|Echte foto uit onze kliniek in Şişli, Istanbul
 529|Meer over ons
@@ -674,15 +673,15 @@
 673|Onze Tandartspraktijk in Istanbul — Şişli, ★%(rating)s, 7 Dagen Open
 674|Familiepraktijk in Şişli, Istanbul, geleid door tandartsen: 35+ jaar ervaring, ★ %(rating)s uit %(count)s Google-reviews, gesproken talen en echte patiëntverhalen.
 675|Tandarts Istanbul ★%(rating)s — Familiepraktijk, 35+ Jaar Ervaring
-676|Implantaten, facings en kronen in Istanbul door een moeder-zoon tandartsteam met 35+ jaar ervaring. ★ %(rating)s op Google. Gratis beoordeling via WhatsApp.
+676|Implantaten, facings en kronen in Istanbul door een moeder-zoon tandartsteam met 35+ jaar ervaring. ★ %(rating)s op Google. Beoordeling via WhatsApp.
 677|Over ons — Dr. Devrim & Dt. Ekin Sipahi, Familietandartsen
 678|Tandheelkundige familiepraktijk in Şişli, Istanbul: 35+ jaar ervaring, eerst de diagnose, alleen de behandeling die u nodig hebt. Maak kennis met uw tandartsen.
-679|Gratis Tandartsbeoordeling via WhatsApp — Antwoord van de Tandarts
+679|Tandartsbeoordeling via WhatsApp — Antwoord van de Tandarts
 680|Stuur een foto of röntgenfoto en ontvang een persoonlijk plan met een vaste schriftelijke offerte — antwoord van de tandarts, geen callcenter. 7 dagen open.
 681|Tandarts bij %(area)s ★%(rating)s — Familiepraktijk, 7 Dagen Open
-682|Tandarts bij %(area)s: onze familiepraktijk in Şişli ligt op %(km)s km, 7 dagen open. 35+ jaar ervaring, ★ %(rating)s op Google. Gratis beoordeling via WhatsApp.
+682|Tandarts bij %(area)s: onze familiepraktijk in Şişli ligt op %(km)s km, 7 dagen open. 35+ jaar ervaring, ★ %(rating)s op Google. Beoordeling via WhatsApp.
 683|Tandarts in %(area)s ★%(rating)s — Familiepraktijk, 7 Dagen Open
-684|Tandheelkundige familiepraktijk in %(area)s, Istanbul: 35+ jaar ervaring, ★ %(rating)s op Google, 7 dagen per week open. Gratis beoordeling via WhatsApp.
+684|Tandheelkundige familiepraktijk in %(area)s, Istanbul: 35+ jaar ervaring, ★ %(rating)s op Google, 7 dagen per week open. Beoordeling via WhatsApp.
 685|Tandarts bij Şişli, Nişantaşı, Taksim & Levent ★%(rating)s
 686|Familiepraktijk in Şişli, Istanbul: 35+ jaar, ★ %(rating)s op Google, 7 dagen open. Afstand en route vanuit Nişantaşı, Taksim, Beşiktaş, Levent en meer.
 687|Gidsen Tandheelkundig Toerisme 2026 — Turkije & Istanbul
@@ -690,15 +689,15 @@
 689|Tandartsvakantie Istanbul 2026 — Gepland op Uw Röntgenfoto
 690|Geen standaardpakket: uw tandheelkundig pakket in Istanbul wordt gepland op basis van foto's of röntgenfoto, met vaste schriftelijke offerte en nazorg thuis.
 691|%(treatment)s Pakket Istanbul — Gepland op Uw Röntgenfoto
-692|%(treatment)s-pakket in Istanbul: onderzoek, behandeling en nazorg gepland rond uw situatie en reisdata. Vaste offerte, gratis beoordeling.
+692|%(treatment)s-pakket in Istanbul: onderzoek, behandeling en nazorg gepland rond uw situatie en reisdata. Vaste offerte.
 693|Vanuit %(country)s naar Istanbul voor de Tandarts — Gids 2026
 694|Vanuit %(country)s naar Istanbul voor tandheelkundige zorg? Vluchttijd, hoeveel reizen nodig zijn, wat een eerlijk pakket bevat en hoe nazorg thuis werkt.
 695|Tandarts Prijzen Turkije 2026 — Wat de Kosten Echt Bepaalt
-696|Waarom één prijslijst niet voor elke mond past, wat een eerlijke offerte bevat en hoe u een vaste schriftelijke prijs van de tandarts krijgt — gratis via WhatsApp.
+696|Waarom één prijslijst niet voor elke mond past, wat een eerlijke offerte bevat en hoe u via WhatsApp een vaste schriftelijke prijs van de tandarts krijgt.
 697|%(treatment)s Kosten Turkije 2026 — Vaste Offerte
 698|%(treatment)s in Istanbul: wat de kosten bepaalt, wat een eerlijke offerte bevat en hoe u een vaste schriftelijke offerte van de tandarts krijgt.
 699|Tandheelkundige Behandelingen Istanbul 2026 — Implantaten, Facings
-700|Implantaten, facings, zirkonia kronen, All-on-4, wortelkanaalbehandeling en bleken in Istanbul — hoe het werkt, hoe lang u blijft en voor wie. Gratis beoordeling.
+700|Implantaten, facings, zirkonia kronen, All-on-4, wortelkanaalbehandeling en bleken in Istanbul — hoe het werkt, hoe lang u blijft en voor wie.
 701|Wij redden eerst uw eigen tanden: wortelkanaal, vullingen, facings met minimaal slijpen — implantaat alleen als het niet anders kan. 35+ jaar, ★ %(rating)s.
 702|Kan uw eigen tand eerst gered worden?
 703|Vóór elk implantaat, elke kroon of facing kijkt de tandarts of uw natuurlijke tand behouden kan worden — met een wortelkanaalbehandeling, een vulling of composiet. Een gezonde tand groeit nooit terug.

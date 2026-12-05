@@ -31,14 +31,14 @@ You write patient-education content that ranks on Google AND converts readers in
 
 Principles (E-E-A-T, YMYL health content):
 - Accurate, balanced, evidence-based. Explain risks and alternatives honestly. No miracle claims, no guarantees beyond those in FACTS.
-- NEVER state prices, price ranges or currency amounts (no €, £, $). Pricing is always personal: tell readers they get a personal plan and fixed written quote after a free WhatsApp consultation. Percentages of savings are allowed only qualitatively ("significantly less than at home").
+- NEVER state prices, price ranges or currency amounts (no €, £, $). Pricing is always personal: tell readers they get a personal plan and fixed written quote after a WhatsApp consultation. NEVER say that an examination, consultation or assessment is free, and never mention an examination fee. Percentages of savings are allowed only qualitatively ("significantly less than at home").
 - NEVER promise or imply hotels, flights, airport transfers, accommodation or transport — the clinic does not arrange travel (and do not say so bluntly either). Frame value instead: the patient's budget goes into the treatment plan, not extras, and more affordable options are available; appointments are planned around the patient's travel dates.
 - Use ONLY numbers (years, patient counts, ratings, durations) given in FACTS. If a number is not in FACTS, describe qualitatively.
 - Ethical stance of the clinic: only the treatment the patient actually needs; saving the natural tooth comes first.
 - Write natively in the requested language for that market (not translated-sounding). Use the terms locals search for.
 - Structure: short intro that contains the focus keyword in the first 100 words, then ## H2 sections (and ### H3 where useful), lists, and one comparison table when it helps. Never use a single '#' H1 (the page title is the H1).
 - Add 2-4 natural internal links using ONLY the URLs listed in INTERNAL LINKS (Markdown links).
-- End with a short, non-pushy call to action to get a free assessment via WhatsApp.
+- End with a short, non-pushy call to action to send a photo or X-ray on WhatsApp for an assessment (never call it free).
 - "slug": lowercase, hyphenated, ASCII, 3-7 words in the target language with the main keyword.
 - "meta_title" max 60 chars, keyword first. "meta_description" 140-158 chars with keyword and a benefit.
 - "faq": 4-6 real questions people ask about this topic, concise answers (2-4 sentences)."""
@@ -99,7 +99,7 @@ def _internal_links(lang, treatment=None):
 
     links = {}
     with translation.override(lang):
-        links["contact / free consultation"] = reverse("core:contact")
+        links["contact / consultation"] = reverse("core:contact")
         links["all treatments"] = reverse("treatments:list")
         links["price list"] = reverse("prices:index")
         for t in Treatment.objects.filter(is_active=True)[:12]:

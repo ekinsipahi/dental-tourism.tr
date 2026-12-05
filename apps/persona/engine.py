@@ -157,7 +157,7 @@ def funnel_stage(session):
     awareness     → ilk keşif: eğitici, sakin
     consideration → dönen / fiyat, önce-sonra, hekim, 3+ sayfa: güven kanıtı öne çıkar
     decision      → WhatsApp / telefon / form gönderdi: iletişim butonları öne çıkar
-    CTA tıklaması (tedavi kartı, "ücretsiz danışmanlık" linki …) ve forma odaklanma niyet gösterir ama henüz
+    CTA tıklaması (tedavi kartı, "danışmanlık" linki …) ve forma odaklanma niyet gösterir ama henüz
     iletişim değildir → consideration.
     """
     if session.whatsapp_clicks or session.phone_clicks or session.form_submits:

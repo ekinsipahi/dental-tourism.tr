@@ -9,9 +9,9 @@
       <p class="h-eyebrow au1">{% cblock "home-hero-eyebrow" "title" _("Dental tourism Turkey — Istanbul") %}</p>
       <h1 id="hero-h1" class="h-h1 au2">{% cblock "home-hero-price" "title" _("Affordable dental treatment in Istanbul —") %} <em>{% cblock "home-hero-price" "subtitle" _("your own teeth saved first.") %}</em></h1>
       <p class="h-lead au3">{% cblock "home-hero-price" "body" _("Saving a tooth usually costs far less than replacing it. CE-certified materials, a fixed written quote and no hidden costs — the price we quote is the price you pay.") %}</p>
-      <ul class="h-pills au3" style="list-style:none;padding:0"><li class="h-pill">✓ {% trans "Personal treatment plan" %}</li><li class="h-pill">✓ {% trans "Fixed written quote" %}</li><li class="h-pill">✓ {% trans "Free assessment — WhatsApp" %}</li></ul>
+      <ul class="h-pills au3" style="list-style:none;padding:0"><li class="h-pill">✓ {% trans "Personal treatment plan" %}</li><li class="h-pill">✓ {% trans "Fixed written quote" %}</li><li class="h-pill">✓ {% trans "Assessment — WhatsApp" %}</li></ul>
       <div class="h-cta-row au4">
-        <a href="{{ wa_url }}" target="_blank" rel="noopener" data-track="whatsapp" class="h-btn-wa h-btn-wa-lg">{% include "components/wa-icon.html" with size=18 color="#fff" %} {% cblock "home-hero-price" "button_text" _("Get a free price quote") %}</a> {% include "components/email_cta.html" %}
+        <a href="{{ wa_url }}" target="_blank" rel="noopener" data-track="whatsapp" class="h-btn-wa h-btn-wa-lg">{% include "components/wa-icon.html" with size=18 color="#fff" %} {% cblock "home-hero-price" "button_text" _("Get a price quote") %}</a> {% include "components/email_cta.html" %}
         {% if clinic %}<a href="tel:{{ clinic.phone|cut:' ' }}" data-track="phone" class="h-btn-phone">{{ clinic.phone }}</a>{% endif %}
         {% include "components/wa_call.html" with cls="h-btn-phone h-btn-wacall" note=1 %}
       </div>
@@ -154,7 +154,7 @@
         <div class="h-badge au1"><span class="h-dot"></span>{% trans "We're ready when you are" %}</div>
         <p class="h-eyebrow au1">{% cblock "home-hero-eyebrow" "title" _("Dental tourism Turkey — Istanbul") %}</p>
         <h1 id="hero-h1" class="h-h1 au2">{% cblock "home-hero-ready" "title" _("Book your dental treatment in Istanbul —") %} <em>{% cblock "home-hero-ready" "subtitle" _("are you ready?") %}</em></h1>
-        <p class="h-lead au3">{% cblock "home-hero-ready" "body" _("Free evaluation, personal treatment plan, fixed price. Reply within 24 hours.") %}</p>
+        <p class="h-lead au3">{% cblock "home-hero-ready" "body" _("Evaluation, personal treatment plan, fixed price. Reply within 24 hours.") %}</p>
         <div class="h-cta-row au4">
           <a href="{{ wa_url }}" target="_blank" rel="noopener" data-track="whatsapp" class="h-btn-wa h-btn-wa-lg">{% include "components/wa-icon.html" with size=18 color="#fff" %} WhatsApp</a> {% include "components/email_cta.html" %}
           <a href="#contact" data-track="cta" class="h-btn-primary">{% trans "Book an appointment" %}</a>
@@ -176,7 +176,7 @@
       <div class="h-faq au3" data-track-section="faq">
         {% for item in faq|slice:":3" %}<details class="h-faq-item" data-track="faq"><summary class="h-faq-summary">{{ item.question }} <span class="h-faq-icon">+</span></summary><div class="h-faq-body">{{ item.answer }}</div></details>{% endfor %}
       </div>
-      <div class="h-cta-row au4"><a href="{{ wa_url }}" target="_blank" rel="noopener" data-track="whatsapp" class="h-btn-wa">{% include "components/wa-icon.html" with size=17 color="#fff" %} {% cblock "home-hero-skeptic" "button_text" _("Ask any question — free") %}</a> {% include "components/email_cta.html" %}</div>
+      <div class="h-cta-row au4"><a href="{{ wa_url }}" target="_blank" rel="noopener" data-track="whatsapp" class="h-btn-wa">{% include "components/wa-icon.html" with size=17 color="#fff" %} {% cblock "home-hero-skeptic" "button_text" _("Ask any question") %}</a> {% include "components/email_cta.html" %}</div>
     </div>
   </div>
   <div class="h-rev-panel" aria-label="{% trans 'Patient reviews' %}" data-track-section="reviews">
@@ -202,7 +202,7 @@
       </ul>
       {% include "home/_stats.html" %}
       <div class="h-cta-row au5">
-        <a href="{{ wa_url }}" target="_blank" rel="noopener" data-track="whatsapp" class="h-btn-wa h-btn-wa-lg">{% include "components/wa-icon.html" with size=18 color="#fff" %} {% cblock "home-hero-default" "button_text" _("Free assessment — WhatsApp") %}</a> {% include "components/email_cta.html" %}
+        <a href="{{ wa_url }}" target="_blank" rel="noopener" data-track="whatsapp" class="h-btn-wa h-btn-wa-lg">{% include "components/wa-icon.html" with size=18 color="#fff" %} {% cblock "home-hero-default" "button_text" _("Assessment — WhatsApp") %}</a> {% include "components/email_cta.html" %}
         {% if clinic %}<a href="tel:{{ clinic.phone|cut:' ' }}" data-track="phone" class="h-btn-phone">{{ clinic.phone }}</a>{% endif %}
         {% include "components/wa_call.html" with cls="h-btn-phone h-btn-wacall" note=1 %}
       </div>

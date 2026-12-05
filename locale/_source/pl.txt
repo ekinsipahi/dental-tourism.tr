@@ -4,7 +4,7 @@
 3|Blog
 4|%(category)s — Blog o turystyce dentystycznej
 5|Kliniki stomatologiczne w Stambule dla pacjentów z zagranicy
-6|Sprawdzone kliniki stomatologiczne w Turcji: doświadczenie dentystów, języki, ceny i opinie pacjentów. Bezpłatna konsultacja.
+6|Sprawdzone kliniki stomatologiczne w Turcji: doświadczenie dentystów, języki, ceny i opinie pacjentów.
 7|Kliniki
 8|%(clinic)s — klinika stomatologiczna w %(city)s
 9|%(doctor)s — dentysta w %(city)s
@@ -16,7 +16,7 @@
 15|Chciałbym umówić wizytę.
 16|Chciałbym uzyskać informacje o materiałach i certyfikatach.
 17|Chciałbym dowiedzieć się więcej.
-18|Dzień dobry, chciałbym umówić bezpłatną konsultację.
+18|Dzień dobry, chciałbym umówić konsultację.
 19|Imię i nazwisko
 20|Twoje imię i nazwisko
 21|Telefon / WhatsApp
@@ -49,20 +49,20 @@
 48|Jakie doświadczenie ma dentysta?
 49|Nasza główna dentystka ma %(years)s lat doświadczenia klinicznego.
 50|Dentysta w Stambule — implanty, licówki i korony w Turcji
-51|Etyczne leczenie zębów w Stambule u doświadczonej dentystki. Implanty, licówki, korony cyrkonowe o 50–70% taniej niż w Europie. Stała cena. Bezpłatna konsultacja na WhatsAppie.
+51|Etyczne leczenie zębów w Stambule u doświadczonej dentystki. Implanty, licówki, korony cyrkonowe o 50–70% taniej niż w Europie. Stała cena. Konsultacja na WhatsAppie.
 52|O nas — etyczna stomatologia w Stambule
 53|Poznaj dentystkę i klinikę stojące za dentaltourism.tr: dziesięciolecia doświadczenia, przejrzysta diagnoza i tylko to leczenie, którego naprawdę potrzebujesz.
 54|O nas
 55|Sprawdź formularz i spróbuj ponownie.
-56|Bezpłatna konsultacja — skontaktuj się z naszą dentystką w Stambule
-57|Wyślij zdjęcie RTG lub zdjęcia i otrzymaj bezpłatny plan leczenia oraz stałą wycenę. Odpowiedź w ciągu 24 godzin. WhatsApp, telefon lub formularz.
+56|Konsultacja — skontaktuj się z naszą dentystką w Stambule
+57|Wyślij zdjęcie RTG lub zdjęcia i otrzymaj plan leczenia oraz stałą wycenę. Odpowiedź w ciągu 24 godzin. WhatsApp, telefon lub formularz.
 58|Dziękujemy — wkrótce się z Tobą skontaktujemy
 59|Polityka prywatności
 60|Jak przetwarzamy i chronimy Twoje dane osobowe (RODO / KVKK).
 61|Nie znaleziono strony
 62|%(treatment)s w %(city)s
 63|%(treatment)s %(city)s — ceny od %(price)s €
-64|Porównaj %(treatment)s w %(city)s: ceny klinik, czas pobytu, doświadczenie dentystów i opinie pacjentów. Bezpłatna konsultacja na WhatsAppie.
+64|Porównaj %(treatment)s w %(city)s: ceny klinik, czas pobytu, doświadczenie dentystów i opinie pacjentów. Konsultacja na WhatsAppie.
 65|Zabiegi
 66|Ceny dentystyczne Turcja vs %(country)s — cennik 2026
 67|Porównaj ceny leczenia zębów w Stambule z %(country)s: implanty, licówki, korony, All-on-4. Stałe ceny w EUR, bez ukrytych kosztów.
@@ -148,7 +148,7 @@
 147|Indywidualny plan leczenia, dyskretne terminy i jeden dentysta odpowiedzialny za Twoje leczenie od początku do końca.
 148|Sprawdź terminy w tym tygodniu
 149|Podaj nam daty podróży, a dopasujemy do nich wizyty.
-150|Bezpłatna ocena — bez zobowiązań
+150|Ocena — bez zobowiązań
 151|Wyślij nam zdjęcie lub RTG. Nasza dentystka odpowie uczciwym planem leczenia i stałą ceną.
 152|Formularz kontaktowy
 153|Najczęściej zadawane pytania
@@ -159,20 +159,19 @@
 158|Menu główne
 159|O nas
 160|Zmień język
-161|Bezpłatna wycena
+161|Wycena
 162|Umów się
 163|Prywatna konsultacja
-164|Bezpłatna konsultacja
+164|Konsultacja
 165|Menu
 166|od
 167|Cena na zapytanie
 168|Szczegóły
 169|%(name)s — wideo-opinia pacjenta
-170|Otrzymaj bezpłatny plan leczenia
+170|Otrzymaj plan leczenia
 171|Wyślij nam swoje dane — a jeśli masz, zdjęcie lub RTG przez WhatsApp. Dentystka odpowie osobiście w ciągu 24 godzin.
 172|Najszybsza odpowiedź — zwykle w ciągu 30 minut w godzinach pracy kliniki.
 173|Klinika
-174|Dlaczego za darmo?
 175|Bez zobowiązań
 176|Plan leczenia i stała cena
 177|Odpowiedź w ciągu 24 godzin
@@ -184,7 +183,7 @@
 183|implant
 184|Stambuł
 185|Twoja oszczędność
-186|Bezpłatna wycena
+186|Wycena
 187|%(years)s+ lat — protokół etyczny
 188|Protokół etyczny
 189|Bezpieczne leczenie zębów w Stambule —
@@ -234,13 +233,13 @@
 233|Jesteśmy gotowi, gdy Ty jesteś
 234|Zarezerwuj leczenie zębów w Stambule —
 235|jesteś gotowy?
-236|Bezpłatna ocena, indywidualny plan leczenia, stała cena. Odpowiedź w ciągu 24 godzin.
+236|Ocena, indywidualny plan leczenia, stała cena. Odpowiedź w ciągu 24 godzin.
 237|Umów wizytę
 238|Stomatologia oparta na dowodach
 239|Czy leczenie zębów w Turcji jest bezpieczne?
 240|Odpowiadamy na wszystko.
 241|Materiały, kwalifikacje, co jeśli coś pójdzie nie tak — na każde pytanie dostajesz przejrzystą odpowiedź.
-242|Zadaj każde pytanie — za darmo
+242|Zadaj każde pytanie
 243|Co naprawdę mówią pacjenci
 244|Turystyka dentystyczna Turcja
 245|Leczenie zębów w Stambule —
@@ -248,7 +247,7 @@
 247|Dobra medycyna to wiedzieć, kiedy powiedzieć „nie”. Protokół etyczny, przejrzysta diagnoza i jeden dentysta odpowiedzialny za Twoje leczenie — z bezpośrednim kontaktem przez WhatsApp, a nie call center.
 248|Przejrzysta diagnoza
 249|Jeden dentysta — pełna odpowiedzialność
-250|Bezpłatna ocena — WhatsApp
+250|Ocena — WhatsApp
 251|Zabiegi w najlepszej cenie
 252|Nasze flagowe zabiegi
 253|Zabiegi dla naturalnego uśmiechu
@@ -271,7 +270,7 @@
 270|Dopasowujemy wizyty do Twoich lotów i pomagamy w logistyce.
 271|Leczenie i opieka po leczeniu
 272|Po powrocie do domu opieka przez WhatsApp trwa dalej — nigdy nie zostajesz sam.
-273|Bezpłatna wstępna ocena
+273|Wstępna ocena
 274|Zadzwonimy do Ciebie
 275|Gdziekolwiek jesteś, wypełnij formularz, aby umówić krótką konsultację. Bez zobowiązań i presji.
 276|Żadnych zobowiązań
@@ -290,7 +289,7 @@
 289|Ceny w Twoim kraju to typowe średnie rynkowe, podane wyłącznie dla porównania.
 290|%(d)s dni w Stambule
 291|%(n)s klinika‖%(n)s kliniki‖%(n)s klinik
-292|Bezpłatna ocena na WhatsAppie
+292|Ocena na WhatsAppie
 293|Porównaj ceny
 294|Kliniki: %(t)s w %(c)s
 295|W tym mieście żadna klinika nie oferuje jeszcze tego zabiegu.
@@ -387,7 +386,7 @@
 386|Odpowiedź kliniki
 387|Ile kosztuje leczenie zębów w Stambule?
 388|Bardzo przystępnie w porównaniu z Europą Zachodnią – z tymi samymi materiałami i technikami. Nie publikujemy jednakowych cen dla wszystkich: zadzwoń lub wyślij zdjęcia na WhatsAppie, a przed rozpoczęciem leczenia otrzymasz pisemną stałą wycenę.
-389|Etyczne leczenie zębów w Stambule u doświadczonego dentysty. Implanty, licówki, korony z cyrkonu – bardzo przystępnie, pisemna stała wycena. Bezpłatna konsultacja na WhatsAppie.
+389|Etyczne leczenie zębów w Stambule u doświadczonego dentysty. Implanty, licówki, korony z cyrkonu – bardzo przystępnie, pisemna stała wycena. Konsultacja na WhatsAppie.
 390|Opinie Google
 391|Spokojnie, bezboleśnie i krok po kroku
 392|Znieczulenie miejscowe, dentysta, który najpierw wszystko wyjaśnia, i żadnych decyzji pod presją.
@@ -445,7 +444,7 @@
 444|Jak uzyskać cenę za mój pakiet dentystyczny?
 445|Wyślij zdjęcia lub RTG na WhatsAppie. Gdy dentysta przeanalizuje Twój przypadek, otrzymasz osobisty plan z pisemną stałą wyceną – nigdy nie publikujemy jednakowych cen.
 446|%(treatment)s – %(city)s – osobisty plan
-447|Porównaj %(treatment)s – %(city)s: przystępne osobiste wyceny, długość pobytu, doświadczenie dentysty i opinie pacjentów. Bezpłatna konsultacja na WhatsAppie.
+447|Porównaj %(treatment)s – %(city)s: przystępne osobiste wyceny, długość pobytu, doświadczenie dentysty i opinie pacjentów. Konsultacja na WhatsAppie.
 448|Ile kosztuje leczenie zębów w Turcji?
 449|Leczenie zębów w Turcji jest bardzo przystępne w porównaniu z Europą Zachodnią. Dokładny koszt zależy od Twoich zębów, dlatego otrzymujesz osobistą, stałą wycenę po obejrzeniu zdjęć lub RTG przez dentystę – zadzwoń lub wyślij je na WhatsAppie.
 450|Dlaczego nie publikujecie cennika?
@@ -524,7 +523,7 @@
 523|Przylatujesz z
 524|%(n)s opinia Google‖%(n)s opinie Google‖%(n)s opinii Google
 525|przeczytaj w Google
-526|Wyślij zdjęcie – bezpłatna ocena
+526|Wyślij zdjęcie do oceny
 527|Bez zobowiązań · odpowiada dentysta, a nie call center · otwarte 7 dni w tygodniu
 528|Prawdziwe zdjęcie z naszej kliniki w Şişli, Stambuł
 529|Dowiedz się więcej o nas
@@ -674,15 +673,15 @@
 673|Nasz Gabinet Stomatologiczny w Stambule — Şişli, ★%(rating)s, 7 Dni
 674|Rodzinny gabinet prowadzony przez dentystów w Şişli w Stambule: 35+ lat doświadczenia, ★ %(rating)s z %(count)s opinii Google, języki i prawdziwe historie.
 675|Dentysta Stambuł ★%(rating)s — Rodzinni Dentyści, 35+ Lat
-676|Implanty, licówki i korony w Stambule od zespołu dentystów matka-syn z 35+ letnim doświadczeniem. ★ %(rating)s w Google. Bezpłatna ocena na WhatsApp.
+676|Implanty, licówki i korony w Stambule od zespołu dentystów matka-syn z 35+ letnim doświadczeniem. ★ %(rating)s w Google. Ocena na WhatsApp.
 677|O nas — Dr Devrim i Dt. Ekin Sipahi, Rodzinni Dentyści
 678|Rodzinny gabinet stomatologiczny w Şişli w Stambule: 35+ lat doświadczenia, najpierw diagnoza, tylko potrzebne leczenie. Poznaj dentystów, którzy będą Cię leczyć.
-679|Bezpłatna Ocena Stomatologiczna na WhatsApp — Odpowiada Dentysta
+679|Ocena Stomatologiczna na WhatsApp — Odpowiada Dentysta
 680|Wyślij zdjęcie lub RTG i otrzymaj osobisty plan ze stałą pisemną wyceną — odpowiada dentysta, nie call center. Otwarte 7 dni w tygodniu.
 681|Dentysta w pobliżu: %(area)s ★%(rating)s — Gabinet Rodzinny, 7 Dni
-682|Dentysta w pobliżu dzielnicy %(area)s: nasz rodzinny gabinet w Şişli jest %(km)s km dalej, otwarty 7 dni. 35+ lat doświadczenia, ★ %(rating)s w Google. Bezpłatna ocena.
+682|Dentysta w pobliżu dzielnicy %(area)s: nasz rodzinny gabinet w Şişli jest %(km)s km dalej, otwarty 7 dni. 35+ lat doświadczenia, ★ %(rating)s w Google.
 683|Dentysta %(area)s ★%(rating)s — Gabinet Rodzinny, Otwarte 7 Dni
-684|Rodzinny gabinet stomatologiczny w dzielnicy %(area)s, Stambuł: 35+ lat doświadczenia, ★ %(rating)s w Google, otwarte 7 dni w tygodniu. Bezpłatna ocena na WhatsApp.
+684|Rodzinny gabinet stomatologiczny w dzielnicy %(area)s, Stambuł: 35+ lat doświadczenia, ★ %(rating)s w Google, otwarte 7 dni w tygodniu. Ocena na WhatsApp.
 685|Dentysta blisko Şişli, Nişantaşı, Taksim i Levent ★%(rating)s
 686|Rodzinny gabinet w Şişli w Stambule: 35+ lat, ★ %(rating)s w Google, otwarte 7 dni. Odległość i trasa z Nişantaşı, Taksim, Beşiktaş, Levent i innych dzielnic.
 687|Poradniki Turystyki Dentystycznej 2026 — Turcja i Stambuł
@@ -690,15 +689,15 @@
 689|Wakacje Dentystyczne Stambuł 2026 — Plan na Podstawie RTG
 690|Bez pakietów dla wszystkich: leczenie w Stambule planujemy na podstawie zdjęć lub RTG, ze stałą pisemną wyceną i opieką po powrocie do domu.
 691|Pakiet %(treatment)s Stambuł — Plan na Podstawie Twojego RTG
-692|Pakiet %(treatment)s w Stambule: badanie, leczenie i opieka zaplanowane pod Twój przypadek i daty podróży. Stała pisemna wycena, bezpłatna ocena na WhatsApp.
+692|Pakiet %(treatment)s w Stambule: badanie, leczenie i opieka zaplanowane pod Twój przypadek i daty podróży. Stała pisemna wycena, ocena na WhatsApp.
 693|Leczenie Zębów w Stambule z kraju: %(country)s — Poradnik 2026
 694|Przylatujesz na leczenie zębów z kraju: %(country)s? Czas lotu, ile podróży potrzeba, co zawiera uczciwy pakiet i jak działa opieka po powrocie do domu.
 695|Ceny Dentysty w Turcji 2026 — Co Naprawdę Decyduje o Koszcie
-696|Dlaczego jeden cennik nie pasuje do każdego, co zawiera uczciwa wycena i jak dostać stałą pisemną cenę od dentysty — bezpłatnie na WhatsApp.
+696|Dlaczego jeden cennik nie pasuje do każdego, co zawiera uczciwa wycena i jak dostać stałą pisemną cenę od dentysty na WhatsApp.
 697|%(treatment)s Cena Turcja 2026 — Stała Pisemna Wycena
-698|%(treatment)s w Stambule: co decyduje o cenie, co zawiera uczciwa wycena i jak dostać stałą pisemną wycenę od dentysty — bezpłatnie na WhatsApp.
+698|%(treatment)s w Stambule: co decyduje o cenie, co zawiera uczciwa wycena i jak dostać stałą pisemną wycenę od dentysty na WhatsApp.
 699|Leczenie Zębów w Stambule 2026 — Implanty, Licówki, Korony
-700|Implanty, licówki, korony z cyrkonu, All-on-4, leczenie kanałowe i wybielanie w Stambule — jak to działa, ile zostać i dla kogo. Bezpłatna ocena.
+700|Implanty, licówki, korony z cyrkonu, All-on-4, leczenie kanałowe i wybielanie w Stambule — jak to działa, ile zostać i dla kogo.
 701|Najpierw ratujemy Twoje zęby: leczenie kanałowe, wypełnienia, licówki bez nadmiernego szlifowania — implant tylko w ostateczności. 35+ lat, ★ %(rating)s.
 702|Czy najpierw można uratować Twój własny ząb?
 703|Przed każdym implantem, koroną czy licówką dentystka sprawdza, czy Twój naturalny ząb da się zachować — leczeniem kanałowym, wypełnieniem lub kompozytem. Zdrowy ząb raz stracony nigdy nie odrośnie.

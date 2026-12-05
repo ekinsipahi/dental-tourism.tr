@@ -8,7 +8,7 @@ TREATMENTS = [
         "short": "A titanium root and a natural-looking crown that permanently replace a missing tooth. "
                  "At our clinic an implant is the last resort — we try to save your own tooth first.",
         "meta_title": "Dental Implants Istanbul 2026 — 3D-Planned, ★{rating} on Google",
-        "meta_description": "Dental implants in Istanbul with CE-certified brands, 3D planning and a fixed written quote. Two short visits, 35+ years' experience. Free WhatsApp assessment.",
+        "meta_description": "Dental implants in Istanbul with CE-certified brands, 3D planning and a fixed written quote. Two short visits, 35+ years' experience. WhatsApp assessment.",
         "kw": "dental implants turkey",
         "body": """## What is a dental implant?
 A dental implant is a small titanium (or zirconia) screw placed in the jawbone where a tooth is missing. After it has fused with the bone, a crown is fixed on top. The result looks, feels and functions like a natural tooth.
@@ -36,7 +36,7 @@ As with any surgery there can be swelling, bruising or — rarely — infection 
         "short": "Thin porcelain shells bonded to the front of the teeth to correct colour, shape and small gaps — "
                  "with only as much tooth reduction as is truly necessary.",
         "meta_title": "Porcelain Veneers Istanbul — Natural Look, Minimal Prep (2026)",
-        "meta_description": "Porcelain veneers in Istanbul designed for your face: minimal preparation, natural shade, ready in about a week. ★ {rating} on Google. Free smile assessment.",
+        "meta_description": "Porcelain veneers in Istanbul designed for your face: minimal preparation, natural shade, ready in about a week. ★ {rating} on Google.",
         "kw": "veneers turkey",
         "body": """## What are porcelain veneers?
 Veneers are thin, custom-made ceramic shells bonded to the front surface of the teeth. They change the colour, shape and length of teeth and close small gaps.
@@ -62,7 +62,7 @@ Well-made porcelain veneers can last 10–15 years with good hygiene, a night gu
         "short": "Strong, metal-free crowns that protect weakened teeth and look natural — the most durable "
                  "crown option available.",
         "meta_title": "Zirconia Crowns Istanbul — Metal-Free, Ready in About a Week",
-        "meta_description": "Metal-free zirconia crowns in Istanbul: natural-looking, strong and planned to keep as much of your tooth as possible. About one week in Istanbul. Free assessment.",
+        "meta_description": "Metal-free zirconia crowns in Istanbul: natural-looking, strong and planned to keep as much of your tooth as possible. About one week in Istanbul.",
         "kw": "zirconia crowns turkey",
         "body": """## What is a zirconia crown?
 A crown covers the whole visible part of a tooth to protect it and restore its shape. Zirconia is a very strong, biocompatible ceramic without a metal core, so there is no grey line at the gum.
@@ -84,7 +84,7 @@ The tooth is prepared and scanned, a temporary crown is fitted, and the final zi
         "short": "A complete fixed set of teeth on four (or six) implants per jaw — for patients who have lost "
                  "most of their teeth or wear dentures.",
         "meta_title": "All-on-4 Implants Istanbul — Fixed Teeth Instead of Dentures",
-        "meta_description": "All-on-4 and All-on-6 in Istanbul: fixed full-arch teeth instead of dentures, a temporary bridge within days and 3D planning. Free treatment plan on WhatsApp.",
+        "meta_description": "All-on-4 and All-on-6 in Istanbul: fixed full-arch teeth instead of dentures, a temporary bridge within days and 3D planning. Treatment plan on WhatsApp.",
         "kw": "all on 4 turkey",
         "body": """## What is All-on-4?
 All-on-4 replaces a full arch of teeth with a fixed bridge supported by four implants (All-on-6 uses six). The back implants are angled to make the most of the available bone, which often avoids bone grafting.
@@ -106,7 +106,7 @@ Visit 1: extractions if needed, implant placement and a fixed temporary bridge w
         "short": "Saves an infected or badly inflamed tooth instead of extracting it. Most teeth can be saved — "
                  "and should be.",
         "meta_title": "Root Canal Treatment Istanbul — Save Your Tooth in 1–2 Visits",
-        "meta_description": "Save your natural tooth instead of extracting it: precise, comfortable root canal treatment in Istanbul in 1–2 appointments. Open 7 days. Free assessment.",
+        "meta_description": "Save your natural tooth instead of extracting it: precise, comfortable root canal treatment in Istanbul in 1–2 appointments. Open 7 days.",
         "kw": "root canal treatment istanbul",
         "body": """## Why a root canal?
 When the nerve inside a tooth becomes infected, the infection can spread to the bone. A root canal treatment cleans, disinfects and seals the canals so the tooth can stay in your mouth.
@@ -127,7 +127,7 @@ A treated back tooth usually needs a crown to protect it from breaking.""",
         "short": "Smile makeover with tooth-coloured composite, sculpted directly on the teeth — usually without "
                  "grinding and in a single session.",
         "meta_title": "Composite Veneers Istanbul — No Grinding, Often in One Session",
-        "meta_description": "Composite veneers in Istanbul: reshape and brighten your teeth without grinding, often in a single session. ★ {rating} on Google. Free smile assessment on WhatsApp.",
+        "meta_description": "Composite veneers in Istanbul: reshape and brighten your teeth without grinding, often in a single session. ★ {rating} on Google. Smile assessment on WhatsApp.",
         "kw": "composite veneers turkey",
         "body": """## What are composite veneers?
 Composite veneers are made from tooth-coloured resin applied and shaped directly on your teeth. We do not cut the teeth for composite veneers.
@@ -164,7 +164,7 @@ Tartar cannot be removed with a toothbrush. Left in place it causes gum inflamma
         "name": "Tooth Fillings",
         "short": "Aesthetic composite fillings that restore decayed teeth. Done correctly, they last for many years.",
         "meta_title": "Tooth Fillings Istanbul — Tooth-Coloured, Done by a Dentist",
-        "meta_description": "Tooth-coloured composite fillings in Istanbul: careful, painless treatment that keeps as much natural tooth as possible. Open 7 days. Free assessment.",
+        "meta_description": "Tooth-coloured composite fillings in Istanbul: careful, painless treatment that keeps as much natural tooth as possible. Open 7 days.",
         "kw": "white fillings istanbul",
         "body": """## Composite fillings
 Decay is removed and the tooth is rebuilt with tooth-coloured composite that bonds to the enamel, so less healthy tooth structure needs to be removed than with old amalgam fillings.""",
@@ -176,7 +176,7 @@ Decay is removed and the tooth is rebuilt with tooth-coloured composite that bon
         "name": "Teeth Whitening",
         "short": "In-office whitening that lightens natural teeth by several shades in a single visit.",
         "meta_title": "Teeth Whitening Istanbul — Several Shades Lighter in One Visit",
-        "meta_description": "Professional in-office teeth whitening in Istanbul, supervised by a dentist: several shades lighter in one session, safely. Free assessment on WhatsApp.",
+        "meta_description": "Professional in-office teeth whitening in Istanbul, supervised by a dentist: several shades lighter in one session, safely. Assessment on WhatsApp.",
         "kw": "teeth whitening istanbul",
         "body": """## How whitening works
 A professional whitening gel is applied to the teeth while the gums are protected. Results depend on your natural tooth colour; crowns and fillings do not change colour.""",

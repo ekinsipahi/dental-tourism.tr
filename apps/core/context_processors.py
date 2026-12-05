@@ -74,7 +74,7 @@ def build_wa_message(request, lang, clinic=None):
         "skeptic": _("I would like information about materials and certificates."),
         "trust": _("I would like to learn more."),
     }
-    text = _("Hello, I would like a free consultation.")
+    text = _("Hello, I would like a consultation.")
     if persona in persona_ctx:
         text += " " + str(persona_ctx[persona])
     src = getattr(request, "tracking_source", None)

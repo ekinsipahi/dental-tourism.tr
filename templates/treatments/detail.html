@@ -12,7 +12,7 @@
   </div>
   {% if t.is_fallback %}<p class="fallback-note">{% trans "This page is not yet available in your language — showing the original version." %}</p>{% endif %}
   <div class="btn-row" style="margin-top:1.5rem">
-    {% if wa_url %}<a class="btn btn-wa" href="{{ wa_url }}" data-track="whatsapp" target="_blank" rel="noopener">{% include "components/wa-icon.html" with size=17 %} {% trans "Free assessment on WhatsApp" %}</a>{% endif %} {% include "components/email_cta.html" %}
+    {% if wa_url %}<a class="btn btn-wa" href="{{ wa_url }}" data-track="whatsapp" target="_blank" rel="noopener">{% include "components/wa-icon.html" with size=17 %} {% trans "Assessment on WhatsApp" %}</a>{% endif %} {% include "components/email_cta.html" %}
     <a class="btn btn-outline" href="{{ package_url }}">{% blocktrans with name=t.name %}{{ name }} package{% endblocktrans %} →</a>
   </div>
 </div></header>

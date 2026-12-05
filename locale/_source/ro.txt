@@ -4,7 +4,7 @@
 3|Blog
 4|%(category)s — Blog despre turismul dentar
 5|Clinici dentare în Istanbul pentru pacienți internaționali
-6|Clinici dentare verificate în Turcia: experiența medicilor, limbi vorbite, prețuri și recenzii ale pacienților. Consultație gratuită.
+6|Clinici dentare verificate în Turcia: experiența medicilor, limbi vorbite, prețuri și recenzii ale pacienților.
 7|Clinici
 8|%(clinic)s — clinică dentară în %(city)s
 9|%(doctor)s — medic dentist în %(city)s
@@ -16,7 +16,7 @@
 15|Aș dori să fac o programare.
 16|Aș dori informații despre materiale și certificate.
 17|Aș dori să aflu mai multe.
-18|Bună ziua, aș dori o consultație gratuită.
+18|Bună ziua, aș dori o consultație.
 19|Nume complet
 20|Prenumele și numele dvs.
 21|Telefon / WhatsApp
@@ -49,20 +49,20 @@
 48|Câtă experiență are medicul?
 49|Medicul nostru principal are %(years)s ani de experiență clinică.
 50|Stomatologie în Istanbul — implanturi, fațete și coroane în Turcia
-51|Tratament dentar etic în Istanbul cu un medic experimentat. Implanturi, fațete, coroane din zirconiu cu 50–70% mai ieftine decât în Europa. Preț fix. Consultație gratuită pe WhatsApp.
+51|Tratament dentar etic în Istanbul cu un medic experimentat. Implanturi, fațete, coroane din zirconiu cu 50–70% mai ieftine decât în Europa. Preț fix. Consultație pe WhatsApp.
 52|Despre noi — stomatologie etică în Istanbul
 53|Cunoașteți medicul și clinica din spatele dentaltourism.tr: decenii de experiență, diagnostic transparent și doar tratamentul de care aveți cu adevărat nevoie.
 54|Despre noi
 55|Verificați formularul și încercați din nou.
-56|Consultație gratuită — contactați medicul nostru din Istanbul
-57|Trimiteți radiografia sau fotografiile și primiți gratuit un plan de tratament și o ofertă fixă. Răspuns în 24 de ore. WhatsApp, telefon sau formular.
+56|Consultație — contactați medicul nostru din Istanbul
+57|Trimiteți radiografia sau fotografiile și primiți un plan de tratament și o ofertă fixă. Răspuns în 24 de ore. WhatsApp, telefon sau formular.
 58|Mulțumim — vă vom contacta în curând
 59|Politica de confidențialitate
 60|Cum prelucrăm și protejăm datele dvs. personale (GDPR / KVKK).
 61|Pagina nu a fost găsită
 62|%(treatment)s în %(city)s
 63|%(treatment)s %(city)s — prețuri de la €%(price)s
-64|Comparați %(treatment)s în %(city)s: prețurile clinicilor, durata șederii, experiența medicilor și recenzii. Consultație gratuită pe WhatsApp.
+64|Comparați %(treatment)s în %(city)s: prețurile clinicilor, durata șederii, experiența medicilor și recenzii. Consultație pe WhatsApp.
 65|Tratamente
 66|Prețuri stomatologie Turcia vs %(country)s — listă de prețuri 2026
 67|Comparați prețurile tratamentelor dentare din Istanbul cu %(country)s: implanturi, fațete, coroane, All-on-4. Prețuri fixe în EUR, fără costuri ascunse.
@@ -148,7 +148,7 @@
 147|Un plan de tratament personalizat, programări discrete și un singur medic responsabil de îngrijirea dvs. de la început până la sfârșit.
 148|Vedeți disponibilitatea din această săptămână
 149|Spuneți-ne datele călătoriei și vă planificăm programările în funcție de ele.
-150|Evaluare gratuită — fără obligații
+150|Evaluare — fără obligații
 151|Trimiteți-ne o fotografie sau o radiografie. Medicul nostru vă răspunde cu un plan de tratament onest și un preț fix.
 152|Formular de contact
 153|Întrebări frecvente
@@ -159,20 +159,19 @@
 158|Navigare principală
 159|Despre noi
 160|Schimbă limba
-161|Ofertă gratuită
+161|Ofertă
 162|Programează acum
 163|Consultație privată
-164|Consultație gratuită
+164|Consultație
 165|Meniu
 166|de la
 167|Preț la cerere
 168|Detalii
 169|%(name)s — recenzie video a pacientului
-170|Primiți planul de tratament gratuit
+170|Primiți planul de tratament
 171|Trimiteți-ne datele dvs. — și, dacă aveți, o fotografie sau radiografie pe WhatsApp. Medicul răspunde personal în 24 de ore.
 172|Cel mai rapid răspuns — de obicei în 30 de minute în programul clinicii.
 173|Clinică
-174|De ce gratuit?
 175|Fără obligații
 176|Plan de tratament și preț fix
 177|Răspuns în 24 de ore
@@ -184,7 +183,7 @@
 183|implant
 184|Istanbul
 185|Economia dvs.
-186|Ofertă de preț gratuită
+186|Ofertă de preț
 187|%(years)s+ ani — protocol etic
 188|Protocol etic
 189|Tratament dentar sigur în Istanbul —
@@ -234,13 +233,13 @@
 233|Suntem pregătiți când sunteți și dvs.
 234|Programați-vă tratamentul dentar în Istanbul —
 235|sunteți pregătit?
-236|Evaluare gratuită, plan de tratament personalizat, preț fix. Răspuns în 24 de ore.
+236|Evaluare, plan de tratament personalizat, preț fix. Răspuns în 24 de ore.
 237|Faceți o programare
 238|Stomatologie bazată pe dovezi
 239|Este sigur tratamentul dentar în Turcia?
 240|Răspundem la tot.
 241|Materiale, calificări, ce se întâmplă dacă apare o problemă — primiți un răspuns transparent la fiecare întrebare.
-242|Puneți orice întrebare — gratuit
+242|Puneți orice întrebare
 243|Ce spun cu adevărat pacienții
 244|Turism dentar Turcia
 245|Tratament dentar în Istanbul —
@@ -248,7 +247,7 @@
 247|Medicina bună înseamnă să știi când să spui nu. Protocol etic, diagnostic transparent și un singur medic responsabil de îngrijirea dvs. — cu contact direct pe WhatsApp, nu un call center.
 248|Diagnostic transparent
 249|Un singur medic — responsabilitate deplină
-250|Evaluare gratuită — WhatsApp
+250|Evaluare — WhatsApp
 251|Tratamente cu cel mai bun raport calitate-preț
 252|Tratamentele noastre de referință
 253|Tratamente pentru un zâmbet natural
@@ -271,7 +270,7 @@
 270|Programăm vizitele în funcție de zborurile dvs. și vă ajutăm cu logistica.
 271|Tratament și monitorizare
 272|După ce vă întoarceți acasă, monitorizarea pe WhatsApp continuă — nu sunteți niciodată singur.
-273|Evaluare inițială gratuită
+273|Evaluare inițială
 274|Vă sunăm noi
 275|Oriunde v-ați afla, completați formularul pentru o scurtă consultație. Fără obligații, fără presiune.
 276|Absolut nicio obligație
@@ -290,7 +289,7 @@
 289|Prețurile din țara dvs. sunt medii tipice de piață și sunt afișate doar pentru comparație.
 290|%(d)s zile în Istanbul
 291|%(n)s clinică‖%(n)s clinici‖%(n)s de clinici
-292|Evaluare gratuită pe WhatsApp
+292|Evaluare pe WhatsApp
 293|Comparați prețurile
 294|Clinici pentru %(t)s în %(c)s
 295|Nicio clinică nu oferă încă acest tratament în acest oraș.
@@ -387,7 +386,7 @@
 386|Răspunsul clinicii
 387|Cât costă tratamentul dentar în Istanbul?
 388|Foarte accesibil față de Europa de Vest – cu aceleași materiale și tehnici. Nu publicăm prețuri unice pentru toți: sună-ne sau trimite fotografii pe WhatsApp și primești un preț fix în scris înainte de începerea tratamentului.
-389|Tratament dentar etic în Istanbul, la un dentist cu experiență. Implanturi, fațete, coroane din zirconiu – foarte accesibil, preț fix în scris. Consultanță gratuită pe WhatsApp.
+389|Tratament dentar etic în Istanbul, la un dentist cu experiență. Implanturi, fațete, coroane din zirconiu – foarte accesibil, preț fix în scris. Consultanță pe WhatsApp.
 390|Recenzii Google
 391|Calm, fără durere și explicat pas cu pas
 392|Anestezie locală, un dentist care îți explică totul mai întâi și nicio decizie sub presiune.
@@ -445,7 +444,7 @@
 444|Cum primesc un preț pentru pachetul meu dentar?
 445|Trimite fotografiile sau radiografia pe WhatsApp. După ce dentistul îți analizează cazul, primești un plan personal cu preț fix în scris – nu publicăm niciodată prețuri unice.
 446|%(treatment)s în %(city)s – plan personal
-447|Compară %(treatment)s în %(city)s: oferte personale accesibile, durata șederii, experiența dentistului și recenzii. Consultanță gratuită pe WhatsApp.
+447|Compară %(treatment)s în %(city)s: oferte personale accesibile, durata șederii, experiența dentistului și recenzii. Consultanță pe WhatsApp.
 448|Cât costă tratamentul dentar în Turcia?
 449|Tratamentul dentar în Turcia este foarte accesibil față de Europa de Vest. Costul exact depinde de dinții tăi, așa că primești un preț personal și fix după ce dentistul îți vede fotografiile sau radiografia – sună-ne sau trimite-le pe WhatsApp.
 450|De ce nu publicați o listă de prețuri?
@@ -524,7 +523,7 @@
 523|Călătorești din
 524|%(n)s recenzie Google‖%(n)s recenzii Google‖%(n)s de recenzii Google
 525|citește-le pe Google
-526|Trimite o fotografie – evaluare gratuită
+526|Trimite o fotografie pentru o evaluare
 527|Fără obligații · răspunde dentistul, nu un call center · deschis 7 zile din 7
 528|Fotografie reală din clinica noastră din Şişli, Istanbul
 529|Află mai multe despre noi
@@ -674,15 +673,15 @@
 673|Clinica Noastră Stomatologică din Istanbul — Şişli, ★%(rating)s, 7 Zile
 674|Clinică de familie condusă de medici în Şişli, Istanbul: 35+ ani de experiență, ★ %(rating)s din %(count)s recenzii Google, limbi vorbite și povești reale.
 675|Dentist Istanbul ★%(rating)s — Medici de Familie, 35+ Ani
-676|Implanturi, fațete și coroane în Istanbul de la o echipă mamă-fiu de medici stomatologi cu 35+ ani de experiență. ★ %(rating)s pe Google. Evaluare gratuită pe WhatsApp.
+676|Implanturi, fațete și coroane în Istanbul de la o echipă mamă-fiu de medici stomatologi cu 35+ ani de experiență. ★ %(rating)s pe Google. Evaluare pe WhatsApp.
 677|Despre noi — Dr. Devrim & Dt. Ekin Sipahi, Medici Stomatologi
 678|Clinică stomatologică de familie în Şişli, Istanbul: 35+ ani de experiență, mai întâi diagnosticul, doar tratamentul necesar. Cunoașteți medicii care vă vor trata.
-679|Evaluare Dentară Gratuită pe WhatsApp — Răspunde Medicul
+679|Evaluare Dentară pe WhatsApp — Răspunde Medicul
 680|Trimiteți o fotografie sau o radiografie și primiți un plan personal cu ofertă fixă scrisă — răspunde medicul, nu un call center. Deschis 7 zile din 7.
 681|Dentist lângă %(area)s ★%(rating)s — Clinică de Familie, 7 Zile
-682|Dentist lângă %(area)s: clinica noastră de familie din Şişli e la %(km)s km, deschisă 7 zile. 35+ ani de experiență, ★ %(rating)s pe Google. Evaluare gratuită pe WhatsApp.
+682|Dentist lângă %(area)s: clinica noastră de familie din Şişli e la %(km)s km, deschisă 7 zile. 35+ ani de experiență, ★ %(rating)s pe Google. Evaluare pe WhatsApp.
 683|Dentist în %(area)s ★%(rating)s — Clinică de Familie, 7 Zile
-684|Clinică stomatologică de familie în %(area)s, Istanbul: 35+ ani de experiență, ★ %(rating)s pe Google, deschis 7 zile din 7. Evaluare gratuită pe WhatsApp.
+684|Clinică stomatologică de familie în %(area)s, Istanbul: 35+ ani de experiență, ★ %(rating)s pe Google, deschis 7 zile din 7. Evaluare pe WhatsApp.
 685|Dentist lângă Şişli, Nişantaşı, Taksim și Levent ★%(rating)s
 686|Clinică de familie în Şişli, Istanbul: 35+ ani, ★ %(rating)s pe Google, deschis 7 zile. Distanța și traseul din Nişantaşı, Taksim, Beşiktaş, Levent și altele.
 687|Ghiduri Turism Dentar 2026 — Turcia și Istanbul
@@ -690,15 +689,15 @@
 689|Vacanță Dentară Istanbul 2026 — Planificată după Radiografie
 690|Fără pachete la fel pentru toți: tratamentul în Istanbul se planifică după fotografii sau radiografie, cu ofertă fixă scrisă și control după întoarcere.
 691|Pachet %(treatment)s Istanbul — Planificat după Radiografie
-692|Pachet %(treatment)s în Istanbul: consult, tratament și control planificate după cazul și datele dumneavoastră de călătorie. Ofertă fixă scrisă, evaluare gratuită.
+692|Pachet %(treatment)s în Istanbul: consult, tratament și control planificate după cazul și datele dumneavoastră de călătorie. Ofertă fixă scrisă.
 693|Tratament Dentar în Istanbul din %(country)s — Ghid 2026
 694|Veniți din %(country)s pentru tratament dentar? Durata zborului, câte călătorii sunt necesare, ce include un pachet corect și cum funcționează controlul acasă.
 695|Prețuri Dentist Turcia 2026 — Ce Decide Cu Adevărat Costul
-696|De ce o listă de prețuri nu se potrivește oricui, ce include o ofertă corectă și cum obțineți un preț fix scris de la medic — gratuit pe WhatsApp.
+696|De ce o listă de prețuri nu se potrivește oricui, ce include o ofertă corectă și cum obțineți un preț fix scris de la medic pe WhatsApp.
 697|Preț %(treatment)s Turcia 2026 — Ofertă Fixă Scrisă
-698|%(treatment)s în Istanbul: ce decide prețul, ce include o ofertă corectă și cum obțineți o ofertă fixă scrisă de la medic — gratuit pe WhatsApp.
+698|%(treatment)s în Istanbul: ce decide prețul, ce include o ofertă corectă și cum obțineți o ofertă fixă scrisă de la medic pe WhatsApp.
 699|Tratamente Dentare în Istanbul 2026 — Implanturi, Fațete, Coroane
-700|Implanturi, fațete, coroane din zirconiu, All-on-4, tratament de canal și albire în Istanbul — cum decurg, cât stați și pentru cine sunt. Evaluare gratuită.
+700|Implanturi, fațete, coroane din zirconiu, All-on-4, tratament de canal și albire în Istanbul — cum decurg, cât stați și pentru cine sunt.
 701|Salvăm întâi dinții naturali: tratament de canal, plombe, fațete cu șlefuire minimă — implant doar dacă dintele nu poate fi salvat. 35+ ani, ★ %(rating)s.
 702|Poate fi salvat mai întâi propriul dinte?
 703|Înainte de orice implant, coroană sau fațetă, medicul verifică dacă dintele natural poate fi păstrat — cu un tratament de canal, o plombă sau compozit. Un dinte sănătos, odată pierdut, nu mai crește.

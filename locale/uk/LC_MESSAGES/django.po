@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dentaltourism.tr\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-19 21:33+0300\n"
+"POT-Creation-Date: 2026-12-05 22:15+0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -32,12 +32,12 @@ msgstr ""
 
 #: apps/blog/views.py:123 apps/blog/views.py:153 apps/blog/views.py:224
 #: apps/clinics/views.py:44 apps/clinics/views.py:107
-#: apps/clinics/views.py:184 apps/core/views.py:152 apps/seo/area_views.py:110
-#: apps/seo/area_views.py:133 apps/seo/common.py:52 apps/seo/guide_views.py:39
-#: apps/seo/guide_views.py:89 apps/seo/package_views.py:72
-#: apps/seo/package_views.py:117 apps/seo/package_views.py:160
+#: apps/clinics/views.py:184 apps/core/views.py:152 apps/seo/area_views.py:114
+#: apps/seo/area_views.py:137 apps/seo/common.py:52 apps/seo/guide_views.py:39
+#: apps/seo/guide_views.py:92 apps/seo/package_views.py:72
+#: apps/seo/package_views.py:120 apps/seo/package_views.py:167
 #: apps/seo/views.py:73 apps/seo/views.py:117 apps/seo/views.py:149
-#: apps/treatments/views.py:27 apps/treatments/views.py:98
+#: apps/treatments/views.py:27 apps/treatments/views.py:116
 #: templates/404.html:8 templates/components/navbar.html:5
 msgid "Home"
 msgstr "Головна"
@@ -239,8 +239,9 @@ msgid "I would like to learn more."
 msgstr "Я хочу дізнатися більше."
 
 #: apps/core/context_processors.py:77
-msgid "Hello, I would like a free consultation."
-msgstr "Вітаю, я хочу отримати безкоштовну консультацію."
+#| msgid "Hello, I would like a free consultation."
+msgid "Hello, I would like a consultation."
+msgstr "Вітаю, я хочу отримати консультацію."
 
 #: apps/core/context_processors.py:105
 msgid "Hello, I would like to talk to you on a WhatsApp call."
@@ -342,13 +343,15 @@ msgstr ""
 #: apps/core/templatetags/site_tags.py:170
 #: apps/core/templatetags/site_tags.py:174
 #: templates/home/sections/hero.html:179
-msgid "Ask any question — free"
-msgstr "Поставте будь-яке запитання — безкоштовно"
+#| msgid "Ask a question"
+msgid "Ask any question"
+msgstr "Поставте будь-яке запитання"
 
 #: apps/core/templatetags/site_tags.py:173
 #: templates/home/sections/hero.html:14
-msgid "Get a free price quote"
-msgstr "Безкоштовний розрахунок ціни"
+#| msgid "Get a free price quote"
+msgid "Get a price quote"
+msgstr "Розрахунок ціни"
 
 #: apps/core/templatetags/site_tags.py:173
 #: templates/home/sections/hero.html:125
@@ -361,7 +364,7 @@ msgid "Book now"
 msgstr "Записатися"
 
 #: apps/core/templatetags/site_tags.py:181
-#: templates/components/results.html:30 templates/home/sections/hero.html:103
+#: templates/components/results.html:31 templates/home/sections/hero.html:103
 msgid "Ask a question"
 msgstr "Поставити запитання"
 
@@ -548,8 +551,9 @@ msgid "Please check the form and try again."
 msgstr "Перевірте форму та спробуйте ще раз."
 
 #: apps/core/views.py:178
-msgid "Free Dental Assessment on WhatsApp — Answered by the Dentist"
-msgstr "Безкоштовна оцінка у WhatsApp — відповідає сам стоматолог"
+#| msgid "Free Dental Assessment on WhatsApp — Answered by the Dentist"
+msgid "Dental Assessment on WhatsApp — Answered by the Dentist"
+msgstr "Оцінка у WhatsApp — відповідає сам стоматолог"
 
 #: apps/core/views.py:179
 msgid ""
@@ -632,7 +636,7 @@ msgstr ""
 msgid "How much does treatment cost?"
 msgstr "Скільки коштує лікування?"
 
-#: apps/seo/area_views.py:72 apps/seo/package_views.py:191
+#: apps/seo/area_views.py:72 apps/seo/package_views.py:198
 msgid ""
 "Send your photos or X-ray on WhatsApp. After the dentist has reviewed your "
 "case you receive a personal plan with a fixed written quote — we never "
@@ -642,28 +646,31 @@ msgstr ""
 "випадок, ви отримаєте особистий план із письмовою фіксованою ціною — "
 "однакових цін ми не публікуємо."
 
-#: apps/seo/area_views.py:87
+#: apps/seo/area_views.py:89
 #, python-format
 msgid "Dental clinic near %(area)s, Istanbul"
 msgstr "Стоматологія поруч із районом %(area)s, Стамбул"
 
-#: apps/seo/area_views.py:88
+#: apps/seo/area_views.py:90
 #, python-format
 msgid "Dentist near %(area)s ★%(rating)s — Family Clinic, Open 7 Days"
 msgstr "Стоматолог поруч із %(area)s ★%(rating)s — сімейна клініка, 7 днів"
 
-#: apps/seo/area_views.py:89
+#: apps/seo/area_views.py:91
 #, python-format
+#| msgid ""
+#| "Dentist near %(area)s: our family clinic in Şişli is %(km)s km away, open 7 "
+#| "days. 35+ years' experience, ★ %(rating)s on Google. Free WhatsApp "
+#| "assessment."
 msgid ""
 "Dentist near %(area)s: our family clinic in Şişli is %(km)s km away, open 7 "
-"days. 35+ years' experience, ★ %(rating)s on Google. Free WhatsApp "
-"assessment."
+"days. 35+ years' experience, ★ %(rating)s on Google. WhatsApp assessment."
 msgstr ""
 "Стоматолог поруч із районом %(area)s: наша сімейна клініка в Шишлі за %(km)s"
-" км, працює 7 днів. Досвід 35+ років, ★ %(rating)s у Google. Безкоштовна "
-"оцінка у WhatsApp."
+" км, працює 7 днів. Досвід 35+ років, ★ %(rating)s у Google. Оцінка у "
+"WhatsApp."
 
-#: apps/seo/area_views.py:91
+#: apps/seo/area_views.py:93
 #, python-format
 msgid ""
 "Our family dental clinic in Şişli is about %(km)s km from %(area)s. Dr. "
@@ -674,27 +681,29 @@ msgstr ""
 "району %(area)s. Д-р Devrim та її син, стоматолог Ekin Sipahi, особисто "
 "оглядають і лікують кожного пацієнта."
 
-#: apps/seo/area_views.py:94
+#: apps/seo/area_views.py:96
 #, python-format
 msgid "Dental clinic in %(area)s, Istanbul"
 msgstr "Стоматологія в районі %(area)s, Стамбул"
 
-#: apps/seo/area_views.py:95
+#: apps/seo/area_views.py:97
 #, python-format
 msgid "Dentist in %(area)s ★%(rating)s — Family Clinic, Open 7 Days"
 msgstr "Стоматолог %(area)s ★%(rating)s — сімейна клініка, 7 днів на тиждень"
 
-#: apps/seo/area_views.py:96
+#: apps/seo/area_views.py:98
 #, python-format
+#| msgid ""
+#| "Family dental clinic in %(area)s, Istanbul: 35+ years' experience, ★ "
+#| "%(rating)s on Google, open 7 days a week. Free assessment on WhatsApp."
 msgid ""
 "Family dental clinic in %(area)s, Istanbul: 35+ years' experience, ★ "
-"%(rating)s on Google, open 7 days a week. Free assessment on WhatsApp."
+"%(rating)s on Google, open 7 days a week. Assessment on WhatsApp."
 msgstr ""
 "Сімейна стоматологія в районі %(area)s, Стамбул: досвід 35+ років, ★ "
-"%(rating)s у Google, працюємо 7 днів на тиждень. Безкоштовна оцінка у "
-"WhatsApp."
+"%(rating)s у Google, працюємо 7 днів на тиждень. Оцінка у WhatsApp."
 
-#: apps/seo/area_views.py:98
+#: apps/seo/area_views.py:100
 #, python-format
 msgid ""
 "Our family dental clinic is in %(area)s, Istanbul. Dr. Devrim and her son "
@@ -704,13 +713,13 @@ msgstr ""
 " та її син, стоматолог Ekin Sipahi, особисто оглядають і лікують кожного "
 "пацієнта."
 
-#: apps/seo/area_views.py:110 apps/seo/area_views.py:114
-#: apps/seo/area_views.py:133 apps/seo/area_views.py:140
+#: apps/seo/area_views.py:114 apps/seo/area_views.py:118
+#: apps/seo/area_views.py:137 apps/seo/area_views.py:144
 #: templates/guides/detail.html:39
 msgid "Dental clinic by district"
 msgstr "Стоматологія за районами"
 
-#: apps/seo/area_views.py:127
+#: apps/seo/area_views.py:131
 msgid ""
 "Dental clinic near you in Istanbul: Şişli, Nişantaşı, Taksim, Levent and "
 "more"
@@ -718,12 +727,12 @@ msgstr ""
 "Стоматологія поруч із вами в Стамбулі: Шишлі, Нішанташи, Таксим, Левент та "
 "інші райони"
 
-#: apps/seo/area_views.py:129
+#: apps/seo/area_views.py:133
 #, python-format
 msgid "Dentist near Şişli, Nişantaşı, Taksim & Levent ★%(rating)s"
 msgstr "Стоматолог поруч із Шишлі, Нішанташи, Таксимом і Левентом ★%(rating)s"
 
-#: apps/seo/area_views.py:130
+#: apps/seo/area_views.py:134
 #, python-format
 msgid ""
 "Family dental clinic in Şişli, Istanbul: 35+ years, ★ %(rating)s on Google, "
@@ -734,7 +743,7 @@ msgstr ""
 "на тиждень. Відстань і маршрут із Нішанташи, Таксима, Бешикташа, Левента та "
 "інших районів."
 
-#: apps/seo/area_views.py:141
+#: apps/seo/area_views.py:145
 msgid ""
 "Our family dental clinic is in Şişli, close to Nişantaşı, Mecidiyeköy and "
 "the M2 metro line. Choose your district to see the distance and the easiest "
@@ -860,15 +869,16 @@ msgstr "Гіди зі стоматологічного туризму 2026 — �
 
 #: apps/seo/guide_views.py:36
 msgid ""
-"Choosing a clinic, reviews, safety, travel, guarantee and aftercare — honest"
-" guides to dental treatment in Turkey, written by dentists in Istanbul."
+"Choosing a clinic, reviews, safety, travel and aftercare — honest guides to "
+"dental treatment in Turkey, written by dentists in Istanbul."
 msgstr ""
-"Вибір клініки, відгуки, безпека, поїздка, гарантія та спостереження — чесні "
-"гіди про лікування зубів у Туреччині від стоматологів зі Стамбула."
+"Вибір клініки, відгуки, безпека, поїздка та спостереження після лікування: "
+"чесні посібники з лікування зубів у Туреччині, написані стоматологами зі "
+"Стамбула."
 
-#: apps/seo/guide_views.py:39 apps/seo/guide_views.py:89
+#: apps/seo/guide_views.py:39 apps/seo/guide_views.py:92
 #: templates/components/footer.html:34 templates/components/navbar.html:49
-#: templates/components/navbar.html:95
+#: templates/components/navbar.html:95 templates/treatments/detail.html:59
 msgid "Guides"
 msgstr "Гіди"
 
@@ -884,7 +894,7 @@ msgstr ""
 "Усе, що потрібно для впевненого рішення, — написано лікарем, без рекламних "
 "обіцянок."
 
-#: apps/seo/guide_views.py:105
+#: apps/seo/guide_views.py:108
 msgid "Guide"
 msgstr "Гід"
 
@@ -986,8 +996,8 @@ msgstr ""
 "повернення додому."
 
 #: apps/seo/package_views.py:72 apps/seo/package_views.py:84
-#: apps/seo/package_views.py:117 apps/seo/package_views.py:125
-#: apps/seo/package_views.py:160 apps/seo/package_views.py:169
+#: apps/seo/package_views.py:120 apps/seo/package_views.py:128
+#: apps/seo/package_views.py:167 apps/seo/package_views.py:176
 #: templates/components/footer.html:39 templates/components/footer.html:40
 #: templates/components/navbar.html:93
 msgid "Dental packages"
@@ -1018,26 +1028,29 @@ msgstr "%(treatment)s у Стамбулі: пакет — план за ваши
 
 #: apps/seo/package_views.py:112
 #, python-format
+#| msgid ""
+#| "%(treatment)s package in Istanbul: examination, treatment and aftercare "
+#| "planned around your case and travel dates. Fixed written quote, free "
+#| "WhatsApp assessment."
 msgid ""
 "%(treatment)s package in Istanbul: examination, treatment and aftercare "
-"planned around your case and travel dates. Fixed written quote, free "
-"WhatsApp assessment."
+"planned around your case and travel dates. Fixed written quote, WhatsApp "
+"assessment."
 msgstr ""
 "Пакет «%(treatment)s» у Стамбулі: огляд, лікування і спостереження за вашим "
-"випадком і датами поїздки. Фіксований письмовий кошторис, безкоштовна оцінка"
-" у WhatsApp."
+"випадком і датами поїздки. Фіксований письмовий кошторис, оцінка у WhatsApp."
 
-#: apps/seo/package_views.py:147
+#: apps/seo/package_views.py:153
 #, python-format
 msgid "Dental holiday packages from %(country)s to Istanbul"
 msgstr "Лікування зубів у Стамбулі для пацієнтів із країни: %(country)s"
 
-#: apps/seo/package_views.py:155
+#: apps/seo/package_views.py:161
 #, python-format
 msgid "%(country)s to Istanbul for Dental Treatment — 2026 Guide"
 msgstr "Лікування зубів у Стамбулі: %(country)s — гід 2026"
 
-#: apps/seo/package_views.py:156
+#: apps/seo/package_views.py:162
 #, python-format
 msgid ""
 "Travelling from %(country)s for dental treatment? Flight time, how many "
@@ -1048,7 +1061,7 @@ msgstr ""
 "скільки поїздок потрібно, що входить у чесний пакет і як працює "
 "спостереження вдома."
 
-#: apps/seo/package_views.py:167
+#: apps/seo/package_views.py:174
 #, python-format
 msgid ""
 "Planning dental treatment in Istanbul from %(country)s? Flight times, how "
@@ -1057,7 +1070,7 @@ msgstr ""
 "Плануєте лікування зубів у Стамбулі (%(country)s)? Час перельоту, кількість "
 "поїздок і що входить в індивідуальний пакет."
 
-#: apps/seo/package_views.py:178
+#: apps/seo/package_views.py:185
 msgid ""
 "We plan treatment to keep the number of trips to a minimum — often one "
 "longer stay, with implants scheduled so that the second visit is short."
@@ -1065,7 +1078,7 @@ msgstr ""
 "Ми плануємо лікування так, щоб поїздок було якомога менше — часто один "
 "довший візит, а імпланти так, щоб другий візит був коротким."
 
-#: apps/seo/package_views.py:180
+#: apps/seo/package_views.py:187
 msgid ""
 "Crowns, veneers and most other treatments need one trip of about a week; "
 "implants usually need two short trips a few months apart."
@@ -1074,28 +1087,28 @@ msgstr ""
 "приблизно на тиждень; імпланти — зазвичай двох коротких поїздок з інтервалом"
 " у кілька місяців."
 
-#: apps/seo/package_views.py:183
+#: apps/seo/package_views.py:190
 #, python-format
 msgid "How long is the flight from %(country)s to Istanbul?"
 msgstr "Скільки летіти до Стамбула (%(country)s)?"
 
-#: apps/seo/package_views.py:184
+#: apps/seo/package_views.py:191
 #, python-format
 msgid ""
 "About %(hours)s hours, depending on your departure airport and connection."
 msgstr "Близько %(hours)s год, залежно від аеропорту вильоту і пересадки."
 
-#: apps/seo/package_views.py:186
+#: apps/seo/package_views.py:193
 #, python-format
 msgid "How many trips will I need from %(country)s?"
 msgstr "Скільки поїздок знадобиться (%(country)s)?"
 
-#: apps/seo/package_views.py:187
+#: apps/seo/package_views.py:194
 #, python-format
 msgid "What happens when I am back in %(country)s?"
 msgstr "Що буде після повернення додому (%(country)s)?"
 
-#: apps/seo/package_views.py:188
+#: apps/seo/package_views.py:195
 msgid ""
 "Follow-up continues on WhatsApp and email. If needed we coordinate with a "
 "local dentist and guide you by video call — you are never left alone."
@@ -1104,7 +1117,7 @@ msgstr ""
 " місцевим лікарем і консультуємо через відеозв’язок — ви ніколи не "
 "залишитеся сам на сам."
 
-#: apps/seo/package_views.py:190
+#: apps/seo/package_views.py:197
 msgid "How do I get a price for my dental package?"
 msgstr "Як дізнатися ціну мого стоматологічного пакета?"
 
@@ -1120,17 +1133,20 @@ msgstr "%(treatment)s — %(city)s — особистий план"
 
 #: apps/seo/views.py:68
 #, python-format
+#| msgid ""
+#| "Compare %(treatment)s in %(city)s: affordable personal quotes, stay "
+#| "duration, dentist experience and patient reviews. Free consultation on "
+#| "WhatsApp."
 msgid ""
 "Compare %(treatment)s in %(city)s: affordable personal quotes, stay "
-"duration, dentist experience and patient reviews. Free consultation on "
-"WhatsApp."
+"duration, dentist experience and patient reviews. Consultation on WhatsApp."
 msgstr ""
 "Порівняйте %(treatment)s — %(city)s: доступні особисті пропозиції, "
-"тривалість перебування, досвід лікаря і відгуки пацієнтів. Безкоштовна "
-"консультація у WhatsApp."
+"тривалість перебування, досвід лікаря і відгуки пацієнтів. Консультація у "
+"WhatsApp."
 
 #: apps/seo/views.py:73 apps/treatments/views.py:27
-#: apps/treatments/views.py:98 templates/404.html:8
+#: apps/treatments/views.py:116 templates/404.html:8
 #: templates/components/footer.html:29 templates/components/navbar.html:18
 #: templates/components/navbar.html:89 templates/treatments/list.html:6
 msgid "Treatments"
@@ -1197,15 +1213,18 @@ msgid "Dental Prices in Turkey 2026 — What Really Decides the Cost"
 msgstr "Ціни на стоматологію в Туреччині 2026 — що насправді впливає"
 
 #: apps/seo/views.py:113
+#| msgid ""
+#| "Why one price list can't fit every mouth, what a fair quote includes and how"
+#| " to get a fixed written price from the dentist — free on WhatsApp."
 msgid ""
 "Why one price list can't fit every mouth, what a fair quote includes and how"
-" to get a fixed written price from the dentist — free on WhatsApp."
+" to get a fixed written price from the dentist on WhatsApp."
 msgstr ""
 "Чому один прайс не підходить усім, що входить у чесний кошторис і як "
-"отримати фіксовану письмову ціну від лікаря — безкоштовно у WhatsApp."
+"отримати фіксовану письмову ціну від лікаря у WhatsApp."
 
 #: apps/seo/views.py:117 apps/seo/views.py:120 apps/seo/views.py:149
-#: apps/seo/views.py:157 templates/components/footer.html:31
+#: apps/seo/views.py:158 templates/components/footer.html:31
 #: templates/components/navbar.html:59 templates/components/navbar.html:99
 msgid "Prices"
 msgstr "Ціни"
@@ -1234,15 +1253,17 @@ msgstr "%(treatment)s: ціна в Туреччині 2026 — фіксован�
 
 #: apps/seo/views.py:144
 #, python-format
+#| msgid ""
+#| "%(treatment)s in Istanbul: what decides the cost, what a fair quote includes"
+#| " and how to get a fixed written quote from the dentist — free on WhatsApp."
 msgid ""
 "%(treatment)s in Istanbul: what decides the cost, what a fair quote includes"
-" and how to get a fixed written quote from the dentist — free on WhatsApp."
+" and how to get a fixed written quote from the dentist on WhatsApp."
 msgstr ""
 "%(treatment)s у Стамбулі: від чого залежить ціна, що входить у чесний "
-"кошторис і як отримати фіксований письмовий кошторис від лікаря — "
-"безкоштовно у WhatsApp."
+"кошторис і як отримати фіксований письмовий кошторис від лікаря у WhatsApp."
 
-#: apps/seo/views.py:158
+#: apps/seo/views.py:159
 #, python-format
 msgid ""
 "What affects the price of %(treatment)s, what is included — and how to get "
@@ -1256,16 +1277,18 @@ msgid "Dental Treatments in Istanbul 2026 — Implants, Veneers, Crowns"
 msgstr "Лікування зубів у Стамбулі 2026 — імпланти, вініри, коронки"
 
 #: apps/treatments/views.py:20
+#| msgid ""
+#| "Implants, veneers, zirconia crowns, All-on-4, root canal and whitening in "
+#| "Istanbul — how each works, how long you stay and who it suits. Free "
+#| "assessment."
 msgid ""
 "Implants, veneers, zirconia crowns, All-on-4, root canal and whitening in "
-"Istanbul — how each works, how long you stay and who it suits. Free "
-"assessment."
+"Istanbul — how each works, how long you stay and who it suits."
 msgstr ""
 "Імпланти, вініри, цирконієві коронки, All-on-4, лікування каналів і "
 "відбілювання в Стамбулі — як проходить, скільки залишатися і кому підходить."
-" Безкоштовна оцінка."
 
-#: apps/treatments/views.py:90
+#: apps/treatments/views.py:108
 #, python-format
 msgid "%(treatment)s in Istanbul — Procedure & Personal Plan"
 msgstr "%(treatment)s у Стамбулі — процедура та особистий план"
@@ -1337,8 +1360,9 @@ msgstr[2] "%(n)s відгуків Google"
 
 #: templates/about.html:12 templates/components/footer.html:7
 #: templates/pseo/_hero.html:11
-msgid "Send a photo — free assessment"
-msgstr "Надішліть фото — безкоштовна оцінка"
+#| msgid "Send a photo — free assessment"
+msgid "Send a photo for an assessment"
+msgstr "Надішліть фото для оцінки"
 
 #: templates/about.html:13 templates/base.html:69
 #: templates/components/cta.html:25 templates/pseo/_hero.html:12
@@ -1828,7 +1852,6 @@ msgstr "Рік закінчення"
 
 #: templates/clinics/doctor.html:29
 #, python-format
-#| msgid "Everything about %(name)s"
 msgid "Articles by %(name)s"
 msgstr "Статті: %(name)s"
 
@@ -1922,11 +1945,12 @@ msgstr "Запитайте лікаря про все — до ухваленн�
 
 #: templates/components/cta.html:8
 msgid ""
-"Materials, guarantees, what happens if something goes wrong: you get honest "
+"Materials, follow-up, what happens if something goes wrong: you get honest "
 "answers directly from the dentist, not a call centre."
 msgstr ""
-"Матеріали, гарантії, що буде, якщо щось піде не так: чесні відповіді напряму"
-" від лікаря, а не від кол-центру."
+"Матеріали, спостереження після лікування, що буде, якщо щось піде не так: ви"
+" отримуєте чесні відповіді безпосередньо від стоматолога, а не від кол-"
+"центру."
 
 #: templates/components/cta.html:10
 msgid "Request a private consultation"
@@ -1962,8 +1986,9 @@ msgid ""
 msgstr "Повідомте нам дати поїздки, і ми сплануємо прийоми під них."
 
 #: templates/components/cta.html:19
-msgid "Free assessment — no obligation"
-msgstr "Безкоштовна оцінка — без зобов'язань"
+#| msgid "Free assessment — no obligation"
+msgid "Assessment — no obligation"
+msgstr "Оцінка — без зобов'язань"
 
 #: templates/components/cta.html:20
 msgid ""
@@ -2033,7 +2058,7 @@ msgstr "Стоматологічні пакети за видами лікува
 
 #: templates/components/navbar.html:38 templates/packages/index.html:20
 #: templates/packages/origin.html:35 templates/seo/treatment_city.html:15
-#: templates/seo/treatment_price.html:26 templates/treatments/detail.html:16
+#: templates/seo/treatment_price.html:25 templates/treatments/detail.html:16
 #, python-format
 msgid "%(name)s package"
 msgstr "%(name)s: пакет"
@@ -2072,8 +2097,9 @@ msgid "Change language"
 msgstr "Змінити мову"
 
 #: templates/components/navbar.html:81
-msgid "Get a free quote"
-msgstr "Безкоштовний розрахунок"
+#| msgid "Get a free quote"
+msgid "Get a quote"
+msgstr "Розрахунок"
 
 #: templates/components/navbar.html:81
 msgid "Private consultation"
@@ -2086,8 +2112,9 @@ msgid "Personal treatment plan"
 msgstr "Особистий план лікування"
 
 #: templates/components/navbar.html:81 templates/contact.html:6
-msgid "Free consultation"
-msgstr "Безкоштовна консультація"
+#| msgid "Free consultation"
+msgid "Consultation"
+msgstr "Консультація"
 
 #: templates/components/navbar.html:83
 msgid "Menu"
@@ -2109,27 +2136,32 @@ msgstr ""
 "Кожне фото — справжній пацієнт нашої клініки, опубліковано з його згоди. "
 "Перетягніть, щоб порівняти."
 
-#: templates/components/results.html:14 templates/home/sections/hero.html:63
+#: templates/components/results.html:9
+msgid ""
+"Natural shades and shapes, matched to each face. Not bright-white teeth."
+msgstr "Природний колір і форма, підібрані під обличчя. Не білосніжні зуби."
+
+#: templates/components/results.html:15 templates/home/sections/hero.html:63
 #: templates/home/sections/hero.html:66
 msgid "After"
 msgstr "Після"
 
-#: templates/components/results.html:15 templates/home/sections/hero.html:62
+#: templates/components/results.html:16 templates/home/sections/hero.html:62
 #: templates/home/sections/hero.html:65
 msgid "Before"
 msgstr "До"
 
-#: templates/components/results.html:16 templates/home/sections/hero.html:62
+#: templates/components/results.html:17 templates/home/sections/hero.html:62
 #: templates/home/sections/hero.html:65
 msgid "BEFORE"
 msgstr "ДО"
 
-#: templates/components/results.html:17 templates/home/sections/hero.html:63
+#: templates/components/results.html:18 templates/home/sections/hero.html:63
 #: templates/home/sections/hero.html:66
 msgid "AFTER"
 msgstr "ПІСЛЯ"
 
-#: templates/components/results.html:20
+#: templates/components/results.html:21
 msgid "Drag to compare before and after"
 msgstr "Перетягніть, щоб порівняти до і після"
 
@@ -2178,7 +2210,9 @@ msgstr "%(d)s дн. у Стамбулі"
 msgid "Details"
 msgstr "Детальніше"
 
-#: templates/components/videos.html:5 templates/home/sections/hero.html:111
+#: templates/components/video_embed.html:7
+#: templates/components/video_embed.html:9 templates/components/videos.html:5
+#: templates/home/sections/hero.html:111
 #, python-format
 msgid "%(name)s — patient video review"
 msgstr "%(name)s — відеовідгук пацієнта"
@@ -2195,8 +2229,9 @@ msgstr ""
 "відео) або напишіть повідомлення."
 
 #: templates/contact.html:7
-msgid "Get your free treatment plan"
-msgstr "Отримайте безкоштовний план лікування"
+#| msgid "Get your free treatment plan"
+msgid "Get your treatment plan"
+msgstr "Отримайте план лікування"
 
 #: templates/contact.html:8
 msgid ""
@@ -2211,9 +2246,9 @@ msgid "Fastest reply — usually within 30 minutes during clinic hours."
 msgstr ""
 "Найшвидша відповідь — зазвичай протягом 30 хвилин у робочий час клініки."
 
-#: templates/contact.html:19
-msgid "Why is it free?"
-msgstr "Чому безкоштовно?"
+#: templates/contact.html:19 templates/home/sections/how.html:5
+msgid "How it works"
+msgstr "Як це працює"
 
 #: templates/contact.html:19
 msgid "No commitment required"
@@ -2256,8 +2291,9 @@ msgid "From our dentists"
 msgstr "Від наших лікарів"
 
 #: templates/home/sections/contact.html:7
-msgid "Free initial evaluation"
-msgstr "Безкоштовна первинна оцінка"
+#| msgid "Free initial evaluation"
+msgid "Initial evaluation"
+msgstr "Первинна оцінка"
 
 #: templates/home/sections/contact.html:8
 msgid "Let us call you"
@@ -2313,8 +2349,9 @@ msgstr ""
 "— названа ціна і є ціна, яку ви платите."
 
 #: templates/home/sections/hero.html:12 templates/home/sections/hero.html:205
-msgid "Free assessment — WhatsApp"
-msgstr "Безкоштовна оцінка — WhatsApp"
+#| msgid "Free assessment — WhatsApp"
+msgid "Assessment — WhatsApp"
+msgstr "Оцінка — WhatsApp"
 
 #: templates/home/sections/hero.html:27
 #, python-format
@@ -2555,12 +2592,14 @@ msgid "are you ready?"
 msgstr "ви готові?"
 
 #: templates/home/sections/hero.html:157
+#| msgid ""
+#| "Free evaluation, personal treatment plan, fixed price. Reply within 24 "
+#| "hours."
 msgid ""
-"Free evaluation, personal treatment plan, fixed price. Reply within 24 "
-"hours."
+"Evaluation, personal treatment plan, fixed price. Reply within 24 hours."
 msgstr ""
-"Безкоштовна оцінка, персональний план лікування, фіксована ціна. Відповідь "
-"протягом 24 годин."
+"Оцінка, персональний план лікування, фіксована ціна. Відповідь протягом 24 "
+"годин."
 
 #: templates/home/sections/hero.html:160
 msgid "Book an appointment"
@@ -2621,10 +2660,6 @@ msgstr "Спершу зберігаємо рідні зуби"
 #: templates/home/sections/hero.html:201
 msgid "One dentist — full responsibility"
 msgstr "Один лікар — повна відповідальність"
-
-#: templates/home/sections/how.html:5
-msgid "How it works"
-msgstr "Як це працює"
 
 #: templates/home/sections/how.html:6
 msgid "From the first message to your new smile"
@@ -2891,7 +2926,7 @@ msgstr "Читайте відгуки в Google і Trustpilot — і як клі
 msgid "Never accept a plan before anyone has examined your teeth"
 msgstr "Ніколи не погоджуйтеся на план до огляду ваших зубів"
 
-#: templates/packages/treatment.html:36 templates/seo/treatment_price.html:26
+#: templates/packages/treatment.html:36 templates/seo/treatment_price.html:25
 #, python-format
 msgid "Everything about %(name)s"
 msgstr "Усе про процедуру: %(name)s"
@@ -2902,12 +2937,12 @@ msgid "%(name)s cost in Turkey"
 msgstr "%(name)s у Туреччині: ціна"
 
 #: templates/packages/treatment.html:52 templates/seo/treatment_city.html:29
-#: templates/treatments/detail.html:59
+#: templates/treatments/detail.html:61 templates/treatments/detail.html:62
 msgid "What patients say"
 msgstr "Відгуки пацієнтів"
 
 #: templates/packages/treatment.html:53 templates/seo/treatment_city.html:31
-#: templates/seo/treatment_price.html:40 templates/treatments/detail.html:70
+#: templates/seo/treatment_price.html:39 templates/treatments/detail.html:73
 msgid "Related treatments"
 msgstr "Схожі процедури"
 
@@ -2988,7 +3023,7 @@ msgstr ""
 "Ваш бюджет іде туди, де це важливо, — на лікування. Є й доступніші варіанти;"
 " просто запитайте."
 
-#: templates/pseo/_price_note.html:7 templates/seo/treatment_price.html:31
+#: templates/pseo/_price_note.html:7 templates/seo/treatment_price.html:30
 msgid "Ask for my price on WhatsApp"
 msgstr "Дізнатися ціну у WhatsApp"
 
@@ -3115,8 +3150,9 @@ msgstr[1] "%(n)s клініки"
 msgstr[2] "%(n)s клінік"
 
 #: templates/seo/treatment_city.html:14 templates/treatments/detail.html:15
-msgid "Free assessment on WhatsApp"
-msgstr "Безкоштовна оцінка у WhatsApp"
+#| msgid "Free assessment on WhatsApp"
+msgid "Assessment on WhatsApp"
+msgstr "Оцінка у WhatsApp"
 
 #: templates/seo/treatment_city.html:20
 #, python-format
@@ -3161,14 +3197,10 @@ msgid "Treatment by the dentist personally"
 msgstr "Лікування особисто лікарем"
 
 #: templates/seo/treatment_price.html:22
-msgid "Written guarantee information"
-msgstr "Письмова інформація про гарантію"
-
-#: templates/seo/treatment_price.html:23
 msgid "Aftercare on WhatsApp"
 msgstr "Супровід у WhatsApp"
 
-#: templates/seo/treatment_price.html:25
+#: templates/seo/treatment_price.html:24
 msgid ""
 "Dental work is more than a Hollywood smile. We recommend only what you "
 "really need — that is also the most affordable plan."
@@ -3235,7 +3267,7 @@ msgstr "Місцева"
 msgid "Clinics offering this treatment"
 msgstr "Клініки, що пропонують це лікування"
 
-#: templates/treatments/detail.html:63
+#: templates/treatments/detail.html:66
 msgid "Guides about this treatment"
 msgstr "Гіди щодо цієї процедури"
 
@@ -3251,28 +3283,28 @@ msgstr ""
 "Усі види лікування, які ми пропонуємо, — з чесною інформацією про процедуру,"
 " термін перебування в Стамбулі та вартість."
 
-#: templates/components/results.html:8
-msgid ""
-"Natural shades and shapes, matched to each face. Not bright-white teeth."
-msgstr "Природний колір і форма, підібрані під обличчя. Не білосніжні зуби."
+#~ msgid "Ask any question — free"
+#~ msgstr "Поставте будь-яке запитання — безкоштовно"
 
-#: templates/components/cta.html:1
-msgid ""
-"Materials, follow-up, what happens if something goes wrong: you get honest "
-"answers directly from the dentist, not a call centre."
-msgstr ""
-"Матеріали, спостереження після лікування, що буде, якщо щось піде не так: ви"
-" отримуєте чесні відповіді безпосередньо від стоматолога, а не від кол-"
-"центру."
+#~ msgid ""
+#~ "Choosing a clinic, reviews, safety, travel, guarantee and aftercare — honest"
+#~ " guides to dental treatment in Turkey, written by dentists in Istanbul."
+#~ msgstr ""
+#~ "Вибір клініки, відгуки, безпека, поїздка, гарантія та спостереження — чесні "
+#~ "гіди про лікування зубів у Туреччині від стоматологів зі Стамбула."
 
-#: apps/seo/guide_views.py:1
-msgid ""
-"Choosing a clinic, reviews, safety, travel and aftercare — honest guides to "
-"dental treatment in Turkey, written by dentists in Istanbul."
-msgstr ""
-"Вибір клініки, відгуки, безпека, поїздка та спостереження після лікування: "
-"чесні посібники з лікування зубів у Туреччині, написані стоматологами зі "
-"Стамбула."
+#~ msgid ""
+#~ "Materials, guarantees, what happens if something goes wrong: you get honest "
+#~ "answers directly from the dentist, not a call centre."
+#~ msgstr ""
+#~ "Матеріали, гарантії, що буде, якщо щось піде не так: чесні відповіді напряму"
+#~ " від лікаря, а не від кол-центру."
+
+#~ msgid "Why is it free?"
+#~ msgstr "Чому безкоштовно?"
+
+#~ msgid "Written guarantee information"
+#~ msgstr "Письмова інформація про гарантію"
 
 #, python-format
 #~ msgid ""

@@ -4,7 +4,7 @@
 3|Blogg
 4|%(category)s — Blogg om tandturism
 5|Tandkliniker i Istanbul för internationella patienter
-6|Granskade tandkliniker i Turkiet: tandläkarnas erfarenhet, språk, priser och patientomdömen. Kostnadsfri konsultation.
+6|Granskade tandkliniker i Turkiet: tandläkarnas erfarenhet, språk, priser och patientomdömen.
 7|Kliniker
 8|%(clinic)s — tandklinik i %(city)s
 9|%(doctor)s — tandläkare i %(city)s
@@ -16,7 +16,7 @@
 15|Jag vill boka en tid.
 16|Jag vill ha information om material och certifikat.
 17|Jag vill veta mer.
-18|Hej, jag vill gärna ha en kostnadsfri konsultation.
+18|Hej, jag vill gärna ha en konsultation.
 19|Fullständigt namn
 20|Ditt för- och efternamn
 21|Telefon / WhatsApp
@@ -49,20 +49,20 @@
 48|Hur erfaren är tandläkaren?
 49|Vår ansvariga tandläkare har %(years)s års klinisk erfarenhet.
 50|Tandvård i Istanbul — implantat, fasader och kronor i Turkiet
-51|Etisk tandvård i Istanbul hos en erfaren tandläkare. Implantat, fasader, zirkoniakronor 50–70 % billigare än i Europa. Fast pris. Kostnadsfri konsultation via WhatsApp.
+51|Etisk tandvård i Istanbul hos en erfaren tandläkare. Implantat, fasader, zirkoniakronor 50–70 % billigare än i Europa. Fast pris. Konsultation via WhatsApp.
 52|Om oss — etisk tandvård i Istanbul
 53|Möt tandläkaren och kliniken bakom dentaltourism.tr: decenniers erfarenhet, transparent diagnos och bara den behandling du verkligen behöver.
 54|Om oss
 55|Kontrollera formuläret och försök igen.
-56|Kostnadsfri konsultation — kontakta vår tandläkare i Istanbul
-57|Skicka din röntgenbild eller foton och få en kostnadsfri behandlingsplan och fast prisoffert. Svar inom 24 timmar. WhatsApp, telefon eller formulär.
+56|Konsultation — kontakta vår tandläkare i Istanbul
+57|Skicka din röntgenbild eller foton och få en behandlingsplan och fast prisoffert. Svar inom 24 timmar. WhatsApp, telefon eller formulär.
 58|Tack — vi kontaktar dig snart
 59|Integritetspolicy
 60|Hur vi behandlar och skyddar dina personuppgifter (GDPR / KVKK).
 61|Sidan hittades inte
 62|%(treatment)s i %(city)s
 63|%(treatment)s %(city)s — priser från €%(price)s
-64|Jämför %(treatment)s i %(city)s: klinikpriser, vistelsens längd, tandläkarnas erfarenhet och patientomdömen. Kostnadsfri konsultation via WhatsApp.
+64|Jämför %(treatment)s i %(city)s: klinikpriser, vistelsens längd, tandläkarnas erfarenhet och patientomdömen. Konsultation via WhatsApp.
 65|Behandlingar
 66|Tandvårdspriser Turkiet vs %(country)s — prislista 2026
 67|Jämför priser för tandvård i Istanbul med %(country)s: implantat, fasader, kronor, All-on-4. Fasta priser i EUR, inga dolda kostnader.
@@ -148,7 +148,7 @@
 147|En personlig behandlingsplan, diskret bokning och en tandläkare som ansvarar för din vård från början till slut.
 148|Se lediga tider den här veckan
 149|Berätta dina resedatum så planerar vi dina besök runt dem.
-150|Kostnadsfri bedömning — utan förpliktelser
+150|Bedömning — utan förpliktelser
 151|Skicka oss ett foto eller en röntgenbild. Vår tandläkare svarar med en ärlig behandlingsplan och ett fast pris.
 152|Kontaktformulär
 153|Vanliga frågor
@@ -159,20 +159,19 @@
 158|Huvudmeny
 159|Om oss
 160|Byt språk
-161|Kostnadsfri offert
+161|Offert
 162|Boka nu
 163|Privat konsultation
-164|Kostnadsfri konsultation
+164|Konsultation
 165|Meny
 166|från
 167|Pris på förfrågan
 168|Detaljer
 169|%(name)s — videoomdöme från patient
-170|Få din kostnadsfria behandlingsplan
+170|Få din behandlingsplan
 171|Skicka oss dina uppgifter — och om du har, ett foto eller en röntgenbild via WhatsApp. Tandläkaren svarar personligen inom 24 timmar.
 172|Snabbast svar — oftast inom 30 minuter under klinikens öppettider.
 173|Klinik
-174|Varför kostnadsfritt?
 175|Inga förpliktelser
 176|Behandlingsplan och fast pris
 177|Svar inom 24 timmar
@@ -184,7 +183,7 @@
 183|implantat
 184|Istanbul
 185|Din besparing
-186|Kostnadsfri prisoffert
+186|Prisoffert
 187|%(years)s+ år — etiskt protokoll
 188|Etiskt protokoll
 189|Säker tandvård i Istanbul —
@@ -234,13 +233,13 @@
 233|Vi är redo när du är det
 234|Boka din tandbehandling i Istanbul —
 235|är du redo?
-236|Kostnadsfri bedömning, personlig behandlingsplan, fast pris. Svar inom 24 timmar.
+236|Bedömning, personlig behandlingsplan, fast pris. Svar inom 24 timmar.
 237|Boka en tid
 238|Evidensbaserad tandvård
 239|Är tandvård i Turkiet säker?
 240|Vi svarar på allt.
 241|Material, kvalifikationer, vad som händer om något går fel — du får ett transparent svar på varje fråga.
-242|Ställ vilken fråga som helst — kostnadsfritt
+242|Ställ vilken fråga som helst
 243|Vad patienterna verkligen säger
 244|Tandturism Turkiet
 245|Tandvård i Istanbul —
@@ -248,7 +247,7 @@
 247|God medicin innebär att veta när man ska säga nej. Etiskt protokoll, transparent diagnos och en tandläkare som ansvarar för din vård — med direktkontakt via WhatsApp, inte ett callcenter.
 248|Transparent diagnos
 249|En tandläkare — fullt ansvar
-250|Kostnadsfri bedömning — WhatsApp
+250|Bedömning — WhatsApp
 251|Behandlingar med bäst valuta för pengarna
 252|Våra signaturbehandlingar
 253|Behandlingar för ett naturligt leende
@@ -271,7 +270,7 @@
 270|Vi planerar besöken efter dina flyg och hjälper till med logistiken.
 271|Behandling och eftervård
 272|När du har rest hem fortsätter uppföljningen via WhatsApp — du är aldrig ensam.
-273|Kostnadsfri första bedömning
+273|Första bedömning
 274|Vi ringer upp dig
 275|Var du än befinner dig, fyll i formuläret för en kort konsultation. Utan förpliktelser, utan press.
 276|Inga förpliktelser alls
@@ -290,7 +289,7 @@
 289|Priserna i ditt hemland är typiska marknadsgenomsnitt och visas endast som jämförelse.
 290|%(d)s dagar i Istanbul
 291|%(n)s klinik‖%(n)s kliniker
-292|Kostnadsfri bedömning på WhatsApp
+292|Bedömning på WhatsApp
 293|Jämför priser
 294|Kliniker för %(t)s i %(c)s
 295|Ingen klinik erbjuder ännu denna behandling i den här staden.
@@ -387,7 +386,7 @@
 386|Svar från kliniken
 387|Vad kostar tandvård i Istanbul?
 388|Mycket prisvärt jämfört med Västeuropa – med samma material och tekniker. Vi publicerar inga standardpriser: ring oss eller skicka bilder på WhatsApp så får du ett skriftligt fast pris innan behandlingen börjar.
-389|Etisk tandvård i Istanbul hos en erfaren tandläkare. Implantat, skalfasader, zirkoniakronor – mycket prisvärt, skriftligt fast pris. Kostnadsfri rådgivning på WhatsApp.
+389|Etisk tandvård i Istanbul hos en erfaren tandläkare. Implantat, skalfasader, zirkoniakronor – mycket prisvärt, skriftligt fast pris. Rådgivning på WhatsApp.
 390|Google-omdömen
 391|Lugnt, smärtfritt och förklarat steg för steg
 392|Lokalbedövning, en tandläkare som förklarar allt först och inga beslut under press.
@@ -445,7 +444,7 @@
 444|Hur får jag ett pris för mitt tandpaket?
 445|Skicka bilder eller röntgen på WhatsApp. När tandläkaren har gått igenom ditt fall får du en personlig plan med skriftligt fast pris – vi publicerar aldrig standardpriser.
 446|%(treatment)s i %(city)s – personlig plan
-447|Jämför %(treatment)s i %(city)s: prisvärda personliga offerter, vistelsens längd, tandläkarens erfarenhet och patientomdömen. Kostnadsfri rådgivning på WhatsApp.
+447|Jämför %(treatment)s i %(city)s: prisvärda personliga offerter, vistelsens längd, tandläkarens erfarenhet och patientomdömen. Rådgivning på WhatsApp.
 448|Vad kostar tandvård i Turkiet?
 449|Tandvård i Turkiet är mycket prisvärd jämfört med Västeuropa. Exakt kostnad beror på dina tänder, så du får ett personligt fast pris när tandläkaren har sett dina bilder eller din röntgen – ring oss eller skicka dem på WhatsApp.
 450|Varför publicerar ni ingen prislista?
@@ -524,7 +523,7 @@
 523|Reser du från
 524|%(n)s Google-omdöme‖%(n)s Google-omdömen
 525|läs dem på Google
-526|Skicka en bild – kostnadsfri bedömning
+526|Skicka en bild för en bedömning
 527|Utan förpliktelser · svar från tandläkaren, inte ett callcenter · öppet 7 dagar i veckan
 528|Riktig bild från vår klinik i Şişli, Istanbul
 529|Läs mer om oss
@@ -674,15 +673,15 @@
 673|Vår Tandklinik i Istanbul — Şişli, ★%(rating)s, Öppet 7 Dagar
 674|Tandläkarledd familjeklinik i Şişli, Istanbul: 35+ års erfarenhet, ★ %(rating)s från %(count)s Google-omdömen, språk och riktiga patientberättelser.
 675|Tandläkare Istanbul ★%(rating)s — Familjetandläkare, 35+ År
-676|Implantat, skalfasader och kronor i Istanbul från ett tandläkarteam av mor och son med 35+ års erfarenhet. ★ %(rating)s på Google. Gratis bedömning via WhatsApp.
+676|Implantat, skalfasader och kronor i Istanbul från ett tandläkarteam av mor och son med 35+ års erfarenhet. ★ %(rating)s på Google. Bedömning via WhatsApp.
 677|Om oss — Dr. Devrim & Dt. Ekin Sipahi, Familjetandläkare
 678|Familjetandklinik i Şişli, Istanbul: 35+ års erfarenhet, diagnos först och bara den behandling du behöver. Möt tandläkarna som behandlar dig.
-679|Gratis Tandbedömning via WhatsApp — Tandläkaren Svarar
+679|Tandbedömning via WhatsApp — Tandläkaren Svarar
 680|Skicka ett foto eller en röntgenbild och få en personlig plan med fast skriftlig offert — tandläkaren svarar, inte ett callcenter. Öppet 7 dagar i veckan.
 681|Tandläkare nära %(area)s ★%(rating)s — Familjeklinik, 7 Dagar
-682|Tandläkare nära %(area)s: vår familjeklinik i Şişli ligger %(km)s km bort, öppet 7 dagar. 35+ års erfarenhet, ★ %(rating)s på Google. Gratis bedömning via WhatsApp.
+682|Tandläkare nära %(area)s: vår familjeklinik i Şişli ligger %(km)s km bort, öppet 7 dagar. 35+ års erfarenhet, ★ %(rating)s på Google. Bedömning via WhatsApp.
 683|Tandläkare i %(area)s ★%(rating)s — Familjeklinik, Öppet 7 Dagar
-684|Familjetandklinik i %(area)s, Istanbul: 35+ års erfarenhet, ★ %(rating)s på Google, öppet 7 dagar i veckan. Gratis bedömning via WhatsApp.
+684|Familjetandklinik i %(area)s, Istanbul: 35+ års erfarenhet, ★ %(rating)s på Google, öppet 7 dagar i veckan. Bedömning via WhatsApp.
 685|Tandläkare nära Şişli, Nişantaşı, Taksim & Levent ★%(rating)s
 686|Familjeklinik i Şişli, Istanbul: 35+ år, ★ %(rating)s på Google, öppet 7 dagar. Avstånd och väg från Nişantaşı, Taksim, Beşiktaş, Levent och fler.
 687|Guider om Tandturism 2026 — Turkiet & Istanbul
@@ -690,15 +689,15 @@
 689|Tandvårdsresa Istanbul 2026 — Planerad efter Din Röntgen
 690|Inget standardpaket: din tandvård i Istanbul planeras efter dina foton eller röntgen, med fast skriftlig offert och eftervård hemma.
 691|%(treatment)s Paket Istanbul — Planerat efter Din Röntgen
-692|%(treatment)s-paket i Istanbul: undersökning, behandling och eftervård planerade efter ditt fall och dina resdatum. Fast offert, gratis bedömning.
+692|%(treatment)s-paket i Istanbul: undersökning, behandling och eftervård planerade efter ditt fall och dina resdatum. Fast offert.
 693|Tandvård i Istanbul från %(country)s — Guide 2026
 694|Reser du från %(country)s för tandvård? Flygtid, hur många resor som behövs, vad ett rättvist paket innehåller och hur eftervården fungerar hemma.
 695|Tandläkarpriser Turkiet 2026 — Vad som Verkligen Styr Kostnaden
-696|Varför en prislista inte passar alla munnar, vad en rättvis offert innehåller och hur du får ett fast skriftligt pris av tandläkaren — gratis via WhatsApp.
+696|Varför en prislista inte passar alla munnar, vad en rättvis offert innehåller och hur du får ett fast skriftligt pris av tandläkaren via WhatsApp.
 697|%(treatment)s Pris Turkiet 2026 — Fast Skriftlig Offert
-698|%(treatment)s i Istanbul: vad som styr priset, vad en rättvis offert innehåller och hur du får en fast skriftlig offert av tandläkaren — gratis via WhatsApp.
+698|%(treatment)s i Istanbul: vad som styr priset, vad en rättvis offert innehåller och hur du får en fast skriftlig offert av tandläkaren via WhatsApp.
 699|Tandbehandlingar i Istanbul 2026 — Implantat, Skalfasader, Kronor
-700|Implantat, skalfasader, zirkoniakronor, All-on-4, rotbehandling och blekning i Istanbul — hur det går till, hur länge du stannar och för vem. Gratis bedömning.
+700|Implantat, skalfasader, zirkoniakronor, All-on-4, rotbehandling och blekning i Istanbul — hur det går till, hur länge du stannar och för vem.
 701|Vi räddar dina egna tänder först: rotfyllning, lagningar, skonsamma skalfasader — implantat bara när tanden inte går att rädda. 35+ år, ★ %(rating)s.
 702|Kan din egen tand räddas först?
 703|Före varje implantat, krona eller skalfasad kontrollerar tandläkaren om din egen tand kan behållas — med rotfyllning, lagning eller komposit. En frisk tand som förloras växer aldrig ut igen.

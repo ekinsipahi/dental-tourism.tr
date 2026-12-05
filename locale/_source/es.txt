@@ -4,7 +4,7 @@
 3|Blog
 4|%(category)s — Blog de turismo dental
 5|Clínicas dentales en Estambul para pacientes internacionales
-6|Clínicas dentales verificadas en Turquía: experiencia de los dentistas, idiomas, precios y opiniones de pacientes. Consulta gratuita.
+6|Clínicas dentales verificadas en Turquía: experiencia de los dentistas, idiomas, precios y opiniones de pacientes.
 7|Clínicas
 8|%(clinic)s — clínica dental en %(city)s
 9|%(doctor)s — dentista en %(city)s
@@ -16,7 +16,7 @@
 15|Me gustaría reservar una cita.
 16|Me gustaría información sobre materiales y certificados.
 17|Me gustaría saber más.
-18|Hola, me gustaría una consulta gratuita.
+18|Hola, me gustaría una consulta.
 19|Nombre completo
 20|Tu nombre y apellidos
 21|Teléfono / WhatsApp
@@ -49,20 +49,20 @@
 48|¿Qué experiencia tiene el dentista?
 49|Nuestra dentista principal tiene %(years)s años de experiencia clínica.
 50|Dentista en Estambul — implantes, carillas y coronas en Turquía
-51|Tratamiento dental ético en Estambul con una dentista con experiencia. Implantes, carillas y coronas de zirconio un 50–70% más baratos que en Europa. Precio fijo. Consulta gratis por WhatsApp.
+51|Tratamiento dental ético en Estambul con una dentista con experiencia. Implantes, carillas y coronas de zirconio un 50–70% más baratos que en Europa. Precio fijo. Consulta por WhatsApp.
 52|Sobre nosotros — odontología ética en Estambul
 53|Conoce a la dentista y la clínica detrás de dentaltourism.tr: décadas de experiencia, diagnóstico transparente y solo el tratamiento que realmente necesitas.
 54|Sobre nosotros
 55|Revisa el formulario e inténtalo de nuevo.
-56|Consulta gratuita — contacta con nuestra dentista en Estambul
-57|Envía tu radiografía o fotos y recibe gratis un plan de tratamiento y un presupuesto fijo. Respuesta en 24 horas. WhatsApp, teléfono o formulario.
+56|Consulta — contacta con nuestra dentista en Estambul
+57|Envía tu radiografía o fotos y recibe un plan de tratamiento y un presupuesto fijo. Respuesta en 24 horas. WhatsApp, teléfono o formulario.
 58|Gracias — te contactaremos en breve
 59|Política de privacidad
 60|Cómo tratamos y protegemos tus datos personales (RGPD / KVKK).
 61|Página no encontrada
 62|%(treatment)s en %(city)s
 63|%(treatment)s %(city)s — precios desde %(price)s €
-64|Compara %(treatment)s en %(city)s: precios de clínicas, duración de la estancia, experiencia de los dentistas y opiniones. Consulta gratuita por WhatsApp.
+64|Compara %(treatment)s en %(city)s: precios de clínicas, duración de la estancia, experiencia de los dentistas y opiniones. Consulta por WhatsApp.
 65|Tratamientos
 66|Precios dentales Turquía vs %(country)s — lista de precios 2026
 67|Compara los precios de tratamientos dentales en Estambul con %(country)s: implantes, carillas, coronas, All-on-4. Precios fijos en EUR, sin costes ocultos.
@@ -148,7 +148,7 @@
 147|Un plan de tratamiento personal, citas discretas y un único dentista responsable de tu atención de principio a fin.
 148|Consulta la disponibilidad de esta semana
 149|Dinos tus fechas de viaje y organizaremos tus citas en torno a ellas.
-150|Valoración gratuita — sin compromiso
+150|Valoración — sin compromiso
 151|Envíanos una foto o radiografía. Nuestra dentista te responderá con un plan de tratamiento honesto y un precio fijo.
 152|Formulario de contacto
 153|Preguntas frecuentes
@@ -159,20 +159,19 @@
 158|Navegación principal
 159|Sobre nosotros
 160|Cambiar idioma
-161|Presupuesto gratis
+161|Presupuesto
 162|Reservar ahora
 163|Consulta privada
-164|Consulta gratuita
+164|Consulta
 165|Menú
 166|desde
 167|Precio a consultar
 168|Detalles
 169|%(name)s — opinión en vídeo de paciente
-170|Recibe tu plan de tratamiento gratuito
+170|Recibe tu plan de tratamiento
 171|Envíanos tus datos y, si la tienes, una foto o radiografía por WhatsApp. La dentista responde personalmente en 24 horas.
 172|Respuesta más rápida — normalmente en menos de 30 minutos en horario de clínica.
 173|Clínica
-174|¿Por qué es gratis?
 175|Sin compromiso
 176|Plan de tratamiento y precio fijo
 177|Respuesta en 24 horas
@@ -184,7 +183,7 @@
 183|implante
 184|Estambul
 185|Tu ahorro
-186|Presupuesto gratis
+186|Presupuesto
 187|%(years)s+ años — protocolo ético
 188|Protocolo ético
 189|Tratamiento dental seguro en Estambul —
@@ -234,13 +233,13 @@
 233|Estamos listos cuando tú lo estés
 234|Reserva tu tratamiento dental en Estambul —
 235|¿estás listo?
-236|Valoración gratuita, plan de tratamiento personal, precio fijo. Respuesta en 24 horas.
+236|Valoración, plan de tratamiento personal, precio fijo. Respuesta en 24 horas.
 237|Reservar una cita
 238|Odontología basada en la evidencia
 239|¿Es seguro el tratamiento dental en Turquía?
 240|Respondemos a todo.
 241|Materiales, formación, qué pasa si algo sale mal: obtienes una respuesta transparente a cada pregunta.
-242|Pregunta lo que quieras — gratis
+242|Pregunta lo que quieras
 243|Lo que dicen de verdad los pacientes
 244|Turismo dental Turquía
 245|Tratamiento dental en Estambul —
@@ -248,7 +247,7 @@
 247|La buena medicina consiste en saber decir que no. Protocolo ético, diagnóstico transparente y un único dentista responsable de tu atención, con contacto directo por WhatsApp y no un call center.
 248|Diagnóstico transparente
 249|Un solo dentista — plena responsabilidad
-250|Valoración gratuita — WhatsApp
+250|Valoración — WhatsApp
 251|Tratamientos con la mejor relación calidad-precio
 252|Nuestros tratamientos estrella
 253|Tratamientos para una sonrisa natural
@@ -271,7 +270,7 @@
 270|Organizamos las citas según tus vuelos y te ayudamos con la logística.
 271|Tratamiento y seguimiento
 272|Cuando vuelves a casa, el seguimiento por WhatsApp continúa: nunca estás solo.
-273|Primera valoración gratuita
+273|Primera valoración
 274|Te llamamos
 275|Estés donde estés, rellena el formulario para una breve consulta. Sin compromiso ni presión.
 276|Sin ninguna obligación
@@ -290,7 +289,7 @@
 289|Los precios en tu país son medias de mercado orientativas y se muestran solo para comparar.
 290|%(d)s días en Estambul
 291|%(n)s clínica‖%(n)s clínicas
-292|Valoración gratuita por WhatsApp
+292|Valoración por WhatsApp
 293|Comparar precios
 294|Clínicas de %(t)s en %(c)s
 295|Todavía ninguna clínica ofrece este tratamiento en esta ciudad.
@@ -387,7 +386,7 @@
 386|Respuesta de la clínica
 387|¿Cuánto cuesta un tratamiento dental en Estambul?
 388|Muy asequible en comparación con Europa occidental, con los mismos materiales y técnicas. No publicamos precios iguales para todos: llámanos o envía fotos por WhatsApp y recibirás un presupuesto cerrado por escrito antes de empezar.
-389|Tratamiento dental ético en Estambul con un dentista experimentado. Implantes, carillas, coronas de zirconio: muy asequible, presupuesto cerrado por escrito. Consulta gratuita por WhatsApp.
+389|Tratamiento dental ético en Estambul con un dentista experimentado. Implantes, carillas, coronas de zirconio: muy asequible, presupuesto cerrado por escrito. Consulta por WhatsApp.
 390|Opiniones de Google
 391|Tranquilo, sin dolor y explicado paso a paso
 392|Anestesia local, un dentista que primero lo explica todo y ninguna decisión bajo presión.
@@ -445,7 +444,7 @@
 444|¿Cómo obtengo un precio para mi paquete dental?
 445|Envía tus fotos o radiografía por WhatsApp. Cuando el dentista haya revisado tu caso, recibirás un plan personal con presupuesto cerrado por escrito: nunca publicamos precios iguales para todos.
 446|%(treatment)s en %(city)s – plan personal
-447|Compara %(treatment)s en %(city)s: presupuestos personales asequibles, duración de la estancia, experiencia del dentista y opiniones. Consulta gratuita por WhatsApp.
+447|Compara %(treatment)s en %(city)s: presupuestos personales asequibles, duración de la estancia, experiencia del dentista y opiniones. Consulta por WhatsApp.
 448|¿Cuánto cuesta el tratamiento dental en Turquía?
 449|El tratamiento dental en Turquía es muy asequible en comparación con Europa occidental. El coste exacto depende de tus dientes, así que recibes un presupuesto personal y cerrado cuando el dentista ve tus fotos o radiografía: llámanos o envíalas por WhatsApp.
 450|¿Por qué no publicáis una lista de precios?
@@ -524,7 +523,7 @@
 523|Viajas desde
 524|%(n)s opinión de Google‖%(n)s opiniones de Google
 525|léelas en Google
-526|Envía una foto: valoración gratuita
+526|Envía una foto para una valoración
 527|Sin compromiso · responde el dentista, no un call center · abierto 7 días a la semana
 528|Foto real de nuestra clínica en Şişli, Estambul
 529|Más sobre nosotros
@@ -674,15 +673,15 @@
 673|Nuestra Clínica Dental en Estambul — Şişli, ★%(rating)s, Abierta 7 Días
 674|Clínica familiar dirigida por dentistas en Şişli, Estambul: 35+ años de experiencia, ★ %(rating)s en %(count)s reseñas de Google, idiomas y casos reales.
 675|Dentista en Estambul ★%(rating)s — Dentistas en Familia, 35+ Años
-676|Implantes, carillas y coronas en Estambul con un equipo madre-hijo de dentistas y 35+ años de experiencia. ★ %(rating)s en Google. Valoración gratis por WhatsApp.
+676|Implantes, carillas y coronas en Estambul con un equipo madre-hijo de dentistas y 35+ años de experiencia. ★ %(rating)s en Google. Valoración por WhatsApp.
 677|Quiénes somos — Dra. Devrim y Dt. Ekin Sipahi, Dentistas
 678|Clínica dental familiar en Şişli, Estambul: 35+ años de experiencia, primero el diagnóstico, solo el tratamiento necesario. Conozca a los dentistas que le tratarán.
-679|Valoración Dental Gratis por WhatsApp — Responde el Dentista
+679|Valoración Dental por WhatsApp — Responde el Dentista
 680|Envíe una foto o radiografía y reciba un plan personal con presupuesto fijo por escrito — responde el dentista, no un call center. Abierta los 7 días.
 681|Dentista cerca de %(area)s ★%(rating)s — Clínica Familiar, 7 Días
-682|Dentista cerca de %(area)s: nuestra clínica familiar en Şişli está a %(km)s km, abierta 7 días. 35+ años de experiencia, ★ %(rating)s en Google. Valoración gratis por WhatsApp.
+682|Dentista cerca de %(area)s: nuestra clínica familiar en Şişli está a %(km)s km, abierta 7 días. 35+ años de experiencia, ★ %(rating)s en Google. Valoración por WhatsApp.
 683|Dentista en %(area)s ★%(rating)s — Clínica Familiar, Abierta 7 Días
-684|Clínica dental familiar en %(area)s, Estambul: 35+ años de experiencia, ★ %(rating)s en Google, abierta los 7 días de la semana. Valoración gratis por WhatsApp.
+684|Clínica dental familiar en %(area)s, Estambul: 35+ años de experiencia, ★ %(rating)s en Google, abierta los 7 días de la semana. Valoración por WhatsApp.
 685|Dentista cerca de Şişli, Nişantaşı, Taksim y Levent ★%(rating)s
 686|Clínica familiar en Şişli, Estambul: 35+ años, ★ %(rating)s en Google, abierta 7 días. Distancia y ruta desde Nişantaşı, Taksim, Beşiktaş, Levent y más.
 687|Guías de Turismo Dental 2026 — Turquía y Estambul
@@ -690,7 +689,7 @@
 689|Viaje Dental a Estambul 2026 — Planificado con su Radiografía
 690|Sin paquetes iguales para todos: su tratamiento en Estambul se planifica con sus fotos o radiografía, con presupuesto fijo por escrito y seguimiento en casa.
 691|Paquete %(treatment)s Estambul — Según su Radiografía
-692|Paquete de %(treatment)s en Estambul: revisión, tratamiento y seguimiento planificados según su caso y sus fechas de viaje. Presupuesto fijo, valoración gratis.
+692|Paquete de %(treatment)s en Estambul: revisión, tratamiento y seguimiento planificados según su caso y sus fechas de viaje. Presupuesto fijo.
 693|Tratamiento Dental en Estambul desde %(country)s — Guía 2026
 694|¿Viaja desde %(country)s para tratarse los dientes? Tiempo de vuelo, cuántos viajes necesita, qué incluye un paquete justo y cómo funciona el seguimiento en casa.
 695|Precios Dentista Turquía 2026 — Qué Decide Realmente el Coste
@@ -698,7 +697,7 @@
 697|Precio %(treatment)s Turquía 2026 — Presupuesto Fijo
 698|%(treatment)s en Estambul: qué decide el precio, qué incluye un presupuesto justo y cómo obtener un presupuesto fijo por escrito del dentista.
 699|Tratamientos Dentales Estambul 2026 — Implantes, Carillas, Coronas
-700|Implantes, carillas, coronas de zirconio, All-on-4, endodoncia y blanqueamiento en Estambul — cómo funciona, cuánto quedarse y para quién. Valoración gratis.
+700|Implantes, carillas, coronas de zirconio, All-on-4, endodoncia y blanqueamiento en Estambul — cómo funciona, cuánto quedarse y para quién.
 701|Primero salvamos sus dientes: endodoncias, empastes, carillas con mínimo tallado — implantes solo si el diente no se salva. 35+ años, ★ %(rating)s en Google.
 702|¿Se puede salvar primero su propio diente?
 703|Antes de cualquier implante, corona o carilla, la dentista comprueba si su diente natural se puede conservar — con una endodoncia, un empaste o composite. Un diente sano perdido nunca vuelve a crecer.

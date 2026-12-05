@@ -18,7 +18,7 @@ def treatment_list(request):
     items = [{"loc": loc} for loc in localize_list(with_translations(Treatment.objects.filter(is_active=True), lang), lang)]
     _meta_treatments = page_meta("treatments", _("Dental Treatments in Istanbul 2026 — Implants, Veneers, Crowns"),
                            _("Implants, veneers, zirconia crowns, All-on-4, root canal and whitening in Istanbul — how "
-                             "each works, how long you stay and who it suits. Free assessment."))
+                             "each works, how long you stay and who it suits."))
     seo = Seo(
         title=_meta_treatments[0],
         description=_meta_treatments[1],

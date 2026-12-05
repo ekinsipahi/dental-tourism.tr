@@ -167,11 +167,11 @@ def mind_messages():
                     _("Get my personal treatment plan")),
         "skeptic": (_("Everything here is real"),
                     _("Real reviews with their source, named materials and a written plan before you travel."),
-                    _("Ask any question — free")),
+                    _("Ask any question")),
         "price": None, "premium": None, "fear": None, "shame": None, "trust": None, "urgency": None, "ready": None,
     }
-    buttons = {"price": _("Get a free price quote"), "premium": _("Request a private appointment"),
-               "fear": _("Ask any question — free"), "ready": _("Book now")}
+    buttons = {"price": _("Get a price quote"), "premium": _("Request a private appointment"),
+               "fear": _("Ask any question"), "ready": _("Book now")}
     out = []
     for p, custom in extra.items():
         if custom:

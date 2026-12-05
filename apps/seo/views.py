@@ -66,7 +66,7 @@ def treatment_city(request, slug, city_slug):
         title=(p_loc.meta_title if p_loc else "") or _("%(treatment)s in %(city)s — Personal Plan") % {"treatment": t_loc.name, "city": c_loc.name},
         description=(p_loc.meta_description if p_loc else "") or _(
             "Compare %(treatment)s in %(city)s: affordable personal quotes, stay duration, dentist experience and patient "
-            "reviews. Free consultation on WhatsApp.") % {"treatment": t_loc.name, "city": c_loc.name},
+            "reviews. Consultation on WhatsApp.") % {"treatment": t_loc.name, "city": c_loc.name},
         canonical=canonical,
         alternates=alternates if indexable else {},
         robots="index,follow,max-image-preview:large" if indexable else "noindex,follow",
@@ -111,7 +111,7 @@ def price_index(request):
     title, desc = page_meta(
         "prices", _("Dental Prices in Turkey 2026 — What Really Decides the Cost"),
         _("Why one price list can't fit every mouth, what a fair quote includes and how to get a fixed written price "
-          "from the dentist — free on WhatsApp."))
+          "from the dentist on WhatsApp."))
     faq = _price_faq()
     seo = Seo(title=title, description=desc, canonical=absolute(request.path), alternates=alternates_for("prices:index"),
               breadcrumbs=[(_("Home"), reverse("core:home")), (_("Prices"), request.path)],
@@ -142,7 +142,7 @@ def treatment_price(request, slug):
     seo = Seo(
         title=_("%(treatment)s Cost in Turkey 2026 — Fixed Written Quote") % {"treatment": t_loc.name},
         description=_("%(treatment)s in Istanbul: what decides the cost, what a fair quote includes and how to get a "
-                      "fixed written quote from the dentist — free on WhatsApp.") % {"treatment": t_loc.name},
+                      "fixed written quote from the dentist on WhatsApp.") % {"treatment": t_loc.name},
         canonical=alternates.get(lang) or absolute(request.path),
         alternates=alternates if indexable else {},
         robots="index,follow" if indexable else "noindex,follow",

@@ -4,7 +4,7 @@
 3|Bloq
 4|%(category)s — Diş turizmi bloqu
 5|Xarici pasiyentlər üçün İstanbuldakı diş klinikaları
-6|Türkiyədə yoxlanılmış diş klinikaları: həkimlərin təcrübəsi, danışılan dillər, qiymətlər və pasiyent rəyləri. Pulsuz məsləhət.
+6|Türkiyədə yoxlanılmış diş klinikaları: həkimlərin təcrübəsi, danışılan dillər, qiymətlər və pasiyent rəyləri.
 7|Klinikalar
 8|%(clinic)s — %(city)s diş klinikası
 9|%(doctor)s — %(city)s diş həkimi
@@ -16,7 +16,7 @@
 15|Qəbula yazılmaq istəyirəm.
 16|Materiallar və sertifikatlar haqqında məlumat almaq istəyirəm.
 17|Daha çox öyrənmək istəyirəm.
-18|Salam, pulsuz məsləhət almaq istəyirəm.
+18|Salam, məsləhət almaq istəyirəm.
 19|Ad və soyad
 20|Adınız və soyadınız
 21|Telefon / WhatsApp
@@ -49,20 +49,20 @@
 48|Həkim nə qədər təcrübəlidir?
 49|Baş həkimimizin %(years)s illik klinik təcrübəsi var.
 50|İstanbulda diş müalicəsi — implant, vinir və taclar Türkiyədə
-51|İstanbulda təcrübəli həkimlə etik diş müalicəsi. İmplant, vinir və sirkon taclar Avropadan 50–70% ucuz. Sabit qiymət. WhatsApp-da pulsuz məsləhət.
+51|İstanbulda təcrübəli həkimlə etik diş müalicəsi. İmplant, vinir və sirkon taclar Avropadan 50–70% ucuz. Sabit qiymət. WhatsApp-da məsləhət.
 52|Haqqımızda — İstanbulda etik stomatologiya
 53|dentaltourism.tr-in arxasında duran həkim və klinika ilə tanış olun: onilliklərin təcrübəsi, şəffaf diaqnoz və yalnız həqiqətən ehtiyacınız olan müalicə.
 54|Haqqımızda
 55|Formu yoxlayıb yenidən cəhd edin.
-56|Pulsuz məsləhət — İstanbuldakı diş həkimimizlə əlaqə saxlayın
-57|Rentgen və ya fotolarınızı göndərin, pulsuz müalicə planı və sabit qiymət təklifi alın. 24 saat ərzində cavab. WhatsApp, telefon və ya form.
+56|Məsləhət — İstanbuldakı diş həkimimizlə əlaqə saxlayın
+57|Rentgen və ya fotolarınızı göndərin, müalicə planı və sabit qiymət təklifi alın. 24 saat ərzində cavab. WhatsApp, telefon və ya form.
 58|Təşəkkürlər — tezliklə sizinlə əlaqə saxlayacağıq
 59|Məxfilik siyasəti
 60|Şəxsi məlumatlarınızı necə emal etdiyimiz və qoruduğumuz (GDPR / KVKK).
 61|Səhifə tapılmadı
 62|%(city)s — %(treatment)s
 63|%(city)s %(treatment)s — qiymətlər €%(price)s-dan
-64|%(city)s şəhərində %(treatment)s müqayisə edin: klinika qiymətləri, qalma müddəti, həkim təcrübəsi və pasiyent rəyləri. WhatsApp-da pulsuz məsləhət.
+64|%(city)s şəhərində %(treatment)s müqayisə edin: klinika qiymətləri, qalma müddəti, həkim təcrübəsi və pasiyent rəyləri. WhatsApp-da məsləhət.
 65|Müalicələr
 66|Türkiyə və %(country)s diş qiymətləri — 2026 qiymət siyahısı
 67|İstanbulda diş müalicəsi qiymətlərini %(country)s ilə müqayisə edin: implant, vinir, tac, All-on-4. EUR ilə sabit qiymətlər, gizli xərc yoxdur.
@@ -148,7 +148,7 @@
 147|Fərdi müalicə planı, məxfi qəbul planlaması və əvvəldən sona qədər müalicənizə cavabdeh olan bir həkim.
 148|Bu həftəki boş vaxtlara baxın
 149|Səfər tarixlərinizi bildirin, qəbulları onlara uyğun planlaşdıraq.
-150|Pulsuz qiymətləndirmə — öhdəlik yoxdur
+150|Qiymətləndirmə — öhdəlik yoxdur
 151|Bizə foto və ya rentgen göndərin. Həkimimiz dürüst müalicə planı və sabit qiymətlə cavab verəcək.
 152|Əlaqə formu
 153|Tez-tez verilən suallar
@@ -159,20 +159,19 @@
 158|Əsas menyu
 159|Haqqımızda
 160|Dili dəyiş
-161|Pulsuz təklif al
+161|Təklif al
 162|İndi yazıl
 163|Fərdi məsləhət
-164|Pulsuz məsləhət
+164|Məsləhət
 165|Menyu
 166|başlayan
 167|Qiymət sorğu ilə
 168|Ətraflı
 169|%(name)s — pasiyentin video rəyi
-170|Pulsuz müalicə planınızı alın
+170|Müalicə planınızı alın
 171|Məlumatlarınızı və varsa WhatsApp vasitəsilə foto və ya rentgen göndərin. Həkim 24 saat ərzində şəxsən cavab verir.
 172|Ən sürətli cavab — iş saatlarında adətən 30 dəqiqə ərzində.
 173|Klinika
-174|Niyə pulsuzdur?
 175|Heç bir öhdəlik yoxdur
 176|Müalicə planı və sabit qiymət
 177|24 saat ərzində cavab
@@ -184,7 +183,7 @@
 183|implant
 184|İstanbul
 185|Qənaətiniz
-186|Pulsuz qiymət təklifi al
+186|Qiymət təklifi al
 187|%(years)s+ il — etik protokol
 188|Etik protokol
 189|İstanbulda təhlükəsiz diş müalicəsi —
@@ -234,13 +233,13 @@
 233|Siz hazır olduqda biz hazırıq
 234|İstanbulda diş müalicənizi planlayın —
 235|hazırsınız?
-236|Pulsuz qiymətləndirmə, fərdi müalicə planı, sabit qiymət. 24 saat ərzində cavab.
+236|Qiymətləndirmə, fərdi müalicə planı, sabit qiymət. 24 saat ərzində cavab.
 237|Qəbula yazılın
 238|Sübuta əsaslanan stomatologiya
 239|Türkiyədə diş müalicəsi təhlükəsizdirmi?
 240|Hər şeyə cavab veririk.
 241|Materiallar, ixtisas, problem yaranarsa nə olur — hər suala şəffaf cavab alırsınız.
-242|İstənilən sualı verin — pulsuz
+242|İstənilən sualı verin
 243|Pasiyentlər əslində nə deyir
 244|Diş turizmi Türkiyə
 245|İstanbulda diş müalicəsi —
@@ -248,7 +247,7 @@
 247|Yaxşı tibb nə vaxt «yox» deməyi bilməkdir. Etik protokol, şəffaf diaqnoz və müalicənizə cavabdeh bir həkim — zəng mərkəzi deyil, birbaşa WhatsApp əlaqəsi.
 248|Şəffaf diaqnoz
 249|Bir həkim — tam məsuliyyət
-250|Pulsuz qiymətləndirmə — WhatsApp
+250|Qiymətləndirmə — WhatsApp
 251|Ən sərfəli müalicələr
 252|İmza müalicələrimiz
 253|Təbii təbəssüm üçün müalicələr
@@ -271,7 +270,7 @@
 270|Qəbulları uçuşlarınıza uyğun planlaşdırır, logistikada kömək edirik.
 271|Müalicə və nəzarət
 272|Evə qayıtdıqdan sonra WhatsApp-da nəzarət davam edir — heç vaxt tək deyilsiniz.
-273|Pulsuz ilkin qiymətləndirmə
+273|İlkin qiymətləndirmə
 274|Sizə zəng edək
 275|Harada olmağınızdan asılı olmayaraq, qısa məsləhət üçün formu doldurun. Öhdəlik yox, təzyiq yox.
 276|Heç bir öhdəlik yoxdur
@@ -290,7 +289,7 @@
 289|Öz ölkənizdəki qiymətlər tipik bazar ortalamalarıdır və yalnız müqayisə üçün göstərilir.
 290|İstanbulda %(d)s gün
 291|%(n)s klinika‖%(n)s klinika
-292|WhatsApp-da pulsuz qiymətləndirmə
+292|WhatsApp-da qiymətləndirmə
 293|Qiymətləri müqayisə et
 294|%(c)s — %(t)s klinikaları
 295|Bu şəhərdə hələ bu müalicəni təklif edən klinika yoxdur.
@@ -387,7 +386,7 @@
 386|Klinikanın cavabı
 387|İstanbulda diş müalicəsi neçəyə başa gəlir?
 388|Qərbi Avropa ilə müqayisədə çox münasibdir — eyni materiallar və texnologiyalarla. Hamı üçün eyni qiymət dərc etmirik: bizə zəng edin və ya WhatsApp-a şəkil göndərin, müalicədən əvvəl yazılı sabit qiymət alacaqsınız.
-389|İstanbulda təcrübəli stomatoloqda etik diş müalicəsi. İmplant, vinir, sirkonium tac — çox münasib, yazılı sabit qiymət. WhatsApp-da pulsuz məsləhət.
+389|İstanbulda təcrübəli stomatoloqda etik diş müalicəsi. İmplant, vinir, sirkonium tac — çox münasib, yazılı sabit qiymət. WhatsApp-da məsləhət.
 390|Google rəyləri
 391|Sakit, ağrısız və addım-addım izahla
 392|Yerli anesteziya, əvvəlcə hər şeyi izah edən həkim və heç bir təzyiq altında qərar yoxdur.
@@ -445,7 +444,7 @@
 444|Diş paketim üçün qiyməti necə öyrənim?
 445|Şəkil və ya rentgeni WhatsApp-a göndərin. Həkim vəziyyətinizi araşdırdıqdan sonra yazılı sabit qiymətli şəxsi plan alırsınız — hamı üçün eyni qiyməti heç vaxt dərc etmirik.
 446|%(city)s — %(treatment)s — şəxsi plan
-447|%(city)s şəhərində %(treatment)s müqayisə edin: münasib şəxsi təkliflər, qalma müddəti, həkimin təcrübəsi və rəylər. WhatsApp-da pulsuz məsləhət.
+447|%(city)s şəhərində %(treatment)s müqayisə edin: münasib şəxsi təkliflər, qalma müddəti, həkimin təcrübəsi və rəylər. WhatsApp-da məsləhət.
 448|Türkiyədə diş müalicəsi neçəyə başa gəlir?
 449|Türkiyədə diş müalicəsi Avropa ilə müqayisədə çox münasibdir. Dəqiq qiymət dişlərinizdən asılıdır, ona görə həkim şəkillərinizi və ya rentgeni gördükdən sonra şəxsi sabit qiymət alırsınız — zəng edin və ya WhatsApp-a göndərin.
 450|Niyə qiymət siyahısı dərc etmirsiniz?
@@ -524,7 +523,7 @@
 523|Haradan gəlirsiniz
 524|%(n)s Google rəyi‖%(n)s Google rəyi
 525|Google-da oxuyun
-526|Şəkil göndərin — pulsuz qiymətləndirmə
+526|Qiymətləndirmə üçün şəkil göndərin
 527|Öhdəlik yoxdur · zəng mərkəzi yox, həkim cavab verir · həftənin 7 günü açıq
 528|Şişli, İstanbuldakı klinikamızdan real şəkil
 529|Bizim haqqımızda ətraflı
@@ -674,15 +673,15 @@
 673|İstanbulda Diş Klinikamız — Şişli, ★%(rating)s, Həftənin 7 Günü Açıq
 674|Şişlidə həkimlərin idarə etdiyi ailə diş klinikası: 35+ il təcrübə, %(count)s Google rəyində ★ %(rating)s, danışılan dillər və real pasiyent hekayələri.
 675|İstanbul Diş Klinikası ★%(rating)s — Ailə Diş Həkimləri, 35+ İl
-676|İstanbulda implant, laminat və tac: 35+ il təcrübəli ana-oğul diş həkimi komandası. Google-da ★ %(rating)s. WhatsApp-da pulsuz qiymətləndirmə.
+676|İstanbulda implant, laminat və tac: 35+ il təcrübəli ana-oğul diş həkimi komandası. Google-da ★ %(rating)s. WhatsApp-da qiymətləndirmə.
 677|Haqqımızda — Dr. Devrim və Dt. Ekin Sipahi, Ailə Həkimləri
 678|Şişli, İstanbulda ailə diş klinikası: 35+ il təcrübə, əvvəlcə diaqnoz, yalnız lazım olan müalicə. Sizi müalicə edəcək diş həkimləri ilə tanış olun.
-679|WhatsApp-da Pulsuz Diş Qiymətləndirməsi — Diş Həkimi Cavablayır
+679|WhatsApp-da Diş Qiymətləndirməsi — Diş Həkimi Cavablayır
 680|Şəkil və ya rentgen göndərin, yazılı sabit təklifli şəxsi plan alın — zəng mərkəzi yox, diş həkimi cavablayır. Həftənin 7 günü açığıq.
 681|%(area)s Yaxınlığında Diş Həkimi ★%(rating)s — Ailə Klinikası, 7 Gün
-682|%(area)s yaxınlığında diş həkimi: Şişlidəki ailə klinikamız %(km)s km məsafədədir, 7 gün açıq. 35+ il təcrübə, Google-da ★ %(rating)s. WhatsApp-da pulsuz qiymətləndirmə.
+682|%(area)s yaxınlığında diş həkimi: Şişlidəki ailə klinikamız %(km)s km məsafədədir, 7 gün açıq. 35+ il təcrübə, Google-da ★ %(rating)s. WhatsApp-da qiymətləndirmə.
 683|%(area)s Diş Həkimi ★%(rating)s — Ailə Klinikası, Həftənin 7 Günü Açıq
-684|%(area)s, İstanbulda ailə diş klinikası: 35+ il təcrübə, Google-da ★ %(rating)s, həftənin 7 günü açıq. WhatsApp-da pulsuz qiymətləndirmə.
+684|%(area)s, İstanbulda ailə diş klinikası: 35+ il təcrübə, Google-da ★ %(rating)s, həftənin 7 günü açıq. WhatsApp-da qiymətləndirmə.
 685|Şişli, Nişantaşı, Taksim və Levent Yaxınlığında Diş Həkimi ★%(rating)s
 686|Şişli, İstanbulda ailə klinikası: 35+ il, Google-da ★ %(rating)s, 7 gün açıq. Nişantaşı, Taksim, Beşiktaş, Levent və digər ərazilərdən məsafə və marşrut.
 687|Diş Turizmi Bələdçiləri 2026 — Türkiyə və İstanbul
@@ -690,15 +689,15 @@
 689|İstanbulda Diş Müalicəsi Paketləri 2026 — Rentgeninizə Görə Plan
 690|Hamıya eyni paket yoxdur: İstanbuldakı müalicəniz şəkil və ya rentgeninizə görə planlanır, yazılı sabit təklif və evə qayıdandan sonra nəzarətlə.
 691|%(treatment)s Paketi İstanbul — Rentgeninizə Görə Plan
-692|İstanbulda %(treatment)s paketi: müayinə, müalicə və nəzarət vəziyyətinizə və səfər tarixlərinizə görə planlanır. Yazılı sabit təklif, pulsuz qiymətləndirmə.
+692|İstanbulda %(treatment)s paketi: müayinə, müalicə və nəzarət vəziyyətinizə və səfər tarixlərinizə görə planlanır. Yazılı sabit təklif.
 693|%(country)s → İstanbul Diş Müalicəsi — 2026 Bələdçisi
 694|%(country)s ərazisindən diş müalicəsinə gəlirsiniz? Uçuş müddəti, neçə səfər lazımdır, ədalətli paketə nə daxildir və evdə nəzarət necə işləyir.
 695|Türkiyədə Diş Qiymətləri 2026 — Qiyməti Əslində Nə Müəyyən Edir?
-696|Niyə bir qiymət siyahısı hər ağıza uyğun deyil, ədalətli təklifə nə daxildir və həkimdən yazılı sabit qiyməti necə almaq olar — WhatsApp-da pulsuz.
+696|Niyə bir qiymət siyahısı hər ağıza uyğun deyil, ədalətli təklifə nə daxildir və həkimdən yazılı sabit qiyməti necə almaq olar — WhatsApp-da.
 697|%(treatment)s Qiyməti Türkiyə 2026 — Yazılı Sabit Təklif
-698|İstanbulda %(treatment)s: qiyməti nə müəyyən edir, ədalətli təklifə nə daxildir və həkimdən yazılı sabit təklifi necə almaq olar — WhatsApp-da pulsuz.
+698|İstanbulda %(treatment)s: qiyməti nə müəyyən edir, ədalətli təklifə nə daxildir və həkimdən yazılı sabit təklifi necə almaq olar — WhatsApp-da.
 699|İstanbulda Diş Müalicələri 2026 — İmplant, Laminat, Tac
-700|İstanbulda implant, laminat, sirkonium tac, All-on-4, kanal müalicəsi və ağartma — necə aparılır, nə qədər qalırsınız və kimə uyğundur. Pulsuz qiymətləndirmə.
+700|İstanbulda implant, laminat, sirkonium tac, All-on-4, kanal müalicəsi və ağartma — necə aparılır, nə qədər qalırsınız və kimə uyğundur.
 701|Əvvəlcə təbii dişlərinizi xilas edirik: kanal müalicəsi, plomb, minimal yonmalı vinir — implant yalnız diş xilas edilə bilmədikdə. 35+ il, ★ %(rating)s.
 702|Əvvəlcə öz dişiniz xilas edilə bilərmi?
 703|Hər hansı implant, tac və ya vinirdən əvvəl həkim təbii dişinizin qorunub-qorunmayacağını yoxlayır — kanal müalicəsi, plomb və ya kompozit ilə. Sağlam diş bir dəfə itirilsə, bir daha bitmir.

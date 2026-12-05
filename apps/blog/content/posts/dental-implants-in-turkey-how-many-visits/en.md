@@ -94,7 +94,7 @@ The pattern is the same: two visits of about a week each, about three months apa
 
 ## Before you book your flights
 
-Send us your panoramic X-ray or tomography scan on WhatsApp or e-mail; the messages are answered by the clinic's dentists or their assistants. You receive a written preliminary assessment, free of charge: what is likely to be possible, how many visits and how long between them. Only then book your travel, around dates that are real. [How to send your X-ray and what the assessment covers](/blog/planning-your-trip/send-your-dental-x-ray-for-a-preliminary-assessment/) is explained step by step in a separate article.
+Send us your panoramic X-ray or tomography scan on WhatsApp or e-mail; the messages are answered by the clinic's dentists or their assistants. You receive a written preliminary assessment: what is likely to be possible, how many visits and how long between them. Only then book your travel, around dates that are real. [How to send your X-ray and what the assessment covers](/blog/planning-your-trip/send-your-dental-x-ray-for-a-preliminary-assessment/) is explained step by step in a separate article.
 
 ## The timeline in one list
 

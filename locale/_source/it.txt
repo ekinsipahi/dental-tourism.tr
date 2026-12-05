@@ -4,7 +4,7 @@
 3|Blog
 4|%(category)s — Blog turismo dentale
 5|Cliniche dentali a Istanbul per pazienti internazionali
-6|Cliniche dentali verificate in Turchia: esperienza dei dentisti, lingue parlate, prezzi e recensioni dei pazienti. Consulenza gratuita.
+6|Cliniche dentali verificate in Turchia: esperienza dei dentisti, lingue parlate, prezzi e recensioni dei pazienti.
 7|Cliniche
 8|%(clinic)s — clinica dentale a %(city)s
 9|%(doctor)s — dentista a %(city)s
@@ -16,7 +16,7 @@
 15|Vorrei prenotare un appuntamento.
 16|Vorrei informazioni su materiali e certificati.
 17|Vorrei saperne di più.
-18|Buongiorno, vorrei una consulenza gratuita.
+18|Buongiorno, vorrei una consulenza.
 19|Nome e cognome
 20|Il tuo nome e cognome
 21|Telefono / WhatsApp
@@ -49,20 +49,20 @@
 48|Quanta esperienza ha il dentista?
 49|La nostra dentista responsabile ha %(years)s anni di esperienza clinica.
 50|Dentista a Istanbul — impianti, faccette e corone in Turchia
-51|Cure dentali etiche a Istanbul con una dentista esperta. Impianti, faccette, corone in zirconio il 50–70% in meno che in Europa. Prezzo fisso. Consulenza WhatsApp gratuita.
+51|Cure dentali etiche a Istanbul con una dentista esperta. Impianti, faccette, corone in zirconio il 50–70% in meno che in Europa. Prezzo fisso. Consulenza WhatsApp.
 52|Chi siamo — odontoiatria etica a Istanbul
 53|Scopri la dentista e la clinica dietro dentaltourism.tr: decenni di esperienza, diagnosi trasparente e solo le cure di cui hai davvero bisogno.
 54|Chi siamo
 55|Controlla il modulo e riprova.
-56|Consulenza gratuita — contatta la nostra dentista a Istanbul
-57|Invia la tua radiografia o le foto e ricevi gratis un piano di cura e un preventivo fisso. Risposta entro 24 ore. WhatsApp, telefono o modulo.
+56|Consulenza — contatta la nostra dentista a Istanbul
+57|Invia la tua radiografia o le foto e ricevi un piano di cura e un preventivo fisso. Risposta entro 24 ore. WhatsApp, telefono o modulo.
 58|Grazie — ti contatteremo a breve
 59|Informativa sulla privacy
 60|Come trattiamo e proteggiamo i tuoi dati personali (GDPR / KVKK).
 61|Pagina non trovata
 62|%(treatment)s a %(city)s
 63|%(treatment)s %(city)s — prezzi da €%(price)s
-64|Confronta %(treatment)s a %(city)s: prezzi delle cliniche, durata del soggiorno, esperienza dei dentisti e recensioni. Consulenza gratuita su WhatsApp.
+64|Confronta %(treatment)s a %(city)s: prezzi delle cliniche, durata del soggiorno, esperienza dei dentisti e recensioni. Consulenza su WhatsApp.
 65|Trattamenti
 66|Prezzi dentista Turchia vs %(country)s — listino 2026
 67|Confronta i prezzi delle cure dentali a Istanbul con %(country)s: impianti, faccette, corone, All-on-4. Prezzi fissi in EUR, nessun costo nascosto.
@@ -148,7 +148,7 @@
 147|Un piano di cura personale, appuntamenti riservati e un unico dentista responsabile delle tue cure dall'inizio alla fine.
 148|Verifica la disponibilità di questa settimana
 149|Comunicaci le date del viaggio e organizzeremo gli appuntamenti di conseguenza.
-150|Valutazione gratuita — senza impegno
+150|Valutazione — senza impegno
 151|Inviaci una foto o una radiografia. La nostra dentista risponde con un piano di cura onesto e un prezzo fisso.
 152|Modulo di contatto
 153|Domande frequenti
@@ -159,20 +159,19 @@
 158|Navigazione principale
 159|Chi siamo
 160|Cambia lingua
-161|Preventivo gratuito
+161|Preventivo
 162|Prenota ora
 163|Consulenza privata
-164|Consulenza gratuita
+164|Consulenza
 165|Menu
 166|da
 167|Prezzo su richiesta
 168|Dettagli
 169|%(name)s — video recensione del paziente
-170|Ricevi il tuo piano di cura gratuito
+170|Ricevi il tuo piano di cura
 171|Inviaci i tuoi dati — e, se ce l'hai, una foto o radiografia via WhatsApp. La dentista risponde personalmente entro 24 ore.
 172|Risposta più rapida — di solito entro 30 minuti negli orari di apertura.
 173|Clinica
-174|Perché è gratis?
 175|Nessun impegno
 176|Piano di cura e prezzo fisso
 177|Risposta entro 24 ore
@@ -184,7 +183,7 @@
 183|impianto
 184|Istanbul
 185|Il tuo risparmio
-186|Preventivo gratuito
+186|Preventivo
 187|%(years)s+ anni — protocollo etico
 188|Protocollo etico
 189|Cure dentali sicure a Istanbul —
@@ -234,13 +233,13 @@
 233|Siamo pronti quando lo sei tu
 234|Prenota le tue cure dentali a Istanbul —
 235|sei pronto?
-236|Valutazione gratuita, piano di cura personale, prezzo fisso. Risposta entro 24 ore.
+236|Valutazione, piano di cura personale, prezzo fisso. Risposta entro 24 ore.
 237|Prenota un appuntamento
 238|Odontoiatria basata sulle evidenze
 239|Le cure dentali in Turchia sono sicure?
 240|Rispondiamo a tutto.
 241|Materiali, qualifiche, cosa succede se qualcosa va storto — ricevi una risposta trasparente a ogni domanda.
-242|Fai qualsiasi domanda — gratis
+242|Fai qualsiasi domanda
 243|Cosa dicono davvero i pazienti
 244|Turismo dentale Turchia
 245|Cure dentali a Istanbul —
@@ -248,7 +247,7 @@
 247|Buona medicina significa sapere quando dire di no. Protocollo etico, diagnosi trasparente e un solo dentista responsabile delle tue cure — con contatto diretto su WhatsApp, non un call center.
 248|Diagnosi trasparente
 249|Un solo dentista — piena responsabilità
-250|Valutazione gratuita — WhatsApp
+250|Valutazione — WhatsApp
 251|Trattamenti con il miglior rapporto qualità-prezzo
 252|I nostri trattamenti di punta
 253|Trattamenti per un sorriso naturale
@@ -271,7 +270,7 @@
 270|Organizziamo gli appuntamenti in base ai tuoi voli e ti aiutiamo con la logistica.
 271|Cure e follow-up
 272|Dopo il rientro, il follow-up su WhatsApp continua — non sei mai solo.
-273|Prima valutazione gratuita
+273|Prima valutazione
 274|Ti chiamiamo noi
 275|Ovunque tu sia, compila il modulo per una breve consulenza. Senza impegno, senza pressioni.
 276|Nessun obbligo
@@ -290,7 +289,7 @@
 289|I prezzi nel tuo Paese sono medie di mercato indicative e servono solo per il confronto.
 290|%(d)s giorni a Istanbul
 291|%(n)s clinica‖%(n)s cliniche
-292|Valutazione gratuita su WhatsApp
+292|Valutazione su WhatsApp
 293|Confronta i prezzi
 294|Cliniche per %(t)s a %(c)s
 295|Nessuna clinica offre ancora questo trattamento in questa città.
@@ -387,7 +386,7 @@
 386|Risposta della clinica
 387|Quanto costano le cure dentali a Istanbul?
 388|Molto convenienti rispetto all’Europa occidentale – con gli stessi materiali e tecniche. Non pubblichiamo prezzi uguali per tutti: chiamaci o invia foto su WhatsApp e riceverai un preventivo scritto fisso prima dell’inizio della cura.
-389|Cure dentali etiche a Istanbul con un dentista esperto. Impianti, faccette, corone in zirconia – molto convenienti, preventivo scritto fisso. Consulenza gratuita su WhatsApp.
+389|Cure dentali etiche a Istanbul con un dentista esperto. Impianti, faccette, corone in zirconia – molto convenienti, preventivo scritto fisso. Consulenza su WhatsApp.
 390|Recensioni Google
 391|Tranquillo, senza dolore e spiegato passo dopo passo
 392|Anestesia locale, un dentista che spiega tutto prima e nessuna decisione sotto pressione.
@@ -445,7 +444,7 @@
 444|Come ottengo un prezzo per il mio pacchetto dentale?
 445|Invia foto o radiografia su WhatsApp. Dopo che il dentista ha valutato il tuo caso ricevi un piano personale con preventivo scritto fisso – non pubblichiamo mai prezzi uguali per tutti.
 446|%(treatment)s a %(city)s – piano personale
-447|Confronta %(treatment)s a %(city)s: preventivi personali convenienti, durata del soggiorno, esperienza del dentista e recensioni. Consulenza gratuita su WhatsApp.
+447|Confronta %(treatment)s a %(city)s: preventivi personali convenienti, durata del soggiorno, esperienza del dentista e recensioni. Consulenza su WhatsApp.
 448|Quanto costano le cure dentali in Turchia?
 449|Le cure dentali in Turchia sono molto convenienti rispetto all’Europa occidentale. Il costo esatto dipende dai tuoi denti, per questo ricevi un preventivo personale e fisso dopo che il dentista ha visto le foto o la radiografia – chiamaci o inviale su WhatsApp.
 450|Perché non pubblicate un listino prezzi?
@@ -524,7 +523,7 @@
 523|Arrivi da
 524|%(n)s recensione Google‖%(n)s recensioni Google
 525|leggile su Google
-526|Invia una foto – valutazione gratuita
+526|Invia una foto per una valutazione
 527|Senza impegno · risponde il dentista, non un call center · aperti 7 giorni su 7
 528|Foto reale della nostra clinica a Şişli, Istanbul
 529|Scopri di più su di noi
@@ -674,15 +673,15 @@
 673|Il Nostro Studio Dentistico a Istanbul — Şişli, ★%(rating)s, Aperto 7/7
 674|Studio di famiglia guidato da dentisti a Şişli, Istanbul: 35+ anni di esperienza, ★ %(rating)s su %(count)s recensioni Google, lingue parlate e storie vere.
 675|Dentista Istanbul ★%(rating)s — Dentisti di Famiglia, 35+ Anni
-676|Impianti, faccette e corone a Istanbul da un team di dentisti madre e figlio con 35+ anni di esperienza. ★ %(rating)s su Google. Valutazione gratuita su WhatsApp.
+676|Impianti, faccette e corone a Istanbul da un team di dentisti madre e figlio con 35+ anni di esperienza. ★ %(rating)s su Google. Valutazione su WhatsApp.
 677|Chi siamo — Dott.ssa Devrim & Dt. Ekin Sipahi, Dentisti
 678|Studio dentistico di famiglia a Şişli, Istanbul: 35+ anni di esperienza, prima la diagnosi, solo il trattamento necessario. Conoscete i dentisti che vi cureranno.
-679|Valutazione Dentale Gratuita su WhatsApp — Risponde il Dentista
+679|Valutazione Dentale su WhatsApp — Risponde il Dentista
 680|Inviate una foto o una radiografia e ricevete un piano personale con preventivo scritto fisso — risponde il dentista, non un call center. Aperto 7 giorni su 7.
 681|Dentista vicino a %(area)s ★%(rating)s — Studio di Famiglia, 7/7
-682|Dentista vicino a %(area)s: il nostro studio di famiglia a Şişli è a %(km)s km, aperto 7/7. 35+ anni di esperienza, ★ %(rating)s su Google. Valutazione gratuita su WhatsApp.
+682|Dentista vicino a %(area)s: il nostro studio di famiglia a Şişli è a %(km)s km, aperto 7/7. 35+ anni di esperienza, ★ %(rating)s su Google. Valutazione su WhatsApp.
 683|Dentista a %(area)s ★%(rating)s — Studio di Famiglia, Aperto 7/7
-684|Studio dentistico di famiglia a %(area)s, Istanbul: 35+ anni di esperienza, ★ %(rating)s su Google, aperto 7 giorni su 7. Valutazione gratuita su WhatsApp.
+684|Studio dentistico di famiglia a %(area)s, Istanbul: 35+ anni di esperienza, ★ %(rating)s su Google, aperto 7 giorni su 7. Valutazione su WhatsApp.
 685|Dentista vicino a Şişli, Nişantaşı, Taksim e Levent ★%(rating)s
 686|Studio di famiglia a Şişli, Istanbul: 35+ anni, ★ %(rating)s su Google, aperto 7/7. Distanza e percorso da Nişantaşı, Taksim, Beşiktaş, Levent e altri quartieri.
 687|Guide al Turismo Dentale 2026 — Turchia & Istanbul
@@ -690,15 +689,15 @@
 689|Vacanza Dentale Istanbul 2026 — Pianificata sulla Vostra Lastra
 690|Nessun pacchetto uguale per tutti: le vostre cure a Istanbul sono pianificate da foto o radiografia, con preventivo scritto fisso e controlli a casa.
 691|Pacchetto %(treatment)s Istanbul — Su Misura della Vostra Lastra
-692|Pacchetto %(treatment)s a Istanbul: visita, trattamento e controlli pianificati sul vostro caso e sul viaggio. Preventivo scritto fisso, valutazione gratuita.
+692|Pacchetto %(treatment)s a Istanbul: visita, trattamento e controlli pianificati sul vostro caso e sul viaggio. Preventivo scritto fisso.
 693|Cure Dentali a Istanbul da %(country)s — Guida 2026
 694|Venite da %(country)s per cure dentali? Durata del volo, quanti viaggi servono, cosa include un pacchetto onesto e come funzionano i controlli a casa.
 695|Prezzi Dentista Turchia 2026 — Cosa Decide Davvero il Costo
-696|Perché un listino non va bene per ogni bocca, cosa include un preventivo onesto e come ottenere un prezzo scritto fisso dal dentista — gratis su WhatsApp.
+696|Perché un listino non va bene per ogni bocca, cosa include un preventivo onesto e come ottenere un prezzo scritto fisso dal dentista su WhatsApp.
 697|Prezzo %(treatment)s Turchia 2026 — Preventivo Scritto Fisso
-698|%(treatment)s a Istanbul: cosa decide il prezzo, cosa include un preventivo onesto e come ottenere un preventivo scritto fisso dal dentista — gratis su WhatsApp.
+698|%(treatment)s a Istanbul: cosa decide il prezzo, cosa include un preventivo onesto e come ottenere un preventivo scritto fisso dal dentista su WhatsApp.
 699|Cure Dentali a Istanbul 2026 — Impianti, Faccette, Corone
-700|Impianti, faccette, corone in zirconia, All-on-4, devitalizzazione e sbiancamento a Istanbul — come funziona, quanto restare e per chi. Valutazione gratuita.
+700|Impianti, faccette, corone in zirconia, All-on-4, devitalizzazione e sbiancamento a Istanbul — come funziona, quanto restare e per chi.
 701|Salviamo prima i vostri denti: devitalizzazioni, otturazioni, faccette poco invasive — impianti solo se un dente non si salva. 35+ anni, ★ %(rating)s su Google.
 702|Il vostro dente può essere salvato prima?
 703|Prima di qualsiasi impianto, corona o faccetta, la dentista verifica se il vostro dente naturale può essere conservato — con una devitalizzazione, un'otturazione o il composito. Un dente sano perso non ricresce.

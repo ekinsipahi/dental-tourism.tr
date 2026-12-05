@@ -105,7 +105,7 @@ Turkey — and Istanbul in particular — offers all three, which is why it is o
             "lead": "Dental tourism in Turkey is more than a cheap smile. At our dental clinic in Istanbul you get an "
                     "experienced dentist, a real diagnosis and a treatment plan made only for you.",
             "meta_title": "Dental Care in Turkey 2026 — Dentist-Led Clinic, ★{rating}",
-            "meta_description": "Dental treatment in Turkey without the sales team: examination by the dentist, a written plan and fixed quote, open 7 days in Istanbul. Free WhatsApp assessment.",
+            "meta_description": "Dental treatment in Turkey without the sales team: examination by the dentist, a written plan and fixed quote, open 7 days in Istanbul. WhatsApp assessment.",
             "body": """## Why patients choose a dental clinic in Turkey
 
 Turkey combines experienced dentists, modern clinics and very affordable treatment. Many of our patients come from the UK, Germany and the Netherlands and fly home after about a week.
@@ -286,7 +286,7 @@ A luxury waiting room does not make a better dentist. What you should expect fro
             "h1": "Dental clinic in Istanbul, Turkey — Şişli, near Taksim",
             "lead": "Our dental clinic is in central Şişli, close to Nişantaşı and Mecidiyeköy and a short ride from Taksim. Easy to reach from every district of Istanbul — and open 7 days a week.",
             "meta_title": "Dental Clinic in Istanbul ★{rating} — Şişli, Near Taksim, 7 Days",
-            "meta_description": "Family dental clinic in central Şişli, two metro stops from Taksim, open 7 days a week. 35+ years' experience, fixed written quotes. Free assessment on WhatsApp.",
+            "meta_description": "Family dental clinic in central Şişli, two metro stops from Taksim, open 7 days a week. 35+ years' experience, fixed written quotes. Assessment on WhatsApp.",
             "body": """## How to reach us in Istanbul
 
 The nearest metro station is Şişli-Mecidiyeköy (M2 and M7), about 900 metres from the clinic. From Taksim it is two stops on the M2; from Zeytinburnu, Beşiktaş or Kadıköy you can reach us by metro, tram, metrobus or ferry.
@@ -551,7 +551,7 @@ Discussions about the best dental tourism countries on Reddit agree on one thing
             "lead": "Implant placement, extractions and wisdom tooth removal are minor surgical procedures done under local "
                     "anaesthesia. We plan every operation with 3D imaging (CBCT) — and an implant is always the last resort.",
             "meta_title": "Dental Surgery in Turkey — Implants & Wisdom Teeth, 3D-Planned",
-            "meta_description": "Implant placement, extractions and wisdom teeth in Istanbul, planned with 3D imaging by a dentist trained in oral and maxillofacial radiology. Free assessment.",
+            "meta_description": "Implant placement, extractions and wisdom teeth in Istanbul, planned with 3D imaging by a dentist trained in oral and maxillofacial radiology.",
             "body": """## Which dental surgery do we perform?
 
 - Dental implant placement with 3D planning

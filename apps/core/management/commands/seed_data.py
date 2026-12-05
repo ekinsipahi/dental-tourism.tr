@@ -128,7 +128,7 @@ class Command(BaseCommand):
                            "follows up every patient — from the first WhatsApp message to aftercare at home.",
             "meta_title": "Dr. Devrim Sipahi — Dental Clinic in Şişli, Istanbul",
             "meta_description": "Dental clinic of Dr. Devrim Sipahi in Şişli, Istanbul. Ethical treatment, "
-                                "transparent diagnosis, fixed prices. Free assessment via WhatsApp.",
+                                "transparent diagnosis, fixed prices. Assessment via WhatsApp.",
             "city": city, "district": "Şişli", "neighborhood": "Osmanbey",
             "address": "Abide-i Hürriyet Cd No:148 D:11 Kat 4, 34360 Şişli/İstanbul", "postal_code": "34360",
             "street_address": "Merkez, Abide-i Hürriyet Cd No:148 D:11 kat 4",   # şema için; Google İşletme Profili yazımı

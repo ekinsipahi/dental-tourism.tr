@@ -5,7 +5,7 @@ Tüm programatik SEO sayfalarının ortak bileşenleri:
   * Güven / backlink    — ana sayfa, hakkımızda, yorumlar, Instagram, Google profili ve
                           PROFILE_SITES (drdevrim.com, devrimbirikensipahi.com.tr) → /<dil>/ yolu ile.
   * Nöromarketing       — otorite (hekim yüzü + unvan), sosyal kanıt (gerçek puan / yorum sayısı),
-                          karşılıklılık (ücretsiz değerlendirme), küçük ilk adım (fotoğraf gönder),
+                          karşılıklılık (ön değerlendirme), küçük ilk adım (fotoğraf gönder),
                           etik kayıptan kaçınma (sağlıklı dişi kaybetme), bilişsel kolaylık (3 adım),
                           persona'ya göre ana mesaj. Sahte aciliyet / sahte kıtlık KULLANILMAZ.
 """

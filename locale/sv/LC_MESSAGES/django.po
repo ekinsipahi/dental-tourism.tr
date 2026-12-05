@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: dentaltourism.tr\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-19 21:33+0300\n"
+"POT-Creation-Date: 2026-12-05 22:15+0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -33,12 +33,12 @@ msgstr ""
 
 #: apps/blog/views.py:123 apps/blog/views.py:153 apps/blog/views.py:224
 #: apps/clinics/views.py:44 apps/clinics/views.py:107
-#: apps/clinics/views.py:184 apps/core/views.py:152 apps/seo/area_views.py:110
-#: apps/seo/area_views.py:133 apps/seo/common.py:52 apps/seo/guide_views.py:39
-#: apps/seo/guide_views.py:89 apps/seo/package_views.py:72
-#: apps/seo/package_views.py:117 apps/seo/package_views.py:160
+#: apps/clinics/views.py:184 apps/core/views.py:152 apps/seo/area_views.py:114
+#: apps/seo/area_views.py:137 apps/seo/common.py:52 apps/seo/guide_views.py:39
+#: apps/seo/guide_views.py:92 apps/seo/package_views.py:72
+#: apps/seo/package_views.py:120 apps/seo/package_views.py:167
 #: apps/seo/views.py:73 apps/seo/views.py:117 apps/seo/views.py:149
-#: apps/treatments/views.py:27 apps/treatments/views.py:98
+#: apps/treatments/views.py:27 apps/treatments/views.py:116
 #: templates/404.html:8 templates/components/navbar.html:5
 msgid "Home"
 msgstr "Hem"
@@ -241,8 +241,9 @@ msgid "I would like to learn more."
 msgstr "Jag vill veta mer."
 
 #: apps/core/context_processors.py:77
-msgid "Hello, I would like a free consultation."
-msgstr "Hej, jag vill gärna ha en kostnadsfri konsultation."
+#| msgid "Hello, I would like a free consultation."
+msgid "Hello, I would like a consultation."
+msgstr "Hej, jag vill gärna ha en konsultation."
 
 #: apps/core/context_processors.py:105
 msgid "Hello, I would like to talk to you on a WhatsApp call."
@@ -346,13 +347,15 @@ msgstr ""
 #: apps/core/templatetags/site_tags.py:170
 #: apps/core/templatetags/site_tags.py:174
 #: templates/home/sections/hero.html:179
-msgid "Ask any question — free"
-msgstr "Ställ vilken fråga som helst — kostnadsfritt"
+#| msgid "Ask a question"
+msgid "Ask any question"
+msgstr "Ställ vilken fråga som helst"
 
 #: apps/core/templatetags/site_tags.py:173
 #: templates/home/sections/hero.html:14
-msgid "Get a free price quote"
-msgstr "Kostnadsfri prisoffert"
+#| msgid "Get a free price quote"
+msgid "Get a price quote"
+msgstr "Prisoffert"
 
 #: apps/core/templatetags/site_tags.py:173
 #: templates/home/sections/hero.html:125
@@ -365,7 +368,7 @@ msgid "Book now"
 msgstr "Boka nu"
 
 #: apps/core/templatetags/site_tags.py:181
-#: templates/components/results.html:30 templates/home/sections/hero.html:103
+#: templates/components/results.html:31 templates/home/sections/hero.html:103
 msgid "Ask a question"
 msgstr "Ställ en fråga"
 
@@ -551,8 +554,9 @@ msgid "Please check the form and try again."
 msgstr "Kontrollera formuläret och försök igen."
 
 #: apps/core/views.py:178
-msgid "Free Dental Assessment on WhatsApp — Answered by the Dentist"
-msgstr "Gratis Tandbedömning via WhatsApp — Tandläkaren Svarar"
+#| msgid "Free Dental Assessment on WhatsApp — Answered by the Dentist"
+msgid "Dental Assessment on WhatsApp — Answered by the Dentist"
+msgstr "Tandbedömning via WhatsApp — Tandläkaren Svarar"
 
 #: apps/core/views.py:179
 msgid ""
@@ -637,7 +641,7 @@ msgstr ""
 msgid "How much does treatment cost?"
 msgstr "Vad kostar behandlingen?"
 
-#: apps/seo/area_views.py:72 apps/seo/package_views.py:191
+#: apps/seo/area_views.py:72 apps/seo/package_views.py:198
 msgid ""
 "Send your photos or X-ray on WhatsApp. After the dentist has reviewed your "
 "case you receive a personal plan with a fixed written quote — we never "
@@ -647,28 +651,31 @@ msgstr ""
 "ditt fall får du en personlig plan med skriftligt fast pris – vi publicerar "
 "aldrig standardpriser."
 
-#: apps/seo/area_views.py:87
+#: apps/seo/area_views.py:89
 #, python-format
 msgid "Dental clinic near %(area)s, Istanbul"
 msgstr "Tandklinik nära %(area)s, Istanbul"
 
-#: apps/seo/area_views.py:88
+#: apps/seo/area_views.py:90
 #, python-format
 msgid "Dentist near %(area)s ★%(rating)s — Family Clinic, Open 7 Days"
 msgstr "Tandläkare nära %(area)s ★%(rating)s — Familjeklinik, 7 Dagar"
 
-#: apps/seo/area_views.py:89
+#: apps/seo/area_views.py:91
 #, python-format
+#| msgid ""
+#| "Dentist near %(area)s: our family clinic in Şişli is %(km)s km away, open 7 "
+#| "days. 35+ years' experience, ★ %(rating)s on Google. Free WhatsApp "
+#| "assessment."
 msgid ""
 "Dentist near %(area)s: our family clinic in Şişli is %(km)s km away, open 7 "
-"days. 35+ years' experience, ★ %(rating)s on Google. Free WhatsApp "
-"assessment."
+"days. 35+ years' experience, ★ %(rating)s on Google. WhatsApp assessment."
 msgstr ""
 "Tandläkare nära %(area)s: vår familjeklinik i Şişli ligger %(km)s km bort, "
-"öppet 7 dagar. 35+ års erfarenhet, ★ %(rating)s på Google. Gratis bedömning "
-"via WhatsApp."
+"öppet 7 dagar. 35+ års erfarenhet, ★ %(rating)s på Google. Bedömning via "
+"WhatsApp."
 
-#: apps/seo/area_views.py:91
+#: apps/seo/area_views.py:93
 #, python-format
 msgid ""
 "Our family dental clinic in Şişli is about %(km)s km from %(area)s. Dr. "
@@ -679,26 +686,29 @@ msgstr ""
 "Devrim och hennes son Dt. Ekin Sipahi undersöker och behandlar varje patient"
 " personligen."
 
-#: apps/seo/area_views.py:94
+#: apps/seo/area_views.py:96
 #, python-format
 msgid "Dental clinic in %(area)s, Istanbul"
 msgstr "Tandklinik i %(area)s, Istanbul"
 
-#: apps/seo/area_views.py:95
+#: apps/seo/area_views.py:97
 #, python-format
 msgid "Dentist in %(area)s ★%(rating)s — Family Clinic, Open 7 Days"
 msgstr "Tandläkare i %(area)s ★%(rating)s — Familjeklinik, Öppet 7 Dagar"
 
-#: apps/seo/area_views.py:96
+#: apps/seo/area_views.py:98
 #, python-format
+#| msgid ""
+#| "Family dental clinic in %(area)s, Istanbul: 35+ years' experience, ★ "
+#| "%(rating)s on Google, open 7 days a week. Free assessment on WhatsApp."
 msgid ""
 "Family dental clinic in %(area)s, Istanbul: 35+ years' experience, ★ "
-"%(rating)s on Google, open 7 days a week. Free assessment on WhatsApp."
+"%(rating)s on Google, open 7 days a week. Assessment on WhatsApp."
 msgstr ""
 "Familjetandklinik i %(area)s, Istanbul: 35+ års erfarenhet, ★ %(rating)s på "
-"Google, öppet 7 dagar i veckan. Gratis bedömning via WhatsApp."
+"Google, öppet 7 dagar i veckan. Bedömning via WhatsApp."
 
-#: apps/seo/area_views.py:98
+#: apps/seo/area_views.py:100
 #, python-format
 msgid ""
 "Our family dental clinic is in %(area)s, Istanbul. Dr. Devrim and her son "
@@ -707,25 +717,25 @@ msgstr ""
 "Vår familjetandklinik ligger i %(area)s, Istanbul. Dr. Devrim och hennes son"
 " Dt. Ekin Sipahi undersöker och behandlar varje patient personligen."
 
-#: apps/seo/area_views.py:110 apps/seo/area_views.py:114
-#: apps/seo/area_views.py:133 apps/seo/area_views.py:140
+#: apps/seo/area_views.py:114 apps/seo/area_views.py:118
+#: apps/seo/area_views.py:137 apps/seo/area_views.py:144
 #: templates/guides/detail.html:39
 msgid "Dental clinic by district"
 msgstr "Tandklinik per stadsdel"
 
-#: apps/seo/area_views.py:127
+#: apps/seo/area_views.py:131
 msgid ""
 "Dental clinic near you in Istanbul: Şişli, Nişantaşı, Taksim, Levent and "
 "more"
 msgstr ""
 "Tandklinik nära dig i Istanbul: Şişli, Nişantaşı, Taksim, Levent och fler"
 
-#: apps/seo/area_views.py:129
+#: apps/seo/area_views.py:133
 #, python-format
 msgid "Dentist near Şişli, Nişantaşı, Taksim & Levent ★%(rating)s"
 msgstr "Tandläkare nära Şişli, Nişantaşı, Taksim & Levent ★%(rating)s"
 
-#: apps/seo/area_views.py:130
+#: apps/seo/area_views.py:134
 #, python-format
 msgid ""
 "Family dental clinic in Şişli, Istanbul: 35+ years, ★ %(rating)s on Google, "
@@ -735,7 +745,7 @@ msgstr ""
 "Familjeklinik i Şişli, Istanbul: 35+ år, ★ %(rating)s på Google, öppet 7 "
 "dagar. Avstånd och väg från Nişantaşı, Taksim, Beşiktaş, Levent och fler."
 
-#: apps/seo/area_views.py:141
+#: apps/seo/area_views.py:145
 msgid ""
 "Our family dental clinic is in Şişli, close to Nişantaşı, Mecidiyeköy and "
 "the M2 metro line. Choose your district to see the distance and the easiest "
@@ -859,15 +869,15 @@ msgstr "Guider om Tandturism 2026 — Turkiet & Istanbul"
 
 #: apps/seo/guide_views.py:36
 msgid ""
-"Choosing a clinic, reviews, safety, travel, guarantee and aftercare — honest"
-" guides to dental treatment in Turkey, written by dentists in Istanbul."
+"Choosing a clinic, reviews, safety, travel and aftercare — honest guides to "
+"dental treatment in Turkey, written by dentists in Istanbul."
 msgstr ""
-"Välja klinik, omdömen, säkerhet, resa, garanti och eftervård — ärliga guider"
-" om tandvård i Turkiet, skrivna av tandläkare i Istanbul."
+"Val av klinik, omdömen, säkerhet, resa och eftervård: ärliga guider om "
+"tandbehandling i Turkiet, skrivna av tandläkare i Istanbul."
 
-#: apps/seo/guide_views.py:39 apps/seo/guide_views.py:89
+#: apps/seo/guide_views.py:39 apps/seo/guide_views.py:92
 #: templates/components/footer.html:34 templates/components/navbar.html:49
-#: templates/components/navbar.html:95
+#: templates/components/navbar.html:95 templates/treatments/detail.html:59
 msgid "Guides"
 msgstr "Guider"
 
@@ -883,7 +893,7 @@ msgstr ""
 "Allt du behöver för att bestämma dig tryggt – skrivet av en tandläkare, utan"
 " säljsnack."
 
-#: apps/seo/guide_views.py:105
+#: apps/seo/guide_views.py:108
 msgid "Guide"
 msgstr "Guide"
 
@@ -984,8 +994,8 @@ msgstr ""
 " röntgen, med fast skriftlig offert och eftervård hemma."
 
 #: apps/seo/package_views.py:72 apps/seo/package_views.py:84
-#: apps/seo/package_views.py:117 apps/seo/package_views.py:125
-#: apps/seo/package_views.py:160 apps/seo/package_views.py:169
+#: apps/seo/package_views.py:120 apps/seo/package_views.py:128
+#: apps/seo/package_views.py:167 apps/seo/package_views.py:176
 #: templates/components/footer.html:39 templates/components/footer.html:40
 #: templates/components/navbar.html:93
 msgid "Dental packages"
@@ -1016,25 +1026,29 @@ msgstr "%(treatment)s Paket Istanbul — Planerat efter Din Röntgen"
 
 #: apps/seo/package_views.py:112
 #, python-format
+#| msgid ""
+#| "%(treatment)s package in Istanbul: examination, treatment and aftercare "
+#| "planned around your case and travel dates. Fixed written quote, free "
+#| "WhatsApp assessment."
 msgid ""
 "%(treatment)s package in Istanbul: examination, treatment and aftercare "
-"planned around your case and travel dates. Fixed written quote, free "
-"WhatsApp assessment."
+"planned around your case and travel dates. Fixed written quote, WhatsApp "
+"assessment."
 msgstr ""
 "%(treatment)s-paket i Istanbul: undersökning, behandling och eftervård "
-"planerade efter ditt fall och dina resdatum. Fast offert, gratis bedömning."
+"planerade efter ditt fall och dina resdatum. Fast offert."
 
-#: apps/seo/package_views.py:147
+#: apps/seo/package_views.py:153
 #, python-format
 msgid "Dental holiday packages from %(country)s to Istanbul"
 msgstr "Tandresor från %(country)s till Istanbul"
 
-#: apps/seo/package_views.py:155
+#: apps/seo/package_views.py:161
 #, python-format
 msgid "%(country)s to Istanbul for Dental Treatment — 2026 Guide"
 msgstr "Tandvård i Istanbul från %(country)s — Guide 2026"
 
-#: apps/seo/package_views.py:156
+#: apps/seo/package_views.py:162
 #, python-format
 msgid ""
 "Travelling from %(country)s for dental treatment? Flight time, how many "
@@ -1044,7 +1058,7 @@ msgstr ""
 "Reser du från %(country)s för tandvård? Flygtid, hur många resor som behövs,"
 " vad ett rättvist paket innehåller och hur eftervården fungerar hemma."
 
-#: apps/seo/package_views.py:167
+#: apps/seo/package_views.py:174
 #, python-format
 msgid ""
 "Planning dental treatment in Istanbul from %(country)s? Flight times, how "
@@ -1053,7 +1067,7 @@ msgstr ""
 "Planerar du tandvård i Istanbul från %(country)s? Flygtider, antal resor och"
 " vad ett personligt paket innehåller."
 
-#: apps/seo/package_views.py:178
+#: apps/seo/package_views.py:185
 msgid ""
 "We plan treatment to keep the number of trips to a minimum — often one "
 "longer stay, with implants scheduled so that the second visit is short."
@@ -1061,7 +1075,7 @@ msgstr ""
 "Vi planerar behandlingen för så få resor som möjligt – ofta en längre "
 "vistelse, med implantat planerade så att det andra besöket blir kort."
 
-#: apps/seo/package_views.py:180
+#: apps/seo/package_views.py:187
 msgid ""
 "Crowns, veneers and most other treatments need one trip of about a week; "
 "implants usually need two short trips a few months apart."
@@ -1070,28 +1084,28 @@ msgstr ""
 "ungefär en vecka; implantat oftast två korta resor med några månaders "
 "mellanrum."
 
-#: apps/seo/package_views.py:183
+#: apps/seo/package_views.py:190
 #, python-format
 msgid "How long is the flight from %(country)s to Istanbul?"
 msgstr "Hur lång är flygresan från %(country)s till Istanbul?"
 
-#: apps/seo/package_views.py:184
+#: apps/seo/package_views.py:191
 #, python-format
 msgid ""
 "About %(hours)s hours, depending on your departure airport and connection."
 msgstr "Cirka %(hours)s timmar, beroende på avreseflygplats och anslutning."
 
-#: apps/seo/package_views.py:186
+#: apps/seo/package_views.py:193
 #, python-format
 msgid "How many trips will I need from %(country)s?"
 msgstr "Hur många resor behöver jag från %(country)s?"
 
-#: apps/seo/package_views.py:187
+#: apps/seo/package_views.py:194
 #, python-format
 msgid "What happens when I am back in %(country)s?"
 msgstr "Vad händer när jag är tillbaka i %(country)s?"
 
-#: apps/seo/package_views.py:188
+#: apps/seo/package_views.py:195
 msgid ""
 "Follow-up continues on WhatsApp and email. If needed we coordinate with a "
 "local dentist and guide you by video call — you are never left alone."
@@ -1100,7 +1114,7 @@ msgstr ""
 "en lokal tandläkare och vägleder dig via videosamtal – du lämnas aldrig "
 "ensam."
 
-#: apps/seo/package_views.py:190
+#: apps/seo/package_views.py:197
 msgid "How do I get a price for my dental package?"
 msgstr "Hur får jag ett pris för mitt tandpaket?"
 
@@ -1116,17 +1130,19 @@ msgstr "%(treatment)s i %(city)s – personlig plan"
 
 #: apps/seo/views.py:68
 #, python-format
+#| msgid ""
+#| "Compare %(treatment)s in %(city)s: affordable personal quotes, stay "
+#| "duration, dentist experience and patient reviews. Free consultation on "
+#| "WhatsApp."
 msgid ""
 "Compare %(treatment)s in %(city)s: affordable personal quotes, stay "
-"duration, dentist experience and patient reviews. Free consultation on "
-"WhatsApp."
+"duration, dentist experience and patient reviews. Consultation on WhatsApp."
 msgstr ""
 "Jämför %(treatment)s i %(city)s: prisvärda personliga offerter, vistelsens "
-"längd, tandläkarens erfarenhet och patientomdömen. Kostnadsfri rådgivning på"
-" WhatsApp."
+"längd, tandläkarens erfarenhet och patientomdömen. Rådgivning på WhatsApp."
 
 #: apps/seo/views.py:73 apps/treatments/views.py:27
-#: apps/treatments/views.py:98 templates/404.html:8
+#: apps/treatments/views.py:116 templates/404.html:8
 #: templates/components/footer.html:29 templates/components/navbar.html:18
 #: templates/components/navbar.html:89 templates/treatments/list.html:6
 msgid "Treatments"
@@ -1192,16 +1208,19 @@ msgid "Dental Prices in Turkey 2026 — What Really Decides the Cost"
 msgstr "Tandläkarpriser Turkiet 2026 — Vad som Verkligen Styr Kostnaden"
 
 #: apps/seo/views.py:113
+#| msgid ""
+#| "Why one price list can't fit every mouth, what a fair quote includes and how"
+#| " to get a fixed written price from the dentist — free on WhatsApp."
 msgid ""
 "Why one price list can't fit every mouth, what a fair quote includes and how"
-" to get a fixed written price from the dentist — free on WhatsApp."
+" to get a fixed written price from the dentist on WhatsApp."
 msgstr ""
 "Varför en prislista inte passar alla munnar, vad en rättvis offert "
-"innehåller och hur du får ett fast skriftligt pris av tandläkaren — gratis "
-"via WhatsApp."
+"innehåller och hur du får ett fast skriftligt pris av tandläkaren via "
+"WhatsApp."
 
 #: apps/seo/views.py:117 apps/seo/views.py:120 apps/seo/views.py:149
-#: apps/seo/views.py:157 templates/components/footer.html:31
+#: apps/seo/views.py:158 templates/components/footer.html:31
 #: templates/components/navbar.html:59 templates/components/navbar.html:99
 msgid "Prices"
 msgstr "Priser"
@@ -1230,15 +1249,18 @@ msgstr "%(treatment)s Pris Turkiet 2026 — Fast Skriftlig Offert"
 
 #: apps/seo/views.py:144
 #, python-format
+#| msgid ""
+#| "%(treatment)s in Istanbul: what decides the cost, what a fair quote includes"
+#| " and how to get a fixed written quote from the dentist — free on WhatsApp."
 msgid ""
 "%(treatment)s in Istanbul: what decides the cost, what a fair quote includes"
-" and how to get a fixed written quote from the dentist — free on WhatsApp."
+" and how to get a fixed written quote from the dentist on WhatsApp."
 msgstr ""
 "%(treatment)s i Istanbul: vad som styr priset, vad en rättvis offert "
-"innehåller och hur du får en fast skriftlig offert av tandläkaren — gratis "
-"via WhatsApp."
+"innehåller och hur du får en fast skriftlig offert av tandläkaren via "
+"WhatsApp."
 
-#: apps/seo/views.py:158
+#: apps/seo/views.py:159
 #, python-format
 msgid ""
 "What affects the price of %(treatment)s, what is included — and how to get "
@@ -1252,16 +1274,18 @@ msgid "Dental Treatments in Istanbul 2026 — Implants, Veneers, Crowns"
 msgstr "Tandbehandlingar i Istanbul 2026 — Implantat, Skalfasader, Kronor"
 
 #: apps/treatments/views.py:20
+#| msgid ""
+#| "Implants, veneers, zirconia crowns, All-on-4, root canal and whitening in "
+#| "Istanbul — how each works, how long you stay and who it suits. Free "
+#| "assessment."
 msgid ""
 "Implants, veneers, zirconia crowns, All-on-4, root canal and whitening in "
-"Istanbul — how each works, how long you stay and who it suits. Free "
-"assessment."
+"Istanbul — how each works, how long you stay and who it suits."
 msgstr ""
 "Implantat, skalfasader, zirkoniakronor, All-on-4, rotbehandling och blekning"
-" i Istanbul — hur det går till, hur länge du stannar och för vem. Gratis "
-"bedömning."
+" i Istanbul — hur det går till, hur länge du stannar och för vem."
 
-#: apps/treatments/views.py:90
+#: apps/treatments/views.py:108
 #, python-format
 msgid "%(treatment)s in Istanbul — Procedure & Personal Plan"
 msgstr "%(treatment)s i Istanbul – behandling och personlig plan"
@@ -1332,8 +1356,9 @@ msgstr[1] "%(n)s Google-omdömen"
 
 #: templates/about.html:12 templates/components/footer.html:7
 #: templates/pseo/_hero.html:11
-msgid "Send a photo — free assessment"
-msgstr "Skicka en bild – kostnadsfri bedömning"
+#| msgid "Send a photo — free assessment"
+msgid "Send a photo for an assessment"
+msgstr "Skicka en bild för en bedömning"
 
 #: templates/about.html:13 templates/base.html:69
 #: templates/components/cta.html:25 templates/pseo/_hero.html:12
@@ -1822,7 +1847,6 @@ msgstr "Examen"
 
 #: templates/clinics/doctor.html:29
 #, python-format
-#| msgid "Everything about %(name)s"
 msgid "Articles by %(name)s"
 msgstr "Artiklar av %(name)s"
 
@@ -1915,11 +1939,11 @@ msgstr "Fråga tandläkaren om allt — innan du bestämmer dig"
 
 #: templates/components/cta.html:8
 msgid ""
-"Materials, guarantees, what happens if something goes wrong: you get honest "
+"Materials, follow-up, what happens if something goes wrong: you get honest "
 "answers directly from the dentist, not a call centre."
 msgstr ""
-"Material, garantier, vad som händer om något går fel: ärliga svar direkt "
-"från tandläkaren, inte från ett callcenter."
+"Material, uppföljning, vad som händer om något går fel: du får ärliga svar "
+"direkt från tandläkaren, inte från ett callcenter."
 
 #: templates/components/cta.html:10
 msgid "Request a private consultation"
@@ -1955,8 +1979,9 @@ msgid ""
 msgstr "Berätta dina resedatum så planerar vi dina besök runt dem."
 
 #: templates/components/cta.html:19
-msgid "Free assessment — no obligation"
-msgstr "Kostnadsfri bedömning — utan förpliktelser"
+#| msgid "Free assessment — no obligation"
+msgid "Assessment — no obligation"
+msgstr "Bedömning — utan förpliktelser"
 
 #: templates/components/cta.html:20
 msgid ""
@@ -2026,7 +2051,7 @@ msgstr "Tandpaket efter behandling"
 
 #: templates/components/navbar.html:38 templates/packages/index.html:20
 #: templates/packages/origin.html:35 templates/seo/treatment_city.html:15
-#: templates/seo/treatment_price.html:26 templates/treatments/detail.html:16
+#: templates/seo/treatment_price.html:25 templates/treatments/detail.html:16
 #, python-format
 msgid "%(name)s package"
 msgstr "%(name)s – paket"
@@ -2065,8 +2090,9 @@ msgid "Change language"
 msgstr "Byt språk"
 
 #: templates/components/navbar.html:81
-msgid "Get a free quote"
-msgstr "Kostnadsfri offert"
+#| msgid "Get a free quote"
+msgid "Get a quote"
+msgstr "Offert"
 
 #: templates/components/navbar.html:81
 msgid "Private consultation"
@@ -2079,8 +2105,9 @@ msgid "Personal treatment plan"
 msgstr "Personlig behandlingsplan"
 
 #: templates/components/navbar.html:81 templates/contact.html:6
-msgid "Free consultation"
-msgstr "Kostnadsfri konsultation"
+#| msgid "Free consultation"
+msgid "Consultation"
+msgstr "Konsultation"
 
 #: templates/components/navbar.html:83
 msgid "Menu"
@@ -2102,27 +2129,33 @@ msgstr ""
 "Varje bild visar en riktig patient på vår klinik, publicerad med samtycke. "
 "Dra för att jämföra."
 
-#: templates/components/results.html:14 templates/home/sections/hero.html:63
+#: templates/components/results.html:9
+msgid ""
+"Natural shades and shapes, matched to each face. Not bright-white teeth."
+msgstr ""
+"Naturlig färg och form, anpassad efter ansiktet. Inte kritvita tänder."
+
+#: templates/components/results.html:15 templates/home/sections/hero.html:63
 #: templates/home/sections/hero.html:66
 msgid "After"
 msgstr "Efter"
 
-#: templates/components/results.html:15 templates/home/sections/hero.html:62
+#: templates/components/results.html:16 templates/home/sections/hero.html:62
 #: templates/home/sections/hero.html:65
 msgid "Before"
 msgstr "Före"
 
-#: templates/components/results.html:16 templates/home/sections/hero.html:62
+#: templates/components/results.html:17 templates/home/sections/hero.html:62
 #: templates/home/sections/hero.html:65
 msgid "BEFORE"
 msgstr "FÖRE"
 
-#: templates/components/results.html:17 templates/home/sections/hero.html:63
+#: templates/components/results.html:18 templates/home/sections/hero.html:63
 #: templates/home/sections/hero.html:66
 msgid "AFTER"
 msgstr "EFTER"
 
-#: templates/components/results.html:20
+#: templates/components/results.html:21
 msgid "Drag to compare before and after"
 msgstr "Dra för att jämföra före och efter"
 
@@ -2171,7 +2204,9 @@ msgstr "%(d)s dagar i Istanbul"
 msgid "Details"
 msgstr "Detaljer"
 
-#: templates/components/videos.html:5 templates/home/sections/hero.html:111
+#: templates/components/video_embed.html:7
+#: templates/components/video_embed.html:9 templates/components/videos.html:5
+#: templates/home/sections/hero.html:111
 #, python-format
 msgid "%(name)s — patient video review"
 msgstr "%(name)s — videoomdöme från patient"
@@ -2188,8 +2223,9 @@ msgstr ""
 "skicka ett meddelande."
 
 #: templates/contact.html:7
-msgid "Get your free treatment plan"
-msgstr "Få din kostnadsfria behandlingsplan"
+#| msgid "Get your free treatment plan"
+msgid "Get your treatment plan"
+msgstr "Få din behandlingsplan"
 
 #: templates/contact.html:8
 msgid ""
@@ -2203,9 +2239,9 @@ msgstr ""
 msgid "Fastest reply — usually within 30 minutes during clinic hours."
 msgstr "Snabbast svar — oftast inom 30 minuter under klinikens öppettider."
 
-#: templates/contact.html:19
-msgid "Why is it free?"
-msgstr "Varför kostnadsfritt?"
+#: templates/contact.html:19 templates/home/sections/how.html:5
+msgid "How it works"
+msgstr "Så fungerar det"
 
 #: templates/contact.html:19
 msgid "No commitment required"
@@ -2248,8 +2284,9 @@ msgid "From our dentists"
 msgstr "Från våra tandläkare"
 
 #: templates/home/sections/contact.html:7
-msgid "Free initial evaluation"
-msgstr "Kostnadsfri första bedömning"
+#| msgid "Free initial evaluation"
+msgid "Initial evaluation"
+msgstr "Första bedömning"
 
 #: templates/home/sections/contact.html:8
 msgid "Let us call you"
@@ -2305,8 +2342,9 @@ msgstr ""
 "är priset du betalar."
 
 #: templates/home/sections/hero.html:12 templates/home/sections/hero.html:205
-msgid "Free assessment — WhatsApp"
-msgstr "Kostnadsfri bedömning — WhatsApp"
+#| msgid "Free assessment — WhatsApp"
+msgid "Assessment — WhatsApp"
+msgstr "Bedömning — WhatsApp"
 
 #: templates/home/sections/hero.html:27
 #, python-format
@@ -2548,12 +2586,12 @@ msgid "are you ready?"
 msgstr "är du redo?"
 
 #: templates/home/sections/hero.html:157
+#| msgid ""
+#| "Free evaluation, personal treatment plan, fixed price. Reply within 24 "
+#| "hours."
 msgid ""
-"Free evaluation, personal treatment plan, fixed price. Reply within 24 "
-"hours."
-msgstr ""
-"Kostnadsfri bedömning, personlig behandlingsplan, fast pris. Svar inom 24 "
-"timmar."
+"Evaluation, personal treatment plan, fixed price. Reply within 24 hours."
+msgstr "Bedömning, personlig behandlingsplan, fast pris. Svar inom 24 timmar."
 
 #: templates/home/sections/hero.html:160
 msgid "Book an appointment"
@@ -2614,10 +2652,6 @@ msgstr "Egna tänder räddas först"
 #: templates/home/sections/hero.html:201
 msgid "One dentist — full responsibility"
 msgstr "En tandläkare — fullt ansvar"
-
-#: templates/home/sections/how.html:5
-msgid "How it works"
-msgstr "Så fungerar det"
 
 #: templates/home/sections/how.html:6
 msgid "From the first message to your new smile"
@@ -2885,7 +2919,7 @@ msgstr "Läs omdömen på Google och Trustpilot – och hur kliniken svarar"
 msgid "Never accept a plan before anyone has examined your teeth"
 msgstr "Acceptera aldrig en plan innan någon har undersökt dina tänder"
 
-#: templates/packages/treatment.html:36 templates/seo/treatment_price.html:26
+#: templates/packages/treatment.html:36 templates/seo/treatment_price.html:25
 #, python-format
 msgid "Everything about %(name)s"
 msgstr "Allt om %(name)s"
@@ -2896,12 +2930,12 @@ msgid "%(name)s cost in Turkey"
 msgstr "%(name)s – pris i Turkiet"
 
 #: templates/packages/treatment.html:52 templates/seo/treatment_city.html:29
-#: templates/treatments/detail.html:59
+#: templates/treatments/detail.html:61 templates/treatments/detail.html:62
 msgid "What patients say"
 msgstr "Vad patienterna säger"
 
 #: templates/packages/treatment.html:53 templates/seo/treatment_city.html:31
-#: templates/seo/treatment_price.html:40 templates/treatments/detail.html:70
+#: templates/seo/treatment_price.html:39 templates/treatments/detail.html:73
 msgid "Related treatments"
 msgstr "Relaterade behandlingar"
 
@@ -2982,7 +3016,7 @@ msgstr ""
 "Din budget går dit den gör nytta — till din behandling. Det finns även mer "
 "prisvärda alternativ; fråga bara."
 
-#: templates/pseo/_price_note.html:7 templates/seo/treatment_price.html:31
+#: templates/pseo/_price_note.html:7 templates/seo/treatment_price.html:30
 msgid "Ask for my price on WhatsApp"
 msgstr "Fråga om mitt pris på WhatsApp"
 
@@ -3104,8 +3138,9 @@ msgstr[0] "%(n)s klinik"
 msgstr[1] "%(n)s kliniker"
 
 #: templates/seo/treatment_city.html:14 templates/treatments/detail.html:15
-msgid "Free assessment on WhatsApp"
-msgstr "Kostnadsfri bedömning på WhatsApp"
+#| msgid "Free assessment on WhatsApp"
+msgid "Assessment on WhatsApp"
+msgstr "Bedömning på WhatsApp"
 
 #: templates/seo/treatment_city.html:20
 #, python-format
@@ -3150,14 +3185,10 @@ msgid "Treatment by the dentist personally"
 msgstr "Behandling personligen av tandläkaren"
 
 #: templates/seo/treatment_price.html:22
-msgid "Written guarantee information"
-msgstr "Skriftlig garantiinformation"
-
-#: templates/seo/treatment_price.html:23
 msgid "Aftercare on WhatsApp"
 msgstr "Eftervård på WhatsApp"
 
-#: templates/seo/treatment_price.html:25
+#: templates/seo/treatment_price.html:24
 msgid ""
 "Dental work is more than a Hollywood smile. We recommend only what you "
 "really need — that is also the most affordable plan."
@@ -3223,7 +3254,7 @@ msgstr "Lokal"
 msgid "Clinics offering this treatment"
 msgstr "Kliniker som erbjuder denna behandling"
 
-#: templates/treatments/detail.html:63
+#: templates/treatments/detail.html:66
 msgid "Guides about this treatment"
 msgstr "Guider om denna behandling"
 
@@ -3239,27 +3270,28 @@ msgstr ""
 "Alla behandlingar vi erbjuder, med ärlig information om förloppet, hur länge"
 " du behöver stanna i Istanbul och vad det kostar."
 
-#: templates/components/results.html:8
-msgid ""
-"Natural shades and shapes, matched to each face. Not bright-white teeth."
-msgstr ""
-"Naturlig färg och form, anpassad efter ansiktet. Inte kritvita tänder."
+#~ msgid "Ask any question — free"
+#~ msgstr "Ställ vilken fråga som helst — kostnadsfritt"
 
-#: templates/components/cta.html:1
-msgid ""
-"Materials, follow-up, what happens if something goes wrong: you get honest "
-"answers directly from the dentist, not a call centre."
-msgstr ""
-"Material, uppföljning, vad som händer om något går fel: du får ärliga svar "
-"direkt från tandläkaren, inte från ett callcenter."
+#~ msgid ""
+#~ "Choosing a clinic, reviews, safety, travel, guarantee and aftercare — honest"
+#~ " guides to dental treatment in Turkey, written by dentists in Istanbul."
+#~ msgstr ""
+#~ "Välja klinik, omdömen, säkerhet, resa, garanti och eftervård — ärliga guider"
+#~ " om tandvård i Turkiet, skrivna av tandläkare i Istanbul."
 
-#: apps/seo/guide_views.py:1
-msgid ""
-"Choosing a clinic, reviews, safety, travel and aftercare — honest guides to "
-"dental treatment in Turkey, written by dentists in Istanbul."
-msgstr ""
-"Val av klinik, omdömen, säkerhet, resa och eftervård: ärliga guider om "
-"tandbehandling i Turkiet, skrivna av tandläkare i Istanbul."
+#~ msgid ""
+#~ "Materials, guarantees, what happens if something goes wrong: you get honest "
+#~ "answers directly from the dentist, not a call centre."
+#~ msgstr ""
+#~ "Material, garantier, vad som händer om något går fel: ärliga svar direkt "
+#~ "från tandläkaren, inte från ett callcenter."
+
+#~ msgid "Why is it free?"
+#~ msgstr "Varför kostnadsfritt?"
+
+#~ msgid "Written guarantee information"
+#~ msgstr "Skriftlig garantiinformation"
 
 #, python-format
 #~ msgid ""

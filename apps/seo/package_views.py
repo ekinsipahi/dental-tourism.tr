@@ -110,7 +110,7 @@ def package_treatment(request, slug):
     seo = Seo(
         title=_("%(treatment)s Package Istanbul — Planned on Your X-ray") % {"treatment": loc.name},
         description=_("%(treatment)s package in Istanbul: examination, treatment and aftercare planned around your case "
-                      "and travel dates. Fixed written quote, free WhatsApp assessment.") % {"treatment": loc.name},
+                      "and travel dates. Fixed written quote, WhatsApp assessment.") % {"treatment": loc.name},
         canonical=alternates.get(lang) or absolute(request.path),
         # Tedavi paketi sayfaları dizine girmez (1.12.2026): Search Console 90 gün — gösterimlerinin %92'si aynı
         # tedavinin tedavi/fiyat sayfasıyla AYNI sorguda (yalnız kendine ait sorgu %8), 80 sayfa 1 tık. "X istanbul"

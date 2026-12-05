@@ -4,7 +4,7 @@
 3|Blog
 4|%(category)s — Zahntourismus-Blog
 5|Zahnkliniken in Istanbul für internationale Patienten
-6|Geprüfte Zahnkliniken in der Türkei: Erfahrung der Zahnärzte, Sprachen, Preise und Patientenbewertungen. Kostenlose Beratung.
+6|Geprüfte Zahnkliniken in der Türkei: Erfahrung der Zahnärzte, Sprachen, Preise und Patientenbewertungen.
 7|Kliniken
 8|%(clinic)s — Zahnklinik in %(city)s
 9|%(doctor)s — Zahnarzt in %(city)s
@@ -16,7 +16,7 @@
 15|Ich möchte einen Termin vereinbaren.
 16|Ich hätte gerne Informationen zu Materialien und Zertifikaten.
 17|Ich möchte mehr erfahren.
-18|Hallo, ich hätte gerne eine kostenlose Beratung.
+18|Hallo, ich hätte gerne eine Beratung.
 19|Vollständiger Name
 20|Ihr Vor- und Nachname
 21|Telefon / WhatsApp
@@ -49,20 +49,20 @@
 48|Wie erfahren ist der Zahnarzt?
 49|Unsere leitende Zahnärztin hat %(years)s Jahre klinische Erfahrung.
 50|Zahnbehandlung in Istanbul — Implantate, Veneers & Kronen in der Türkei
-51|Ethische Zahnbehandlung in Istanbul bei einer erfahrenen Zahnärztin. Implantate, Veneers, Zirkonkronen 50–70 % günstiger als in Europa. Festpreis. Kostenlose WhatsApp-Beratung.
+51|Ethische Zahnbehandlung in Istanbul bei einer erfahrenen Zahnärztin. Implantate, Veneers, Zirkonkronen 50–70 % günstiger als in Europa. Festpreis.
 52|Über uns — ethische Zahnmedizin in Istanbul
 53|Lernen Sie die Zahnärztin und die Klinik hinter dentaltourism.tr kennen: jahrzehntelange Erfahrung, transparente Diagnose und nur die Behandlung, die Sie wirklich brauchen.
 54|Über uns
 55|Bitte überprüfen Sie das Formular und versuchen Sie es erneut.
-56|Kostenlose Beratung — Kontakt zur Zahnärztin in Istanbul
-57|Senden Sie Ihr Röntgenbild oder Fotos und erhalten Sie einen kostenlosen Behandlungsplan mit Festpreis. Antwort innerhalb von 24 Stunden.
+56|Beratung — Kontakt zur Zahnärztin in Istanbul
+57|Senden Sie Ihr Röntgenbild oder Fotos und erhalten Sie einen Behandlungsplan mit Festpreis. Antwort innerhalb von 24 Stunden.
 58|Vielen Dank — wir melden uns in Kürze
 59|Datenschutzerklärung
 60|Wie wir Ihre personenbezogenen Daten verarbeiten und schützen (DSGVO / KVKK).
 61|Seite nicht gefunden
 62|%(treatment)s in %(city)s
 63|%(treatment)s %(city)s — Preise ab €%(price)s
-64|%(treatment)s in %(city)s vergleichen: Klinikpreise, Aufenthaltsdauer, Erfahrung der Zahnärzte und Bewertungen. Kostenlose Beratung per WhatsApp.
+64|%(treatment)s in %(city)s vergleichen: Klinikpreise, Aufenthaltsdauer, Erfahrung der Zahnärzte und Bewertungen. Beratung per WhatsApp.
 65|Behandlungen
 66|Zahnarztpreise Türkei vs. %(country)s — Preisliste 2026
 67|Vergleichen Sie Zahnbehandlungspreise in Istanbul mit %(country)s: Implantate, Veneers, Kronen, All-on-4. Festpreise in EUR, keine versteckten Kosten.
@@ -148,7 +148,7 @@
 147|Ein persönlicher Behandlungsplan, diskrete Terminplanung und eine Zahnärztin, die von Anfang bis Ende für Sie verantwortlich ist.
 148|Freie Termine diese Woche prüfen
 149|Nennen Sie uns Ihre Reisedaten, und wir planen Ihre Termine darum herum.
-150|Kostenlose Einschätzung — unverbindlich
+150|Einschätzung — unverbindlich
 151|Senden Sie uns ein Foto oder Röntgenbild. Unsere Zahnärztin antwortet mit einem ehrlichen Behandlungsplan und einem Festpreis.
 152|Kontaktformular
 153|Häufig gestellte Fragen
@@ -159,20 +159,19 @@
 158|Hauptnavigation
 159|Über uns
 160|Sprache ändern
-161|Kostenloses Angebot
+161|Angebot
 162|Jetzt buchen
 163|Private Beratung
-164|Kostenlose Beratung
+164|Beratung
 165|Menü
 166|ab
 167|Preis auf Anfrage
 168|Details
 169|%(name)s — Video-Erfahrungsbericht
-170|Ihr kostenloser Behandlungsplan
+170|Ihr Behandlungsplan
 171|Senden Sie uns Ihre Angaben — und, falls vorhanden, ein Foto oder Röntgenbild per WhatsApp. Die Zahnärztin antwortet persönlich innerhalb von 24 Stunden.
 172|Schnellste Antwort — meist innerhalb von 30 Minuten während der Öffnungszeiten.
 173|Klinik
-174|Warum kostenlos?
 175|Keine Verpflichtung
 176|Behandlungsplan und Festpreis
 177|Antwort innerhalb von 24 Stunden
@@ -184,7 +183,7 @@
 183|Implantat
 184|Istanbul
 185|Ihre Ersparnis
-186|Kostenloses Preisangebot
+186|Preisangebot
 187|%(years)s+ Jahre — ethisches Protokoll
 188|Ethisches Protokoll
 189|Sichere Zahnbehandlung in Istanbul —
@@ -234,13 +233,13 @@
 233|Wir sind bereit, wenn Sie es sind
 234|Buchen Sie Ihre Zahnbehandlung in Istanbul —
 235|sind Sie bereit?
-236|Kostenlose Einschätzung, persönlicher Behandlungsplan, Festpreis. Antwort innerhalb von 24 Stunden.
+236|Einschätzung, persönlicher Behandlungsplan, Festpreis. Antwort innerhalb von 24 Stunden.
 237|Termin vereinbaren
 238|Evidenzbasierte Zahnmedizin
 239|Ist eine Zahnbehandlung in der Türkei sicher?
 240|Wir beantworten alles.
 241|Materialien, Qualifikationen, was passiert, wenn etwas schiefgeht — Sie erhalten auf jede Frage eine transparente Antwort.
-242|Jede Frage stellen — kostenlos
+242|Jede Frage stellen
 243|Was Patienten wirklich sagen
 244|Zahntourismus Türkei
 245|Zahnbehandlung in Istanbul —
@@ -248,7 +247,7 @@
 247|Gute Medizin heißt zu wissen, wann man Nein sagt. Ethisches Protokoll, transparente Diagnose und eine Zahnärztin, die für Ihre Behandlung verantwortlich ist — mit direktem WhatsApp-Kontakt statt Callcenter.
 248|Transparente Diagnose
 249|Eine Zahnärztin — volle Verantwortung
-250|Kostenlose Einschätzung — WhatsApp
+250|Einschätzung — WhatsApp
 251|Behandlungen mit bestem Preis-Leistungs-Verhältnis
 252|Unsere Spezialbehandlungen
 253|Behandlungen für ein natürliches Lächeln
@@ -271,7 +270,7 @@
 270|Wir planen die Termine passend zu Ihren Flügen und helfen bei der Organisation.
 271|Behandlung & Nachsorge
 272|Nach Ihrer Rückkehr geht die Betreuung per WhatsApp weiter — Sie sind nie allein.
-273|Kostenlose Ersteinschätzung
+273|Ersteinschätzung
 274|Wir rufen Sie an
 275|Egal wo Sie sind: Füllen Sie das Formular für ein kurzes Beratungsgespräch aus. Unverbindlich, ohne Druck.
 276|Keinerlei Verpflichtung
@@ -290,7 +289,7 @@
 289|Preise im Heimatland sind typische Marktdurchschnitte und dienen nur dem Vergleich.
 290|%(d)s Tage in Istanbul
 291|%(n)s Klinik‖%(n)s Kliniken
-292|Kostenlose Einschätzung per WhatsApp
+292|Einschätzung per WhatsApp
 293|Preise vergleichen
 294|Kliniken für %(t)s in %(c)s
 295|In dieser Stadt bietet noch keine Klinik diese Behandlung an.
@@ -387,7 +386,7 @@
 386|Antwort der Klinik
 387|Was kostet eine Zahnbehandlung in Istanbul?
 388|Sehr günstig im Vergleich zu Westeuropa – mit denselben Materialien und Techniken. Wir veröffentlichen keine Einheitspreise: Rufen Sie uns an oder senden Sie Fotos per WhatsApp, und Sie erhalten vor Behandlungsbeginn einen schriftlichen Festpreis.
-389|Ethische Zahnbehandlung in Istanbul bei einem erfahrenen Zahnarzt. Implantate, Veneers, Zirkonkronen – sehr günstig, schriftlicher Festpreis. Kostenlose Beratung per WhatsApp.
+389|Ethische Zahnbehandlung in Istanbul bei einem erfahrenen Zahnarzt. Implantate, Veneers, Zirkonkronen – sehr günstig, schriftlicher Festpreis. Beratung per WhatsApp.
 390|Google-Bewertungen
 391|Ruhig, schmerzfrei und Schritt für Schritt erklärt
 392|Örtliche Betäubung, ein Zahnarzt, der zuerst alles erklärt, und keine Entscheidung unter Druck.
@@ -445,7 +444,7 @@
 444|Wie erhalte ich einen Preis für mein Zahnpaket?
 445|Senden Sie Ihre Fotos oder Ihr Röntgenbild per WhatsApp. Nachdem der Zahnarzt Ihren Fall geprüft hat, erhalten Sie einen persönlichen Plan mit schriftlichem Festpreis – Einheitspreise veröffentlichen wir nie.
 446|%(treatment)s in %(city)s – persönlicher Plan
-447|%(treatment)s in %(city)s vergleichen: günstige persönliche Angebote, Aufenthaltsdauer, Erfahrung des Zahnarztes und Patientenbewertungen. Kostenlose Beratung per WhatsApp.
+447|%(treatment)s in %(city)s vergleichen: günstige persönliche Angebote, Aufenthaltsdauer, Erfahrung des Zahnarztes und Patientenbewertungen. Beratung per WhatsApp.
 448|Was kostet eine Zahnbehandlung in der Türkei?
 449|Zahnbehandlung in der Türkei ist im Vergleich zu Westeuropa sehr günstig. Die genauen Kosten hängen von Ihren Zähnen ab, deshalb erhalten Sie einen persönlichen Festpreis, nachdem der Zahnarzt Ihre Fotos oder Ihr Röntgenbild gesehen hat – rufen Sie an oder senden Sie sie per WhatsApp.
 450|Warum veröffentlichen Sie keine Preisliste?
@@ -524,7 +523,7 @@
 523|Anreise aus
 524|%(n)s Google-Bewertung‖%(n)s Google-Bewertungen
 525|auf Google lesen
-526|Foto senden – kostenlose Einschätzung
+526|Foto für eine Einschätzung senden
 527|Unverbindlich · Antwort vom Zahnarzt, nicht vom Callcenter · 7 Tage die Woche geöffnet
 528|Echtes Foto aus unserer Klinik in Şişli, Istanbul
 529|Mehr über uns
@@ -674,15 +673,15 @@
 673|Unsere Zahnklinik in Istanbul — Şişli, ★%(rating)s, 7 Tage geöffnet
 674|Zahnärztlich geführte Familienpraxis in Şişli, Istanbul: 35+ Jahre Erfahrung, ★ %(rating)s aus %(count)s Google-Bewertungen, Sprachen und echte Patientenstimmen.
 675|Zahnbehandlung Istanbul ★%(rating)s — Familienpraxis, 35+ Jahre
-676|Implantate, Veneers und Kronen in Istanbul vom Mutter-Sohn-Zahnarztteam mit 35+ Jahren Erfahrung. ★ %(rating)s bei Google. Kostenlose Einschätzung per WhatsApp.
+676|Implantate, Veneers und Kronen in Istanbul vom Mutter-Sohn-Zahnarztteam mit 35+ Jahren Erfahrung. ★ %(rating)s bei Google. Einschätzung per WhatsApp.
 677|Über uns — Dr. Devrim & Dt. Ekin Sipahi, Familienpraxis
 678|Familiengeführte Zahnpraxis in Şişli, Istanbul: 35+ Jahre Erfahrung, zuerst die Diagnose, nur die nötige Behandlung. Lernen Sie Ihre Zahnärzte kennen.
-679|Kostenlose Zahn-Einschätzung per WhatsApp — Antwort vom Zahnarzt
+679|Zahn-Einschätzung per WhatsApp — Antwort vom Zahnarzt
 680|Foto oder Röntgenbild senden und persönlichen Plan mit schriftlichem Festpreis erhalten — Antwort vom Zahnarzt, nicht vom Callcenter. 7 Tage geöffnet.
 681|Zahnarzt nahe %(area)s ★%(rating)s — Familienpraxis, 7 Tage offen
-682|Zahnarzt nahe %(area)s: unsere Familienpraxis in Şişli ist %(km)s km entfernt, 7 Tage geöffnet. 35+ Jahre Erfahrung, ★ %(rating)s bei Google. Gratis-Einschätzung per WhatsApp.
+682|Zahnarzt nahe %(area)s: unsere Familienpraxis in Şişli ist %(km)s km entfernt, 7 Tage geöffnet. 35+ Jahre Erfahrung, ★ %(rating)s bei Google. Einschätzung per WhatsApp.
 683|Zahnarzt in %(area)s ★%(rating)s — Familienpraxis, 7 Tage offen
-684|Familiengeführte Zahnpraxis in %(area)s, Istanbul: 35+ Jahre Erfahrung, ★ %(rating)s bei Google, 7 Tage die Woche geöffnet. Kostenlose Einschätzung per WhatsApp.
+684|Familiengeführte Zahnpraxis in %(area)s, Istanbul: 35+ Jahre Erfahrung, ★ %(rating)s bei Google, 7 Tage die Woche geöffnet. Einschätzung per WhatsApp.
 685|Zahnarzt nahe Şişli, Nişantaşı, Taksim & Levent ★%(rating)s
 686|Familienpraxis in Şişli, Istanbul: 35+ Jahre, ★ %(rating)s bei Google, 7 Tage geöffnet. Entfernung und Weg aus Nişantaşı, Taksim, Beşiktaş, Levent und mehr.
 687|Ratgeber Zahntourismus 2026 — Türkei & Istanbul, von Zahnärzten
@@ -690,15 +689,15 @@
 689|Zahnurlaub Istanbul 2026 — Ihr Paket, geplant nach Röntgenbild
 690|Kein Einheitspaket: Ihre Zahnbehandlung in Istanbul wird nach Fotos oder Röntgenbild geplant, mit schriftlichem Festpreis und Nachsorge zu Hause.
 691|%(treatment)s Paket Istanbul — geplant nach Ihrem Röntgenbild
-692|%(treatment)s-Paket in Istanbul: Untersuchung, Behandlung und Nachsorge nach Befund und Reisedaten geplant. Schriftlicher Festpreis, Gratis-Einschätzung.
+692|%(treatment)s-Paket in Istanbul: Untersuchung, Behandlung und Nachsorge nach Befund und Reisedaten geplant. Schriftlicher Festpreis.
 693|Zahnbehandlung Istanbul aus %(country)s — Ratgeber 2026
 694|Aus %(country)s zur Zahnbehandlung nach Istanbul? Flugzeit, wie viele Reisen nötig sind, was ein faires Paket enthält und wie die Nachsorge zu Hause läuft.
 695|Zahnarzt Preise Türkei 2026 — was die Kosten wirklich bestimmt
-696|Warum eine Preisliste nicht für jeden Mund passt, was ein faires Angebot enthält und wie Sie einen schriftlichen Festpreis vom Zahnarzt bekommen — gratis per WhatsApp.
+696|Warum eine Preisliste nicht für jeden Mund passt, was ein faires Angebot enthält und wie Sie per WhatsApp einen schriftlichen Festpreis vom Zahnarzt bekommen.
 697|%(treatment)s Kosten Türkei 2026 — schriftlicher Festpreis
 698|%(treatment)s in Istanbul: was die Kosten bestimmt, was ein faires Angebot enthält und wie Sie einen schriftlichen Festpreis vom Zahnarzt bekommen.
 699|Zahnbehandlungen in Istanbul 2026 — Implantate, Veneers, Kronen
-700|Implantate, Veneers, Zirkonkronen, All-on-4, Wurzelbehandlung und Bleaching in Istanbul — Ablauf, Aufenthaltsdauer und für wen es passt. Kostenlose Einschätzung.
+700|Implantate, Veneers, Zirkonkronen, All-on-4, Wurzelbehandlung und Bleaching in Istanbul — Ablauf, Aufenthaltsdauer und für wen es passt.
 701|Wir erhalten zuerst Ihre eigenen Zähne: Wurzelbehandlung, Füllungen, schonende Veneers — Implantate nur, wenn nichts mehr zu retten ist. 35+ Jahre, ★ %(rating)s.
 702|Kann Ihr eigener Zahn zuerst gerettet werden?
 703|Vor jedem Implantat, jeder Krone und jedem Veneer prüft die Zahnärztin, ob Ihr natürlicher Zahn erhalten werden kann — mit Wurzelbehandlung, Füllung oder Komposit. Ein gesunder Zahn wächst nicht nach.

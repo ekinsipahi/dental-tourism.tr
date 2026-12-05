@@ -175,7 +175,7 @@ def contact(request):
         messages.error(request, _("Please check the form and try again."))
     else:
         form = ContactForm()
-    _meta_contact = page_meta("contact", _("Free Dental Assessment on WhatsApp — Answered by the Dentist"),
+    _meta_contact = page_meta("contact", _("Dental Assessment on WhatsApp — Answered by the Dentist"),
                            _("Send a photo or X-ray and receive a personal plan with a fixed written quote — answered by "
                              "the dentist, not a call centre. Open 7 days a week."))
     seo = Seo(
