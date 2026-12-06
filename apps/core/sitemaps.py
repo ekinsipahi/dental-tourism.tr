@@ -168,9 +168,23 @@ class BlogCategorySitemap(TranslatableSitemap):
     priority = 0.5
 
     def items(self):
-        from apps.blog.models import BlogCategory
+        from apps.blog.models import BlogCategory, BlogPost
+        from apps.localization.models import LIVE_STATUSES
 
+        # Kategori sayfası, o dilde okunabilir yazı yoksa noindex (blog.views.blog_category). Böyle diller haritaya
+        # girmez: 6.12.2026'da 2 kategorinin 32 dil sürümü haritada noindex olarak duruyordu (Ubersuggest + GSC).
+        diller = {}
+        for cat_id, lang in BlogPost.published.values_list("category_id", "source_language"):
+            diller.setdefault(cat_id, set()).add(lang)
+        for cat_id, lang in (BlogPost.published.filter(translations__status__in=LIVE_STATUSES)
+                             .values_list("category_id", "translations__language_code")):
+            diller.setdefault(cat_id, set()).add(lang)
+        self._yazi_dilleri = diller
         return _all(BlogCategory.objects.filter(posts__status="published").distinct())
+
+    def _languages_for(self, item):
+        yazili = getattr(self, "_yazi_dilleri", {}).get(item.pk, set())
+        return [lg for lg in item.live_languages() if lg in yazili]
 
     def location(self, obj):
         return obj.get_absolute_url(get_language())

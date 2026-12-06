@@ -181,6 +181,19 @@ class SeedBlogTests(SeededTestCase):
         self.assertIn(f"<loc>{settings.SITE_URL}{de_url}</loc>", sm)
         self.assertNotIn("/fr/blog/", sm)
 
+    def test_category_sitemap_lists_only_languages_with_posts(self):
+        """Kategori 16 dile çevrili ama yazı yalnızca en + de: diğer dillerdeki kategori sayfası noindex, haritada olmamalı."""
+        from django.conf import settings
+
+        self._seed()
+        sm = self.client.get("/sitemap-blog-categories.xml").content.decode()
+        self.assertIn(f"<loc>{settings.SITE_URL}/blog/safety-and-quality/</loc>", sm)
+        self.assertIn(f"<loc>{settings.SITE_URL}/de/blog/sicherheit-und-qualitaet/</loc>", sm)
+        self.assertNotIn("/fr/blog/securite-et-qualite/", sm)
+        fr = self.client.get("/fr/blog/securite-et-qualite/").content.decode()
+        self.assertIn('content="noindex', fr)  # haritadan çıkan sürüm gerçekten noindex
+        self.assertIn('content="index', self.client.get("/de/blog/sicherheit-und-qualitaet/").content.decode())
+
     @staticmethod
     def _ld_json(html):
         import re
