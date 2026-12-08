@@ -4,7 +4,7 @@
 <header class="page-head"><div class="wrap">
   {% include "components/breadcrumb.html" %}
   <span class="eyebrow">{{ t.icon }} {% trans "Treatment" %}</span>
-  <h1>{% blocktrans with name=t.name %}{{ name }} in Istanbul{% endblocktrans %}</h1>
+  <h1>{% if h1 %}{{ h1 }}{% else %}{% blocktrans with name=t.name %}{{ name }} in Istanbul{% endblocktrans %}{% endif %}</h1>
   {% if t.short_description %}<p class="lead">{{ t.short_description }}</p>{% endif %}
   <div class="meta-row">
     {% if t.stay_days %}<span>🗓️ {% blocktrans with d=t.stay_days %}{{ d }} days in Istanbul{% endblocktrans %}</span>{% endif %}

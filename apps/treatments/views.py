@@ -13,6 +13,16 @@ from .models import Treatment
 from .services import offers_for, related_treatments
 
 
+# 9.12.2026 (hekim "yapmaya başla"): İngilizce aramalarda hacim "… turkey" tarafında (Ubersuggest UK: dental implants turkey 5.400,
+# veneers turkey 2.400, teeth whitening turkey 880, zirconia crowns turkey 210; "… istanbul" karşılıkları 90–260).
+# Bu dört sayfanın İngilizce H1'i ikisini birden taşır. Başlıklar (meta_title) DB'de: treatments/0007.
+TURKIYE_H1 = {
+    "dental-implants": "Dental Implants in Istanbul, Turkey",
+    "porcelain-veneers": "Porcelain Veneers in Istanbul, Turkey",
+    "zirconia-crowns": "Zirconia Crowns in Istanbul, Turkey",
+    "teeth-whitening": "Teeth Whitening in Istanbul, Turkey",
+}
+
 def treatment_list(request):
     lang = get_language()
     items = [{"loc": loc} for loc in localize_list(with_translations(Treatment.objects.filter(is_active=True), lang), lang)]
@@ -123,7 +133,7 @@ def treatment_detail(request, slug):
     clinic = Clinic.primary()
     bundle = clinic_bundle(clinic, lang) if clinic else {}
     return render(request, "treatments/detail.html", {
-        "seo": seo, "t": loc, "offers": offers, "doctor": bundle.get("doctor"), "doctor_loc": bundle.get("doctor_loc"),
+        "seo": seo, "t": loc, "h1": TURKIYE_H1.get(t.key) if lang == "en" else None, "offers": offers, "doctor": bundle.get("doctor"), "doctor_loc": bundle.get("doctor_loc"),
         "city_pages": city_pages, "posts": posts, "reviews": reviews, "videos": videos, "guides": guides,
         "related": related_treatments(t, lang), "page_type": "treatment",
         "package_url": reverse("packages:treatment", kwargs={"slug": loc.slug}),

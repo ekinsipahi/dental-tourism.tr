@@ -7,7 +7,7 @@ TREATMENTS = [
         "name": "Dental Implants",
         "short": "A titanium root and a natural-looking crown that permanently replace a missing tooth. "
                  "At our clinic an implant is the last resort — we try to save your own tooth first.",
-        "meta_title": "Dental Implants Istanbul 2026 — 3D-Planned, ★{rating} on Google",
+        "meta_title": "Dental Implants Turkey 2026 — Istanbul Clinic, 3D-Planned, ★{rating}",
         "meta_description": "Dental implants in Istanbul with CE-certified brands, 3D planning and a fixed written quote. Two short visits, 35+ years' experience. WhatsApp assessment.",
         "kw": "dental implants turkey",
         "body": """## What is a dental implant?
@@ -35,7 +35,7 @@ As with any surgery there can be swelling, bruising or — rarely — infection 
         "name": "Porcelain Veneers",
         "short": "Thin porcelain shells bonded to the front of the teeth to correct colour, shape and small gaps — "
                  "with only as much tooth reduction as is truly necessary.",
-        "meta_title": "Porcelain Veneers Istanbul — Natural Look, Minimal Prep (2026)",
+        "meta_title": "Porcelain Veneers Turkey — Istanbul, Natural Look, Minimal Prep",
         "meta_description": "Porcelain veneers in Istanbul designed for your face: minimal preparation, natural shade, ready in about a week. ★ {rating} on Google.",
         "kw": "veneers turkey",
         "body": """## What are porcelain veneers?
@@ -61,7 +61,7 @@ Well-made porcelain veneers can last 10–15 years with good hygiene, a night gu
         "name": "Zirconia Crowns",
         "short": "Strong, metal-free crowns that protect weakened teeth and look natural — the most durable "
                  "crown option available.",
-        "meta_title": "Zirconia Crowns Istanbul — Metal-Free, Ready in About a Week",
+        "meta_title": "Zirconia Crowns Turkey — Istanbul, Metal-Free, Ready in a Week",
         "meta_description": "Metal-free zirconia crowns in Istanbul: natural-looking, strong and planned to keep as much of your tooth as possible. About one week in Istanbul.",
         "kw": "zirconia crowns turkey",
         "body": """## What is a zirconia crown?
@@ -175,7 +175,7 @@ Decay is removed and the tooth is rebuilt with tooth-coloured composite that bon
         "price": (None, None), "unit": "per session", "stay": "1", "visits": 1, "duration": "60-90 minutes",
         "name": "Teeth Whitening",
         "short": "In-office whitening that lightens natural teeth by several shades in a single visit.",
-        "meta_title": "Teeth Whitening Istanbul — Several Shades Lighter in One Visit",
+        "meta_title": "Teeth Whitening Turkey — Istanbul, Shades Lighter in One Visit",
         "meta_description": "Professional in-office teeth whitening in Istanbul, supervised by a dentist: several shades lighter in one session, safely. Assessment on WhatsApp.",
         "kw": "teeth whitening istanbul",
         "body": """## How whitening works
