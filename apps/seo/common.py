@@ -39,11 +39,18 @@ def profile_site_url(base, mode, langs, lang):
     return (f"{base}/lang/{code}/" if mode == "langpath" else f"{base}/{code}/"), code
 
 
+# 11.12.2026 (hekim): drdevrim.com 9.12'de Google'da toptan aşağı itildi; bu sitenin ona verdiği linkler değer taşımasın
+# (nofollow). Link yerinde kalır, ziyaretçi yine gider. devrimbirikensipahi.com.tr linkleri olduğu gibi.
+NOFOLLOW_PROFILE_HOSTS = frozenset({"drdevrim.com"})
+
+
 def profile_site_links(lang):
     out = []
     for base, mode, langs in settings.PROFILE_SITES:
         url, code = profile_site_url(base, mode, langs, lang)
-        out.append({"url": url, "label": base.split("://", 1)[-1], "lang": code})
+        host = base.split("://", 1)[-1].split("/", 1)[0].lower().removeprefix("www.")
+        out.append({"url": url, "label": base.split("://", 1)[-1], "lang": code,
+                    "rel": "nofollow noopener" if host in NOFOLLOW_PROFILE_HOSTS else "noopener"})
     return out
 
 

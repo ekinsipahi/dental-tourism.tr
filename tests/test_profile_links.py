@@ -40,3 +40,18 @@ class ProfileSiteLinkTests(SeededTestCase):
         tr = self.client.get("/tr/").content.decode()
         self.assertIn('href="https://drdevrim.com/" hreflang="tr"', tr)
         self.assertIn("Dr. Devrim Biriken Sipahi", tr)
+
+    @override_settings(PROFILE_SITES=SITES)
+    def test_drdevrim_links_are_nofollow_dbs_links_are_not(self):
+        """11.12.2026: drdevrim.com'a giden linkler nofollow (footer + pSEO güven linkleri); dbs linkleri değişmez."""
+        from apps.seo.common import profile_site_links
+
+        linkler = {l["label"]: l["rel"] for l in profile_site_links("de")}
+        self.assertEqual(linkler, {"drdevrim.com": "nofollow noopener", "devrimbirikensipahi.com.tr": "noopener"})
+        de = self.client.get("/de/").content.decode()
+        self.assertIn('href="https://drdevrim.com/lang/de/" hreflang="de" target="_blank" rel="nofollow noopener"', de)
+        self.assertIn('href="https://devrimbirikensipahi.com.tr/de/" hreflang="de" target="_blank" rel="noopener"', de)
+        self.assertNotRegex(de, r'<a href="https://drdevrim\.com[^"]*"(?![^>]*nofollow)[^>]*>')
+        pseo = self.client.get("/dental-clinic/taksim/").content.decode()  # pSEO güven linkleri de
+        self.assertIn('href="https://drdevrim.com/', pseo)
+        self.assertNotRegex(pseo, r'<a href="https://drdevrim\.com[^"]*"(?![^>]*nofollow)[^>]*>')
