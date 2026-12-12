@@ -45,7 +45,6 @@ INSTALLED_APPS = DJANGO_APPS + THIRD_PARTY_APPS + LOCAL_APPS
 MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
     "whitenoise.middleware.WhiteNoiseMiddleware",
-    "apps.core.birlesme.DbsBirlesmeMiddleware",      # 12.12.2026: dt → dbs 301 (admin/api/static hariç; DT_BIRLESME)
     "django.contrib.sessions.middleware.SessionMiddleware",
     "django.middleware.locale.LocaleMiddleware",
     "django.middleware.common.CommonMiddleware",
@@ -212,8 +211,6 @@ TRACKING_HOUSEKEEPING = config("TRACKING_HOUSEKEEPING", default=True, cast=bool)
 # Web süreci açılınca dosya seed'lerini (blog yazıları, çeviriler, hekim notları) arka planda uygula — build.sh'taki
 # seed adımı Render'da güvenilir çalışmıyor (apps/core/boot.py). Geliştirme ve testlerde kapalı.
 BOOT_SEEDS = config("BOOT_SEEDS", default=not DEBUG, cast=bool) and not TESTING
-# 12.12.2026: dentaltourism.tr → devrimbirikensipahi.com.tr birleşmesi (apps/core/birlesme.py). Geri almak: DT_BIRLESME=False
-DT_BIRLESME = config("DT_BIRLESME", default=True, cast=bool) and not TESTING
 if TESTING:
     STORAGES["staticfiles"] = {"BACKEND": "django.contrib.staticfiles.storage.StaticFilesStorage"}
 
