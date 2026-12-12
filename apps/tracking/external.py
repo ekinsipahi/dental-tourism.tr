@@ -6,6 +6,8 @@ Kardeş sitelerin (drdevrim.com — Nuxt, devrimbirikensipahi.com.tr — Django)
     POST /api/t/lead/       {site, vid, sid, name, phone, email?, message?, page, language?, source, gclid?, attr?}
                             → {ok, lead_id}. Sunucudan sunucuya: X-DT-Key: <settings.DT_LEAD_KEY> başlığı köken
                             kontrolünü ve hız limitini atlar (+ external_id, created_at isteğe bağlı).
+    POST /api/t/crawl/      {site, hits:[{p, s, ua, ip, ms, c, t}]} — kardeş sitenin ARKA UCUNDAN: bot isteklerinin
+                            tarama bütçesi kaydı (crawl.py). DT_LEAD_KEY tanımlıysa X-DT-Key zorunlu.
 
 Kimlik ve oturum GÖVDEDEN gelir (çapraz site çerezi yok): vid = localStorage'daki kalıcı ziyaretçi kimliği,
 sid = istemcinin ürettiği 30 dk'lık oturum kimliği → session_key "<site>:<sid>". Gövde text/plain olarak gönderilir
@@ -363,3 +365,36 @@ def ext_persona(request):
     if err is not None:
         return err
     return _cors(JsonResponse({"ok": True, "decision": _decision(preq)}), preq._origin)
+
+
+CRAWL_BODY_MAX = 256 * 1024
+CRAWL_LIMIT_PER_IP = 600   # saatte parti — kardeş site dakikada en çok birkaç parti yollar
+
+
+@csrf_exempt
+@require_http_methods(["POST"])
+def ext_crawl(request):
+    """Tarama bütçesi kaydı: kardeş sitenin arka ucu, botlardan gelen istekleri toplu yollar. Tarayıcıdan çağrılmaz
+    (CORS başlığı yok). Anahtar (DT_LEAD_KEY) merkezde tanımlıysa X-DT-Key şart; değilse site kodu + hız limiti."""
+    key = settings.DT_LEAD_KEY or ""
+    if key:
+        if not _lead_key_ok(request):
+            return JsonResponse({"ok": False, "error": "key"}, status=403)
+    elif _rate_limited(f"ext-crawl:{_ip_hash(request)}", CRAWL_LIMIT_PER_IP, 3600):
+        return JsonResponse({"ok": False, "error": "too many requests"}, status=429)
+    if len(request.body) > CRAWL_BODY_MAX:
+        return JsonResponse({"ok": False, "error": "payload too large"}, status=413)
+    body = _body(request)
+    if body is None or not isinstance(body.get("hits"), list):
+        return JsonResponse({"ok": False}, status=400)
+    site = str(body.get("site", ""))[:12]
+    if site not in settings.TRACKING_SITES or site == "dt":
+        return JsonResponse({"ok": False, "error": "site"}, status=400)
+    from .crawl import kaydet
+
+    try:
+        n = kaydet(site, body["hits"])
+    except Exception as e:  # noqa: BLE001
+        logger.error(f"ext_crawl: {e}")
+        return JsonResponse({"ok": False}, status=500)
+    return JsonResponse({"ok": True, "n": n})

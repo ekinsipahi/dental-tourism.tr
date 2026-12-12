@@ -12,7 +12,7 @@ from django.conf import settings
 from django.contrib import admin
 from django.utils.html import format_html, format_html_join
 from django.urls import reverse
-from .models import AdConversion, ContactClick, Lead, PageView, SocialClick, VisitorSession, WhatsAppMatch
+from .models import AdConversion, ContactClick, CrawlHit, Lead, PageView, SocialClick, VisitorSession, WhatsAppMatch
 
 
 # ── Site yardımcıları: üç sitenin yolları kendi alan adına bağlanır (drdevrim yolu dentaltourism linki olmasın) ──
@@ -637,3 +637,27 @@ class SocialClickAdmin(ContactClickAdmin):
     """Instagram / YouTube / yol tarifi / e-posta — iletişim listesinden ayrı (iletişim sayılmaz)."""
     list_filter = ["event_type", SessionSiteFilter, "session__ip_country", "session__device_type", "session__traffic_source", "position"]
 
+
+
+@admin.register(CrawlHit)
+class CrawlHitAdmin(admin.ModelAdmin):
+    """Tarama bütçesi: botların hangi adrese, hangi durum koduyla, kaç kez geldiği (salt okunur)."""
+    list_display = ["day", "site_path_col", "bot", "verified", "status", "kind", "hits", "avg_ms", "last_seen"]
+    list_filter = [LeadSiteFilter, "group", "verified", "kind", "status", "bot"]
+    search_fields = ["path"]
+    date_hierarchy = "day"
+    readonly_fields = [f.name for f in CrawlHit._meta.fields]
+
+    @admin.display(description="Site / yol", ordering="path")
+    def site_path_col(self, o):
+        return site_link_html(o.site, o.path, 70)
+
+    @admin.display(description="Ort. ms")
+    def avg_ms(self, o):
+        return round(o.ms_total / o.hits) if o.hits else 0
+
+    def has_add_permission(self, request):
+        return False
+
+    def has_change_permission(self, request, obj=None):
+        return False

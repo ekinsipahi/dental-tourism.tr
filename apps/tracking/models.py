@@ -581,3 +581,35 @@ class AdConversion(models.Model):
 
     def __str__(self):
         return f"{self.platform} | {self.conversion_name} | {self.status}"
+
+
+# ── Tarama bütçesi ────────────────────────────────────────────────────────────
+
+class CrawlHit(models.Model):
+    """Botların sunucu isteği sayacı: (site, gün, bot, doğrulama, durum kodu, yol) başına bir satır.
+    Kaynak: kardeş sitenin arka ucu → POST /api/t/crawl/ (apps/tracking/crawl.py). IP saklanmaz."""
+    VERIFIED = [("y", "IP doğrulandı"), ("n", "Sahte (IP aralık dışında)"), ("-", "Doğrulama yok")]
+
+    site       = models.CharField(max_length=12, db_index=True)
+    day        = models.DateField(db_index=True)
+    bot        = models.CharField(max_length=24)
+    group      = models.CharField(max_length=10, db_index=True)   # google / bing / yandex / yz / seo / sosyal / diger
+    verified   = models.CharField(max_length=1, choices=VERIFIED, default="-")
+    status     = models.PositiveSmallIntegerField()
+    kind       = models.CharField(max_length=8, default="sayfa")  # sayfa / statik / dosya / diger
+    path       = models.CharField(max_length=300)                 # sorgu dizgisi dahil
+    hits       = models.PositiveIntegerField(default=0)
+    ms_total   = models.PositiveBigIntegerField(default=0)        # sunucu yanıt süresi toplamı (ms)
+    first_seen = models.DateTimeField()
+    last_seen  = models.DateTimeField()
+
+    class Meta:
+        verbose_name = "Tarama isteği (bot)"
+        verbose_name_plural = "Tarama bütçesi (bot istekleri)"
+        ordering = ["-day", "-hits"]
+        constraints = [models.UniqueConstraint(fields=["site", "day", "bot", "verified", "status", "path"],
+                                               name="crawlhit_tekil")]
+        indexes = [models.Index(fields=["site", "group", "day"], name="crawlhit_site_grup_gun")]
+
+    def __str__(self):
+        return f"{self.site} {self.day} {self.bot} {self.status} {self.path} ×{self.hits}"
