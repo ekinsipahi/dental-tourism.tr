@@ -80,3 +80,21 @@ class TonTests(SeededTestCase):
         self.assertEqual(de.source_hash, g._hash(s))
         self.assertEqual(s2.lead, "Edited by the clinic.")
         self.assertNotIn("factory", s.body)
+
+    def test_icerik_blogu_gocu_ana_sayfa_metinlerini_degistirir(self):
+        from django.apps import apps as registry
+
+        from apps.core.models import ContentBlock
+
+        g = importlib.import_module("apps.core.migrations.0008_ton_karsilastirmasiz_2026_12_12")
+        self.assertEqual(len(g.DEGISIM), 4)
+        for key, alan, eski, yeni in g.DEGISIM:
+            self.assertIsNotNone(SERT.search(eski) or re.search(r"no pressure", eski, re.I), eski)
+            self.assertIsNone(SERT.search(yeni), yeni)
+            ContentBlock.objects.update_or_create(key=key, defaults={alan: eski})
+        korunan = g.DEGISIM[3][0]
+        ContentBlock.objects.filter(key=korunan).update(**{g.DEGISIM[3][1]: "Edited by the clinic."})
+        g.forwards(registry, None)
+        for key, alan, eski, yeni in g.DEGISIM[:3]:
+            self.assertEqual(getattr(ContentBlock.objects.get(key=key), alan), yeni)
+        self.assertEqual(getattr(ContentBlock.objects.get(key=korunan), g.DEGISIM[3][1]), "Edited by the clinic.")
