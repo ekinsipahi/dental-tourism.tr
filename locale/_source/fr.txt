@@ -220,7 +220,7 @@
 220|%(n)s+ patients
 221|Tourisme dentaire à Istanbul —
 222|des milliers de patients nous font confiance.
-223|Ne nous croyez pas aveuglément — regardez d'abord les vraies histoires de nos patients. Posez toutes vos questions. Sans pression, sans précipitation.
+223|Regardez d'abord les histoires de nos patients, puis posez-nous toutes vos questions.
 224|Voir les avis de patients
 225|Poser une question
 226|Sans engagement. Juste des réponses.
@@ -269,12 +269,12 @@
 269|Venez à Istanbul
 270|Nous organisons les rendez-vous selon vos vols et vous aidons pour la logistique.
 271|Soins et suivi
-272|Après votre retour, le suivi continue sur WhatsApp — vous n'êtes jamais seul.
+272|Après votre retour, le suivi continue sur WhatsApp.
 273|Première évaluation
 274|Nous vous rappelons
-275|Où que vous soyez, remplissez le formulaire pour une courte consultation. Sans engagement, sans pression.
+275|Où que vous soyez, remplissez le formulaire pour une courte consultation. Sans engagement.
 276|Aucun engagement
-277|Prix fixe — aucun frais caché
+277|Prix fixe par écrit
 278|Pour une réponse plus rapide, écrivez directement au dentiste :
 279|Ce site est exploité par %(name)s. Nous traitons les données personnelles que vous nous envoyez (nom, téléphone, e-mail, message et images) uniquement pour répondre à votre demande et planifier votre traitement.
 280|Quelles données nous collectons
@@ -385,16 +385,16 @@
 385|Patient vérifié
 386|Réponse de la clinique
 387|Combien coûtent les soins dentaires à Istanbul ?
-388|Très abordables par rapport à l’Europe de l’Ouest – avec les mêmes matériaux et techniques. Nous ne publions pas de prix uniques : appelez-nous ou envoyez des photos sur WhatsApp et vous recevrez un devis écrit fixe avant le début du traitement.
+388|À Istanbul, le traitement coûte généralement moins cher qu’en Europe de l’Ouest, avec les mêmes matériaux et techniques. Le coût exact dépend de vos dents : appelez-nous ou envoyez des photos sur WhatsApp et vous recevrez un devis écrit fixe avant le début du traitement.
 389|Soins dentaires éthiques à Istanbul avec un dentiste expérimenté. Implants, facettes, couronnes zircone – très abordable, devis écrit fixe. Consultation sur WhatsApp.
 390|Avis Google
 391|Calme, sans douleur et expliqué étape par étape
-392|Anesthésie locale, un dentiste qui explique tout d’abord, et aucune décision sous pression.
+392|Anesthésie locale, un dentiste qui explique tout d’abord, et du temps pour décider.
 393|Vérifiez tout avant de nous faire confiance
 394|De vrais avis avec leur source, des matériaux nommés et un plan écrit avant votre voyage.
-395|Très abordable – et un prix fixe par écrit
-396|Aucun coût caché. Appelez-nous ou écrivez-nous et recevez votre devis personnel.
-397|Du temps avec votre dentiste, pas avec une équipe commerciale
+395|Un prix fixe par écrit
+396|Appelez-nous ou écrivez-nous et recevez votre devis personnel par écrit.
+397|Du temps avec votre dentiste
 398|Un dentiste expérimenté responsable de tout votre traitement, des matériaux haut de gamme, des soins discrets.
 399|Aucun jugement – seulement des solutions
 400|Quel que soit l’état de vos dents, nous l’avons déjà vu. Nous commençons par ce qui peut être sauvé.
@@ -404,28 +404,28 @@
 404|Indiquez-nous vos dates de voyage ; nous organisons les rendez-vous selon vos vols.
 405|Planifiez votre visite en un message
 406|Envoyez vos photos et vos dates sur WhatsApp – nous vous répondons avec votre plan personnel.
-407|Les soins dentaires ne se résument pas à un sourire hollywoodien
+407|Un résultat sain et durable passe en premier
 408|Nous préservons d’abord les dents saines et planifions un vrai traitement, fait pour vous seul.
 409|Guides du tourisme dentaire – Turquie & Istanbul
 410|Des guides honnêtes sur les soins dentaires en Turquie : choisir une clinique, avis, voyage, garantie et suivi – par un dentiste d’Istanbul.
 411|Guides
 412|Guides du tourisme dentaire : Turquie et Istanbul
-413|Tout ce qu’il faut pour décider en confiance – écrit par un dentiste, sans discours commercial.
+413|Tout ce qu’il faut pour décider en confiance — écrit par un dentiste.
 414|Guide
 415|Qu’est-ce que le tourisme dentaire ?
 416|Le tourisme dentaire consiste à se rendre dans un autre pays pour des soins dentaires – généralement pour combiner dentistes expérimentés, cliniques modernes et coûts nettement plus bas avec un court voyage.
 417|Que comprend un forfait de tourisme dentaire ?
 418|Une évaluation personnelle, un scanner 3D et un examen à Istanbul, le traitement lui-même, l’organisation des transferts et de l’hôtel, et un suivi sur WhatsApp à votre retour.
 419|Combien coûte un forfait dentaire ?
-420|Nous ne vendons pas de forfaits à prix fixe, car aucune bouche n’est identique. Envoyez des photos ou une radio sur WhatsApp et vous recevrez un plan de traitement personnel avec un devis écrit fixe.
+420|Aucune bouche n’est identique, c’est pourquoi le plan passe en premier. Envoyez des photos ou une radio sur WhatsApp et vous recevrez un plan de traitement personnel avec un devis écrit fixe.
 421|Un forfait « sourire hollywoodien » tout compris est-il une bonne idée ?
-422|Seulement si vous en avez vraiment besoin. Les forfaits qui vendent 20 facettes avant que quiconque ait examiné vos dents enlèvent souvent de la structure dentaire saine. Un vrai plan commence par un diagnostic.
+422|Seulement si vous en avez vraiment besoin. Le nombre de facettes ou de couronnes réalisées est décidé après l’examen, afin de préserver la structure dentaire saine. Un plan commence par un diagnostic.
 423|Combien de temps dure un voyage dentaire en Turquie ?
 424|La plupart des traitements prennent 3 à 7 jours à Istanbul. Les implants nécessitent généralement deux courts séjours à quelques mois d’intervalle ; nous organisons les deux selon vos vols.
 425|Séjour dentaire à Istanbul – personnalisé, pas de forfait standard
 426|Séjour dentaire en Turquie fondé sur un vrai diagnostic : examen, traitement, transferts, hôtel et suivi. Pas de forfaits figés – votre plan personnel sur WhatsApp.
 427|Forfaits dentaires
-428|Forfaits de tourisme dentaire à Istanbul – personnalisés, pas standardisés
+428|Forfaits de tourisme dentaire à Istanbul — planifiés pour chaque patient
 429|Les soins dentaires ne se résument pas à un sourire hollywoodien. Votre forfait repose sur un vrai diagnostic : examen, traitement, transferts, hôtel et suivi.
 430|Forfait %(treatment)s à Istanbul
 431|Forfait %(treatment)s Turquie – plan personnel, pas d’offre figée
@@ -440,23 +440,23 @@
 440|Environ %(hours)s heures, selon votre aéroport de départ et votre correspondance.
 441|Combien de voyages faudra-t-il depuis %(country)s ?
 442|Que se passe-t-il une fois rentré en %(country)s ?
-443|Le suivi continue sur WhatsApp et par e-mail. Si besoin, nous nous coordonnons avec un dentiste local et vous accompagnons par appel vidéo – vous n’êtes jamais seul.
+443|Le suivi continue sur WhatsApp et par e-mail. Si besoin, nous nous coordonnons avec un dentiste local et vous accompagnons par appel vidéo.
 444|Comment obtenir un prix pour mon forfait dentaire ?
-445|Envoyez vos photos ou votre radio sur WhatsApp. Après examen de votre cas par le dentiste, vous recevez un plan personnel avec un devis écrit fixe – nous ne publions jamais de prix standard.
+445|Envoyez vos photos ou votre radio sur WhatsApp. Après examen de votre cas par le dentiste, vous recevez un plan personnel avec un devis écrit fixe.
 446|%(treatment)s à %(city)s – plan personnel
 447|Comparez %(treatment)s à %(city)s : devis personnels abordables, durée du séjour, expérience du dentiste et avis de patients. Consultation sur WhatsApp.
 448|Combien coûtent les soins dentaires en Turquie ?
 449|Les soins dentaires en Turquie sont très abordables par rapport à l’Europe de l’Ouest. Le coût exact dépend de vos dents : vous recevez donc un devis personnel et fixe après que le dentiste a vu vos photos ou votre radio – appelez-nous ou envoyez-les sur WhatsApp.
 450|Pourquoi ne publiez-vous pas de liste de prix ?
-451|Parce qu’une liste de prix vend le même traitement à tout le monde. Deux patients qui demandent des « implants » peuvent avoir besoin de plans totalement différents. Nous préférons vous donner votre vrai prix.
-452|Les cliniques dentaires bon marché en Turquie sont-elles risquées ?
-453|Un prix très bas signifie souvent des matériaux moins chers, aucun diagnostic ou des soins inutiles. Demandez les marques des matériaux, le nom du dentiste et un plan écrit – qualité et prix abordable peuvent aller ensemble.
+451|Parce que deux patients qui demandent des « implants » peuvent avoir besoin de plans totalement différents. Une fois que le dentiste a vu votre cas, nous vous indiquons votre propre prix par écrit.
+452|Comment comparer des devis dentaires de Turquie ?
+453|Demandez quelles marques de matériaux sont utilisées, qui est le dentiste qui vous soigne, et un plan écrit basé sur votre radio. Avec ces réponses, vous pouvez comparer les devis sur la même base.
 454|Le devis est-il fixe ?
-455|Oui. Ce que nous convenons par écrit avant le traitement est ce que vous payez – aucun coût caché.
+455|Oui. Ce que nous convenons par écrit avant le traitement est ce que vous payez.
 456|Prix dentiste Turquie 2026 – abordable, devis personnel
 457|Combien coûtent les dents en Turquie ? Soins dentaires très abordables à Istanbul avec devis écrit fixe. Appelez ou écrivez sur WhatsApp.
 458|Prix des soins dentaires en Turquie : abordables – et personnels
-459|Combien coûtent les dents en Turquie ? Très abordable par rapport à chez vous – mais la réponse honnête est un devis personnel, pas une liste de prix.
+459|Combien coûtent les dents en Turquie ? Généralement moins que chez vous. Le montant exact vous est donné dans un devis personnel écrit, une fois que le dentiste a vu votre cas.
 460|Prix %(treatment)s en Turquie – abordable, avec devis fixe
 461|%(treatment)s prix Turquie 2026 – devis personnel
 462|Combien coûte %(treatment)s en Turquie ? Très abordable à Istanbul, avec un devis écrit fixe après examen de votre cas. Appel ou WhatsApp.
@@ -465,7 +465,7 @@
 465|forfaits/
 466|sejour-dentaire-depuis/
 467|guide/
-468|Très abordable – avec un devis écrit fixe et sans coûts cachés.
+468|Un plan personnel avec un devis écrit fixe.
 469|Voir les forfaits dentaires personnalisés
 470|Filtrez par traitement, ville et langue – et comparez des cliniques vérifiées côte à côte.
 471|Appelez-nous
@@ -476,12 +476,12 @@
 476|Découvrir les forfaits dentaires personnalisés
 477|Ce que comprend un forfait dentaire personnalisé
 478|D’abord le diagnostic
-479|Examen, radio et scanner 3D par le dentiste – le plan suit le diagnostic, pas une liste de prix.
+479|Examen, radio et scanner 3D par le dentiste — le plan suit le diagnostic.
 480|Seulement le traitement nécessaire
-481|Nous préservons d’abord les dents naturelles. Pas de couronnes inutiles, pas d’émail sain limé.
+481|Nous préservons d’abord les dents naturelles et laissons l’émail sain intact autant que possible.
 482|Un voyage simplifié
 483|Rendez-vous organisés selon vos vols, aide pour les transferts et un hôtel près de la clinique.
-484|Très abordable – et ce que nous convenons par écrit est ce que vous payez.
+484|Ce que nous convenons par écrit est ce que vous payez.
 485|Suivi à domicile
 486|Suivi sur WhatsApp et par appel vidéo une fois rentré chez vous.
 487|Ouvert 7 jours sur 7
@@ -500,7 +500,7 @@
 500|Villes de départ
 501|Les patients de %(c)s partent généralement de %(list)s vers Istanbul.
 502|Pour les patients venant de loin, nous planifions le traitement pour limiter le nombre de voyages et prenons le temps nécessaire lors de la première visite.
-503|Beaucoup de séjours dentaires vendent les mêmes facettes à tout le monde. Nous commençons par un diagnostic, préservons d’abord les dents saines et ne recommandons que le traitement dont vous avez vraiment besoin.
+503|Des options plus abordables existent aussi ; il suffit de demander.
 504|Durée du vol
 505|Ouvert
 506|7 jours sur 7
@@ -513,18 +513,18 @@
 513|Suivi sur WhatsApp une fois rentré chez vous
 514|Séjour habituel à Istanbul : %(d)s jours.
 515|Comment choisir la meilleure clinique pour %(name)s à Istanbul
-516|La meilleure clinique pour %(name)s à Istanbul et en Turquie n’est pas celle qui a l’offre la moins chère ou la plus grande publicité – c’est celle où un dentiste expérimenté vous examine, explique les alternatives et ne recommande %(name)s que si vous en avez vraiment besoin.
+516|Une bonne clinique pour %(name)s à Istanbul et en Turquie est une clinique où un dentiste expérimenté vous examine, explique les alternatives et ne recommande %(name)s que si vous en avez vraiment besoin.
 517|Demandez qui vous soignera et quelles sont ses qualifications
 518|Demandez la marque et l’origine de chaque matériau
 519|Lisez les avis sur Google et Trustpilot – et la façon dont la clinique répond
-520|N’acceptez jamais un plan avant que quelqu’un ait examiné vos dents
+520|Demandez un examen avant d’accepter un plan
 521|Tout sur %(name)s
 522|Prix %(name)s en Turquie
 523|Vous venez de
 524|%(n)s avis Google‖%(n)s avis Google
 525|les lire sur Google
 526|Envoyez une photo pour une évaluation
-527|Sans engagement · réponse du dentiste, pas d’un centre d’appels · ouvert 7 jours sur 7
+527|Sans engagement · le dentiste répond lui-même · ouvert 7 jours sur 7
 528|Vraie photo de notre clinique à Şişli, Istanbul
 529|En savoir plus sur nous
 530|Transparents par principe – vérifiez par vous-même
@@ -534,7 +534,7 @@
 534|Après le traitement
 535|Dans notre clinique
 536|Combien ça coûte ?
-537|Nos prix sont très abordables – mais nous ne publions jamais de prix uniques, car aucune bouche n’est identique. Après avoir vu vos photos ou votre radio, le dentiste vous remet un devis écrit fixe. Ce que nous convenons est ce que vous payez.
+537|Aucune bouche n’est identique, c’est pourquoi le prix suit le plan de traitement. Après avoir vu vos photos ou votre radio, le dentiste vous remet un devis écrit fixe. Ce que nous convenons est ce que vous payez.
 538|Demander mon prix sur WhatsApp
 539|Qui va vous soigner
 540|Diplômé de la Faculté de médecine dentaire de l’Université d’Ankara
@@ -547,7 +547,7 @@
 547|avec un devis écrit fixe, sans engagement.
 548|Venez à Istanbul
 549|nous organisons les rendez-vous selon vos vols.
-550|L’émail sain ne repousse jamais. Avant que quelqu’un lime vos dents pour un sourire standard, demandez un second avis à un dentiste qui préserve d’abord les dents.
+550|L’émail sain ne repousse pas, c’est pourquoi nous planifions de manière à le préserver. Si vous avez déjà un plan de traitement, vous pouvez nous l’envoyer pour un second avis.
 551|Ce que disent nos patients
 552|Plus de guides
 553|Ce qui détermine le prix de votre traitement
@@ -557,7 +557,7 @@
 557|Système d’implant, zircone ou E.max – nous nommons chaque marque dans votre plan.
 558|Nombre de visites
 559|Certains traitements demandent un voyage, les implants généralement deux.
-560|L’offre la moins chère est souvent la plus coûteuse : couronnes inutiles, dents saines limées et réparations à la maison. Qualité et prix abordable peuvent aller ensemble.
+560|Nous ne planifions que le traitement dont vous avez besoin et nommons les matériaux par écrit. Qualité et prix abordable peuvent aller ensemble.
 561|Demander le coût d’un traitement précis
 562|Prix %(name)s
 563|Ce qui influence le prix de %(name)s
@@ -570,7 +570,7 @@
 570|Traitement par le dentiste en personne
 571|Informations de garantie écrites
 572|Suivi sur WhatsApp
-573|Les soins dentaires ne se résument pas à un sourire hollywoodien. Nous recommandons seulement ce dont vous avez vraiment besoin – c’est aussi le plan le plus abordable.
+573|Nous ne recommandons que ce dont vous avez vraiment besoin — c’est aussi le plan le plus abordable.
 574|Mauvais
 575|Passable
 576|Bien
@@ -587,7 +587,7 @@
 587|Pour l’organisation du voyage, les transferts et l’hébergement, nous travaillons avec notre agence partenaire. Les décisions médicales restent toujours entre les mains du dentiste.
 588|Tourisme dentaire avec Sterr Agency
 589|Je souhaite un plan de traitement personnalisé.
-590|Un traitement conçu pour vous — pas un modèle
+590|Un traitement conçu pour vous
 591|Digital smile design, préparation minimale et un dentiste expérimenté à chaque étape. Les tissus dentaires sains sont préservés en priorité.
 592|Obtenez un plan de traitement fait pour vos dents
 593|Envoyez une photo ou une radio. Le dentiste examine personnellement votre cas et explique quelle option dure le plus longtemps — et pourquoi.
@@ -601,12 +601,12 @@
 601|Obtenir mon plan de traitement personnel
 602|Rencontrez votre dentiste
 603|Des traitements pensés pour vous
-604|Pas de forfaits standard : votre plan est conçu uniquement pour vous, après l'examen de votre cas par le dentiste.
+604|Votre plan est conçu pour vous, après l'examen de votre cas par le dentiste.
 605|Tout ici est réel
 606|Le traitement fait-il mal ?
 607|Le traitement se fait sous anesthésie locale : vous sentez une pression, mais pas de douleur. Le dentiste explique chaque étape avant de commencer et vous pouvez demander une pause à tout moment.
 608|Mon plan de traitement sera-t-il fait pour moi personnellement ?
-609|Oui. Nous ne vendons pas de forfaits tout faits : le dentiste examine vos photos ou votre radio, préserve d'abord les dents saines et ne planifie que ce dont vous avez réellement besoin.
+609|Oui. Le dentiste examine vos photos ou votre radio, préserve d'abord les dents saines et ne planifie que ce dont vous avez réellement besoin.
 610|Les avis et les photos de ce site sont-ils réels ?
 611|Oui. Nos avis sont sur Google avec leur source, et les photos montrent notre propre clinique, notre équipe et nos patients (avec leur accord).
 612|Puis-je avoir un rendez-vous privé et discret ?
@@ -616,16 +616,16 @@
 616|Avant / après — nos propres patients
 617|Chaque photo montre un vrai patient de notre clinique, partagée avec son accord. Faites glisser pour comparer.
 618|Faites glisser pour comparer avant et après
-619|Un bilan personnalisé, un scanner 3D et un examen à Istanbul, le traitement lui-même et un suivi sur WhatsApp une fois rentré chez vous. Plutôt que d’ajouter des extras, nous investissons votre budget dans votre plan de traitement — et des options plus abordables existent aussi.
+619|Un bilan personnalisé, un scanner 3D et un examen à Istanbul, le traitement lui-même et un suivi sur WhatsApp une fois rentré chez vous. Votre budget va dans votre plan de traitement — et des options plus abordables existent aussi.
 620|Pourquoi un forfait personnalisé est-il plus avantageux ?
-621|Parce que vous payez votre traitement, pas des extras. Votre budget va dans le temps du dentiste, des matériaux de qualité et un résultat durable — et des options plus abordables existent aussi. Demandez-nous sur WhatsApp.
+621|Parce que votre budget va dans le temps du dentiste, des matériaux de qualité et un résultat durable. Des options plus abordables existent aussi — demandez-nous sur WhatsApp.
 622|Forfaits de soins dentaires en Turquie fondés sur un vrai diagnostic : bilan, traitement et suivi. Votre budget va dans votre traitement, pas dans des extras. Recevez votre plan personnalisé sur WhatsApp.
-623|Les soins dentaires, ce n’est pas seulement un sourire hollywoodien. Votre forfait repose sur un vrai diagnostic — et votre budget va dans votre traitement, pas dans des extras.
+623|Votre forfait repose sur un vrai diagnostic, et votre budget va dans votre traitement.
 624|Forfait %(treatment)s à Istanbul fondé sur votre diagnostic : bilan, traitement et suivi. Votre budget va dans votre traitement, pas dans des extras. Recevez votre plan personnalisé sur WhatsApp.
 625|Nous nous concentrons sur votre traitement et travaillons avec notre agence partenaire. Les décisions médicales restent toujours entre les mains du dentiste.
 626|Nous planifions vos rendez-vous selon vos dates de voyage.
 627|Votre budget va dans votre traitement
-628|Pas d’extras de forfait — nous investissons plutôt dans votre plan de traitement, et des options plus abordables existent aussi.
+628|Votre budget va dans votre plan de traitement, et des options plus abordables existent aussi.
 629|Votre budget va dans votre traitement, pas dans des extras
 630|Votre budget va là où il compte — dans votre traitement. Des options plus abordables existent aussi ; il suffit de demander.
 631|Bonjour, je souhaiterais vous parler par appel WhatsApp.
@@ -677,7 +677,7 @@
 677|Qui sommes-nous — Dr Devrim & Dt. Ekin Sipahi, Dentistes
 678|Cabinet dentaire familial à Şişli, Istanbul : 35 ans d'expérience, diagnostic d'abord, uniquement le traitement nécessaire. Rencontrez les dentistes qui vous soigneront.
 679|Évaluation Dentaire sur WhatsApp — Réponse du Dentiste
-680|Envoyez une photo ou une radio et recevez un plan personnel avec devis écrit fixe — réponse du dentiste, pas d'un centre d'appels. Ouvert 7 jours sur 7.
+680|Envoyez une photo ou une radio et recevez un plan personnel avec devis écrit fixe — le dentiste vous répond lui-même. Ouvert 7 jours sur 7.
 681|Dentiste près de %(area)s ★%(rating)s — Cabinet Familial, 7 j/7
 682|Dentiste près de %(area)s : notre cabinet familial à Şişli est à %(km)s km, ouvert 7 j/7. 35 ans d'expérience, ★ %(rating)s sur Google. Évaluation sur WhatsApp.
 683|Dentiste à %(area)s ★%(rating)s — Cabinet Familial, Ouvert 7 j/7
@@ -687,13 +687,13 @@
 687|Guides Tourisme Dentaire 2026 — Turquie & Istanbul
 688|Choisir une clinique, avis, sécurité, voyage, garantie et suivi — des guides honnêtes sur les soins dentaires en Turquie, écrits par des dentistes à Istanbul.
 689|Séjour Dentaire Istanbul 2026 — Planifié selon Votre Radio
-690|Pas de forfait standard : vos soins à Istanbul sont planifiés à partir de vos photos ou radio, avec un devis écrit fixe et un suivi à la maison.
+690|Vos soins à Istanbul sont planifiés à partir de vos photos ou radio, avec un devis écrit fixe et un suivi à la maison.
 691|Forfait %(treatment)s Istanbul — Planifié selon Votre Radio
 692|Forfait %(treatment)s à Istanbul : examen, traitement et suivi planifiés selon votre cas et vos dates de voyage. Devis écrit fixe.
 693|Soins Dentaires à Istanbul depuis %(country)s — Guide 2026
 694|Vous venez de %(country)s pour des soins dentaires ? Durée de vol, nombre de voyages, ce que comprend un forfait honnête et comment fonctionne le suivi à la maison.
 695|Prix Dentiste Turquie 2026 — Ce Qui Détermine Vraiment le Coût
-696|Pourquoi une liste de prix ne convient pas à toutes les bouches, ce que contient un devis honnête et comment obtenir un prix écrit fixe du dentiste.
+696|Ce que contient un devis dentaire, pourquoi il dépend de vos propres dents et comment obtenir un prix écrit fixe du dentiste sur WhatsApp.
 697|Prix %(treatment)s Turquie 2026 — Devis Écrit Fixe
 698|%(treatment)s à Istanbul : ce qui détermine le prix, ce que contient un devis honnête et comment obtenir un devis écrit fixe du dentiste sur WhatsApp.
 699|Soins Dentaires à Istanbul 2026 — Implants, Facettes, Couronnes
@@ -704,13 +704,13 @@
 704|Comment un traitement de canal sauve une dent
 705|Soins dentaires abordables à Istanbul —
 706|vos propres dents sauvées d'abord.
-707|Sauver une dent coûte généralement bien moins cher que la remplacer. Matériaux certifiés CE, devis écrit fixe et aucun coût caché — le prix annoncé est le prix payé.
+707|Sauver une dent coûte généralement bien moins cher que la remplacer. Matériaux certifiés CE et devis écrit fixe : le prix annoncé est le prix payé.
 708|nous sauvons d'abord vos dents naturelles.
 709|Une dent saine perdue ne repousse jamais. Nous soignons et réparons donc d'abord vos propres dents — traitement de canal avant extraction, obturation avant couronne, composite avant facettes — et ne proposons un implant que si la dent ne peut vraiment pas être sauvée.
 710|Dents naturelles sauvées d'abord
 711|Sauver d'abord, remplacer seulement si nécessaire
-712|Notre protocole éthique : nous cherchons à garder vos dents naturelles. Traitement de canal, obturations et composite passent avant implants, couronnes et facettes — pas de vente forcée, aucun acte inutile.
+712|Notre protocole éthique : nous cherchons à garder vos dents naturelles. Traitement de canal, obturations et composite passent avant implants, couronnes et facettes, et nous ne recommandons que le traitement dont vous avez besoin.
 713|Écoutez nos patients sur Instagram
-714|Des teintes et des formes naturelles, adaptées à chaque visage. Pas des dents d'un blanc éclatant.
-715|Matériaux, suivi, ce qui se passe en cas de problème : vous obtenez des réponses honnêtes directement du dentiste, pas d'un centre d'appels.
+714|Des teintes et des formes naturelles, adaptées à chaque visage.
+715|Matériaux, suivi, ce qui se passe en cas de problème : le dentiste répond lui-même à vos questions.
 716|Choisir une clinique, avis, sécurité, voyage et suivi : des guides honnêtes sur les soins dentaires en Turquie, rédigés par des dentistes d'Istanbul.

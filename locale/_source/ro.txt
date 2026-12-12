@@ -220,7 +220,7 @@
 220|%(n)s+ pacienți
 221|Turism dentar în Istanbul —
 222|ales de mii de pacienți.
-223|Nu ne credeți orbește — urmăriți mai întâi poveștile reale ale pacienților noștri. Întrebați orice. Fără presiune, fără grabă.
+223|Urmăriți mai întâi poveștile pacienților noștri, apoi întrebați-ne orice.
 224|Vedeți recenziile pacienților
 225|Puneți o întrebare
 226|Fără obligații. Doar răspunsuri.
@@ -269,12 +269,12 @@
 269|Călătoriți la Istanbul
 270|Programăm vizitele în funcție de zborurile dvs. și vă ajutăm cu logistica.
 271|Tratament și monitorizare
-272|După ce vă întoarceți acasă, monitorizarea pe WhatsApp continuă — nu sunteți niciodată singur.
+272|După ce vă întoarceți acasă, monitorizarea continuă pe WhatsApp.
 273|Evaluare inițială
 274|Vă sunăm noi
-275|Oriunde v-ați afla, completați formularul pentru o scurtă consultație. Fără obligații, fără presiune.
+275|Oriunde v-ați afla, completați formularul pentru o scurtă consultație. Fără obligații.
 276|Absolut nicio obligație
-277|Preț fix — fără taxe ascunse
+277|Preț fix în scris
 278|Pentru un răspuns mai rapid, scrieți direct medicului:
 279|Acest site este administrat de %(name)s. Prelucrăm datele personale pe care ni le trimiteți (nume, telefon, e-mail, mesaj și imagini) doar pentru a răspunde solicitării și a vă planifica tratamentul.
 280|Ce date colectăm
@@ -385,16 +385,16 @@
 385|Pacient verificat
 386|Răspunsul clinicii
 387|Cât costă tratamentul dentar în Istanbul?
-388|Foarte accesibil față de Europa de Vest – cu aceleași materiale și tehnici. Nu publicăm prețuri unice pentru toți: sună-ne sau trimite fotografii pe WhatsApp și primești un preț fix în scris înainte de începerea tratamentului.
+388|Tratamentul în Istanbul costă de obicei mai puțin decât în Europa de Vest, cu aceleași materiale și tehnici. Costul exact depinde de dinții tăi: sună-ne sau trimite fotografii pe WhatsApp și primești un preț fix în scris înainte de începerea tratamentului.
 389|Tratament dentar etic în Istanbul, la un dentist cu experiență. Implanturi, fațete, coroane din zirconiu – foarte accesibil, preț fix în scris. Consultanță pe WhatsApp.
 390|Recenzii Google
 391|Calm, fără durere și explicat pas cu pas
-392|Anestezie locală, un dentist care îți explică totul mai întâi și nicio decizie sub presiune.
+392|Anestezie locală, un dentist care îți explică totul mai întâi și timp pentru a decide.
 393|Verifică totul înainte să ai încredere în noi
 394|Recenzii reale cu sursa, materiale numite și un plan scris înainte de călătorie.
-395|Foarte accesibil – și un preț fix în scris
-396|Fără costuri ascunse. Sună-ne sau scrie-ne și primești oferta ta personală.
-397|Timp cu dentistul tău, nu cu o echipă de vânzări
+395|Un preț fix în scris
+396|Sună-ne sau scrie-ne și primești oferta ta personală în scris.
+397|Timp cu dentistul tău
 398|Un singur dentist cu experiență, responsabil de întregul tratament, materiale premium și îngrijire discretă.
 399|Fără judecăți – doar soluții
 400|Indiferent de starea dinților tăi, am mai văzut-o. Începem cu ce se poate salva.
@@ -404,28 +404,28 @@
 404|Spune-ne datele călătoriei; programăm vizitele în funcție de zborurile tale.
 405|Planifică vizita cu un singur mesaj
 406|Trimite fotografiile și datele călătoriei pe WhatsApp – îți răspundem cu planul tău personal.
-407|Stomatologia înseamnă mai mult decât un zâmbet de Hollywood
+407|Pe primul loc este un rezultat sănătos și durabil
 408|Salvăm mai întâi dinții sănătoși și planificăm un tratament real, doar pentru tine.
 409|Ghiduri de turism dentar – Turcia & Istanbul
 410|Ghiduri oneste despre tratamentul dentar în Turcia: alegerea clinicii, recenzii, călătorie, garanție și îngrijire – de la un dentist din Istanbul.
 411|Ghiduri
 412|Ghiduri de turism dentar: Turcia și Istanbul
-413|Tot ce ai nevoie ca să decizi cu încredere – scris de un dentist, fără discurs de vânzare.
+413|Tot ce ai nevoie ca să decizi cu încredere — scris de un dentist.
 414|Ghid
 415|Ce este turismul dentar?
 416|Turismul dentar înseamnă să călătorești în altă țară pentru tratament dentar – de obicei pentru a combina dentiști cu experiență, clinici moderne și costuri mult mai mici cu o călătorie scurtă.
 417|Ce include un pachet de turism dentar?
 418|O evaluare personală, scanare 3D și consult în Istanbul, tratamentul propriu-zis, coordonarea transferurilor și a hotelului și îngrijire pe WhatsApp după întoarcere.
 419|Cât costă un pachet dentar?
-420|Nu vindem pachete cu preț fix, pentru că nu există două guri la fel. Trimite fotografii sau o radiografie pe WhatsApp și primești un plan de tratament personal cu preț fix în scris.
+420|Nu există două guri la fel, de aceea planul vine primul. Trimite fotografii sau o radiografie pe WhatsApp și primești un plan de tratament personal cu preț fix în scris.
 421|Este o idee bună un pachet all inclusive „zâmbet de Hollywood”?
-422|Doar dacă ai cu adevărat nevoie de el. Pachetele care vând 20 de fațete înainte ca cineva să-ți consulte dinții îndepărtează adesea țesut dentar sănătos. Un plan real începe cu un diagnostic.
+422|Doar dacă ai cu adevărat nevoie de el. Câte fațete sau coroane se fac se hotărăște după consult, pentru a păstra țesutul dentar sănătos. Un plan începe cu un diagnostic.
 423|Cât durează o călătorie dentară în Turcia?
 424|Majoritatea tratamentelor durează 3–7 zile în Istanbul. Implanturile necesită de obicei două vizite scurte la câteva luni distanță; le programăm pe amândouă în funcție de zborurile tale.
 425|Pachete de turism dentar Istanbul – personalizate, nu standard
 426|Vacanță dentară în Turcia bazată pe un diagnostic real: consult, tratament, transferuri, hotel și îngrijire. Fără pachete fixe – planul tău personal pe WhatsApp.
 427|Pachete dentare
-428|Pachete de turism dentar în Istanbul – personalizate, nu standard
+428|Pachete de turism dentar în Istanbul — planificate pentru fiecare pacient
 429|Stomatologia înseamnă mai mult decât un zâmbet de Hollywood. Pachetul tău se bazează pe un diagnostic real: consult, tratament, transferuri, hotel și îngrijire.
 430|Pachet %(treatment)s în Istanbul
 431|Pachet %(treatment)s Turcia – plan personal, nu o ofertă fixă
@@ -440,23 +440,23 @@
 440|Aproximativ %(hours)s ore, în funcție de aeroportul de plecare și de legătură.
 441|Câte călătorii îmi vor trebui din %(country)s?
 442|Ce se întâmplă după ce mă întorc în %(country)s?
-443|Urmărirea continuă pe WhatsApp și prin e-mail. Dacă e nevoie, ne coordonăm cu un dentist local și te ghidăm prin apel video – nu rămâi niciodată singur.
+443|Urmărirea continuă pe WhatsApp și prin e-mail. Dacă e nevoie, ne coordonăm cu un dentist local și te ghidăm prin apel video.
 444|Cum primesc un preț pentru pachetul meu dentar?
-445|Trimite fotografiile sau radiografia pe WhatsApp. După ce dentistul îți analizează cazul, primești un plan personal cu preț fix în scris – nu publicăm niciodată prețuri unice.
+445|Trimite fotografiile sau radiografia pe WhatsApp. După ce dentistul îți analizează cazul, primești un plan personal cu preț fix în scris.
 446|%(treatment)s în %(city)s – plan personal
 447|Compară %(treatment)s în %(city)s: oferte personale accesibile, durata șederii, experiența dentistului și recenzii. Consultanță pe WhatsApp.
 448|Cât costă tratamentul dentar în Turcia?
 449|Tratamentul dentar în Turcia este foarte accesibil față de Europa de Vest. Costul exact depinde de dinții tăi, așa că primești un preț personal și fix după ce dentistul îți vede fotografiile sau radiografia – sună-ne sau trimite-le pe WhatsApp.
 450|De ce nu publicați o listă de prețuri?
-451|Pentru că o listă de prețuri vinde tuturor același tratament. Doi pacienți care întreabă de „implanturi” pot avea nevoie de planuri complet diferite. Preferăm să-ți spunem prețul tău real.
-452|Sunt riscante clinicile dentare ieftine din Turcia?
-453|Un preț foarte mic înseamnă adesea materiale mai ieftine, lipsa diagnosticului sau tratamente inutile. Cere mărcile materialelor, numele dentistului și un plan scris – calitatea și prețul accesibil pot merge împreună.
+451|Pentru că doi pacienți care întreabă de „implanturi” pot avea nevoie de planuri complet diferite. După ce dentistul îți vede cazul, îți comunicăm prețul tău în scris.
+452|Cum pot compara ofertele dentare din Turcia?
+453|Întreabă ce mărci de materiale se folosesc, cine este dentistul care te tratează și cere un plan scris bazat pe radiografia ta. Cu aceste răspunsuri poți compara ofertele pe aceeași bază.
 454|Prețul este fix?
-455|Da. Ce stabilim în scris înainte de tratament este ce plătești – fără costuri ascunse.
+455|Da. Ce stabilim în scris înainte de tratament este ce plătești.
 456|Prețuri dentist Turcia 2026 – accesibil, ofertă personală
 457|Cât costă dinții în Turcia? Tratament dentar foarte accesibil în Istanbul, cu preț fix în scris. Sună sau scrie pe WhatsApp.
 458|Prețuri tratament dentar în Turcia: accesibile – și personale
-459|Cât costă dinții în Turcia? Foarte accesibil față de acasă – dar răspunsul onest este o ofertă personală, nu o listă de prețuri.
+459|Cât costă dinții în Turcia? De obicei mai puțin decât acasă. Suma exactă vine ca ofertă personală scrisă, după ce dentistul îți vede cazul.
 460|Cost %(treatment)s în Turcia – accesibil, cu preț fix
 461|%(treatment)s preț Turcia 2026 – ofertă personală
 462|Cât costă %(treatment)s în Turcia? Foarte accesibil în Istanbul, cu preț fix în scris după ce dentistul îți vede cazul. Sună sau WhatsApp.
@@ -465,7 +465,7 @@
 465|pachete/
 466|vacante-dentare-din/
 467|ghid/
-468|Foarte accesibil – cu preț fix în scris și fără costuri ascunse.
+468|Un plan personal cu preț fix în scris.
 469|Vezi pachetele dentare personalizate
 470|Filtrează după tratament, oraș și limbă – și compară clinici verificate una lângă alta.
 471|Sună-ne
@@ -476,12 +476,12 @@
 476|Descoperă pachetele dentare personalizate
 477|Ce include un pachet dentar personalizat
 478|Mai întâi diagnosticul
-479|Consult, radiografie și scanare 3D făcute de dentist – planul urmează diagnosticul, nu o listă de prețuri.
+479|Consult, radiografie și scanare 3D făcute de dentist — planul urmează diagnosticul.
 480|Doar tratamentul de care ai nevoie
-481|Salvăm mai întâi dinții naturali. Fără coroane inutile, fără smalț sănătos șlefuit.
+481|Salvăm mai întâi dinții naturali și păstrăm smalțul sănătos acolo unde este posibil.
 482|Călătorie simplă
 483|Programări în funcție de zboruri, ajutor la transferuri și un hotel lângă clinică.
-484|Foarte accesibil – și ce stabilim în scris este ce plătești.
+484|Ce stabilim în scris este ce plătești.
 485|Îngrijire acasă
 486|Urmărire pe WhatsApp și prin apel video după ce te întorci acasă.
 487|Deschis 7 zile din 7
@@ -500,7 +500,7 @@
 500|Orașe de plecare
 501|Pacienții din %(c)s zboară de obicei din %(list)s spre Istanbul.
 502|Pentru pacienții care vin de departe planificăm tratamentul cu cât mai puține călătorii și ne luăm timp suficient la prima vizită.
-503|Multe vacanțe dentare vând tuturor aceleași fațete. Noi începem cu un diagnostic, salvăm mai întâi dinții sănătoși și recomandăm doar tratamentul de care ai cu adevărat nevoie.
+503|Există și opțiuni mai accesibile; întreabă-ne.
 504|Durata zborului
 505|Program
 506|7 zile din 7
@@ -513,18 +513,18 @@
 513|Îngrijire pe WhatsApp după ce te întorci acasă
 514|Ședere obișnuită în Istanbul: %(d)s zile.
 515|Cum alegi cea mai bună clinică pentru %(name)s în Istanbul
-516|Cea mai bună clinică pentru %(name)s în Istanbul și Turcia nu este cea cu oferta cea mai ieftină sau cu cea mai multă reclamă – ci cea în care un dentist cu experiență te consultă, îți explică alternativele și recomandă %(name)s doar dacă ai cu adevărat nevoie.
+516|O clinică bună pentru %(name)s în Istanbul și Turcia este una în care un dentist cu experiență te consultă, îți explică alternativele și recomandă %(name)s doar dacă ai cu adevărat nevoie.
 517|Întreabă cine te va trata și care sunt calificările dentistului
 518|Întreabă marca și originea fiecărui material
 519|Citește recenziile pe Google și Trustpilot – și cum răspunde clinica
-520|Nu accepta niciodată un plan înainte ca cineva să-ți consulte dinții
+520|Cere un consult înainte de a accepta un plan
 521|Totul despre %(name)s
 522|Cost %(name)s în Turcia
 523|Călătorești din
 524|%(n)s recenzie Google‖%(n)s recenzii Google‖%(n)s de recenzii Google
 525|citește-le pe Google
 526|Trimite o fotografie pentru o evaluare
-527|Fără obligații · răspunde dentistul, nu un call center · deschis 7 zile din 7
+527|Fără obligații · dentistul răspunde personal · deschis 7 zile din 7
 528|Fotografie reală din clinica noastră din Şişli, Istanbul
 529|Află mai multe despre noi
 530|Transparenți din principiu – verifică-ne singur
@@ -534,7 +534,7 @@
 534|După tratament
 535|În clinica noastră
 536|Cât costă?
-537|Prețurile noastre sunt foarte accesibile – dar nu publicăm niciodată prețuri unice, pentru că nu există două guri la fel. După ce dentistul îți vede fotografiile sau radiografia, primești un preț fix în scris. Ce stabilim este ce plătești.
+537|Nu există două guri la fel, de aceea prețul urmează planul de tratament. După ce dentistul îți vede fotografiile sau radiografia, primești un preț fix în scris. Ce stabilim este ce plătești.
 538|Cere prețul meu pe WhatsApp
 539|Cine te va trata
 540|Absolvent al Facultății de Stomatologie a Universității din Ankara
@@ -547,7 +547,7 @@
 547|cu preț fix în scris, fără obligații.
 548|Vino la Istanbul
 549|programăm vizitele în funcție de zborurile tale.
-550|Smalțul sănătos nu mai crește niciodată. Înainte ca cineva să-ți șlefuiască dinții pentru un zâmbet șablon, cere a doua opinie de la un dentist care salvează mai întâi dinții.
+550|Smalțul sănătos nu mai crește la loc, de aceea planificăm astfel încât să-l păstrăm. Dacă ai deja un plan de tratament, ni-l poți trimite pentru a doua opinie.
 551|Ce spun pacienții noștri
 552|Mai multe ghiduri
 553|Ce determină prețul tratamentului tău
@@ -557,7 +557,7 @@
 557|Sistem de implant, zirconiu sau E.max – numim fiecare marcă în planul tău.
 558|Numărul de vizite
 559|Unele tratamente necesită o călătorie, implanturile de obicei două.
-560|Cea mai ieftină ofertă este adesea cea mai scumpă: coroane inutile, dinți sănătoși șlefuiți și reparații acasă. Calitatea și prețul accesibil pot merge împreună.
+560|Planificăm doar tratamentul de care ai nevoie și numim materialele în scris. Calitatea și prețul accesibil pot merge împreună.
 561|Întreabă de costul unui anumit tratament
 562|Cost %(name)s
 563|Ce influențează prețul pentru %(name)s
@@ -570,7 +570,7 @@
 570|Tratament făcut personal de dentist
 571|Informații de garanție în scris
 572|Îngrijire pe WhatsApp
-573|Stomatologia înseamnă mai mult decât un zâmbet de Hollywood. Recomandăm doar ce îți trebuie cu adevărat – acesta este și planul cel mai accesibil.
+573|Recomandăm doar ce îți trebuie cu adevărat — acesta este și planul cel mai accesibil.
 574|Slab
 575|Acceptabil
 576|Bun
@@ -587,7 +587,7 @@
 587|Pentru planificarea călătoriei, transferuri și cazare colaborăm cu agenția noastră parteneră. Deciziile medicale rămân întotdeauna la medicul dentist.
 588|Turism dentar cu Sterr Agency
 589|Aș dori un plan de tratament personalizat.
-590|Un tratament planificat pentru tine — nu un șablon
+590|Un tratament planificat pentru tine
 591|Design digital al zâmbetului, șlefuire minimă și un singur medic cu experiență la fiecare pas. Țesutul dentar sănătos este păstrat mai întâi.
 592|Primește un plan de tratament făcut pentru dinții tăi
 593|Trimite o fotografie sau o radiografie. Medicul îți analizează personal cazul și îți explică ce variantă durează cel mai mult — și de ce.
@@ -601,12 +601,12 @@
 601|Primește planul meu de tratament
 602|Cunoaște-ți medicul
 603|Tratamente planificate pentru tine
-604|Fără pachete standard: planul tău este făcut doar pentru tine, după ce medicul îți analizează cazul.
+604|Planul tău este făcut pentru tine, după ce medicul îți analizează cazul.
 605|Totul aici este real
 606|Doare tratamentul?
 607|Tratamentul se face sub anestezie locală: simți presiune, dar nu durere. Medicul explică fiecare pas înainte de a începe și poți cere o pauză oricând.
 608|Planul meu de tratament va fi făcut personal pentru mine?
-609|Da. Nu vindem pachete gata făcute: medicul îți analizează fotografiile sau radiografia, păstrează mai întâi dinții sănătoși și planifică doar ce ai cu adevărat nevoie.
+609|Da. Medicul îți analizează fotografiile sau radiografia, păstrează mai întâi dinții sănătoși și planifică doar ce ai cu adevărat nevoie.
 610|Recenziile și fotografiile de pe acest site sunt reale?
 611|Da. Recenziile noastre sunt pe Google, cu sursa lor, iar fotografiile arată propria noastră clinică, echipa și pacienții (cu acordul lor).
 612|Pot avea o programare privată și discretă?
@@ -616,16 +616,16 @@
 616|Înainte și după — pacienții noștri
 617|Fiecare fotografie aparține unui pacient real al clinicii noastre, publicată cu acordul său. Trage pentru a compara.
 618|Trage pentru a compara înainte și după
-619|O evaluare personală, scanare 3D și consult în Istanbul, tratamentul propriu-zis și îngrijire ulterioară pe WhatsApp după ce ajungi acasă. În loc să adăugăm extra-uri, investim bugetul tău în planul de tratament — și există și opțiuni mai accesibile.
+619|O evaluare personală, scanare 3D și consult în Istanbul, tratamentul propriu-zis și îngrijire ulterioară pe WhatsApp după ce ajungi acasă. Bugetul tău merge în planul de tratament — și există și opțiuni mai accesibile.
 620|De ce un pachet personalizat este mai avantajos?
-621|Pentru că plătești pentru tratament, nu pentru extra-uri. Bugetul tău merge în timpul medicului, materiale de calitate și un rezultat durabil — și există și opțiuni mai accesibile. Întreabă-ne pe WhatsApp.
+621|Pentru că bugetul tău merge în timpul medicului, materiale de calitate și un rezultat durabil. Există și opțiuni mai accesibile — întreabă-ne pe WhatsApp.
 622|Pachete de turism dentar în Turcia construite pe un diagnostic real: evaluare, tratament și îngrijire ulterioară. Bugetul tău merge în tratament, nu în extra-uri. Primește planul tău personal pe WhatsApp.
-623|Stomatologia înseamnă mai mult decât un zâmbet de Hollywood. Pachetul tău se bazează pe un diagnostic real — iar bugetul tău merge în tratament, nu în extra-uri.
+623|Pachetul tău se bazează pe un diagnostic real, iar bugetul tău merge în tratament.
 624|Pachet %(treatment)s în Istanbul construit pe diagnosticul tău: evaluare, tratament și îngrijire ulterioară. Bugetul tău merge în tratament, nu în extra-uri. Primește planul tău personal pe WhatsApp.
 625|Ne concentrăm pe tratamentul tău și colaborăm cu agenția noastră parteneră. Deciziile medicale rămân întotdeauna la medicul dentist.
 626|Îți planificăm programările în funcție de datele călătoriei.
 627|Bugetul tău merge în tratament
-628|Fără extra-uri în pachet — în schimb investim în planul tău de tratament, și există și opțiuni mai accesibile.
+628|Bugetul tău merge în planul de tratament, și există și opțiuni mai accesibile.
 629|Bugetul tău merge în tratament, nu în extra-uri
 630|Bugetul tău merge acolo unde contează — în tratament. Există și opțiuni mai accesibile; întreabă-ne.
 631|Bună ziua, aș dori să vorbim printr-un apel WhatsApp.
@@ -677,7 +677,7 @@
 677|Despre noi — Dr. Devrim & Dt. Ekin Sipahi, Medici Stomatologi
 678|Clinică stomatologică de familie în Şişli, Istanbul: 35+ ani de experiență, mai întâi diagnosticul, doar tratamentul necesar. Cunoașteți medicii care vă vor trata.
 679|Evaluare Dentară pe WhatsApp — Răspunde Medicul
-680|Trimiteți o fotografie sau o radiografie și primiți un plan personal cu ofertă fixă scrisă — răspunde medicul, nu un call center. Deschis 7 zile din 7.
+680|Trimiteți o fotografie sau o radiografie și primiți un plan personal cu ofertă fixă scrisă — vă răspunde personal medicul. Deschis 7 zile din 7.
 681|Dentist lângă %(area)s ★%(rating)s — Clinică de Familie, 7 Zile
 682|Dentist lângă %(area)s: clinica noastră de familie din Şişli e la %(km)s km, deschisă 7 zile. 35+ ani de experiență, ★ %(rating)s pe Google. Evaluare pe WhatsApp.
 683|Dentist în %(area)s ★%(rating)s — Clinică de Familie, 7 Zile
@@ -687,13 +687,13 @@
 687|Ghiduri Turism Dentar 2026 — Turcia și Istanbul
 688|Alegerea clinicii, recenzii, siguranță, călătorie, garanție și control — ghiduri oneste despre tratamentul dentar în Turcia, scrise de medici din Istanbul.
 689|Vacanță Dentară Istanbul 2026 — Planificată după Radiografie
-690|Fără pachete la fel pentru toți: tratamentul în Istanbul se planifică după fotografii sau radiografie, cu ofertă fixă scrisă și control după întoarcere.
+690|Tratamentul în Istanbul se planifică după fotografii sau radiografie, cu ofertă fixă scrisă și control după întoarcere.
 691|Pachet %(treatment)s Istanbul — Planificat după Radiografie
 692|Pachet %(treatment)s în Istanbul: consult, tratament și control planificate după cazul și datele dumneavoastră de călătorie. Ofertă fixă scrisă.
 693|Tratament Dentar în Istanbul din %(country)s — Ghid 2026
 694|Veniți din %(country)s pentru tratament dentar? Durata zborului, câte călătorii sunt necesare, ce include un pachet corect și cum funcționează controlul acasă.
 695|Prețuri Dentist Turcia 2026 — Ce Decide Cu Adevărat Costul
-696|De ce o listă de prețuri nu se potrivește oricui, ce include o ofertă corectă și cum obțineți un preț fix scris de la medic pe WhatsApp.
+696|Ce include o ofertă dentară, de ce depinde de dinții tăi și cum obții un preț fix scris de la medic pe WhatsApp.
 697|Preț %(treatment)s Turcia 2026 — Ofertă Fixă Scrisă
 698|%(treatment)s în Istanbul: ce decide prețul, ce include o ofertă corectă și cum obțineți o ofertă fixă scrisă de la medic pe WhatsApp.
 699|Tratamente Dentare în Istanbul 2026 — Implanturi, Fațete, Coroane
@@ -704,13 +704,13 @@
 704|Cum salvează tratamentul de canal un dinte
 705|Tratament dentar accesibil în Istanbul —
 706|întâi vă salvăm propriii dinți.
-707|Salvarea unui dinte costă de obicei mult mai puțin decât înlocuirea lui. Materiale certificate CE, ofertă fixă scrisă și fără costuri ascunse — prețul pe care îl spunem este prețul pe care îl plătiți.
+707|Salvarea unui dinte costă de obicei mult mai puțin decât înlocuirea lui. Materiale certificate CE și ofertă fixă scrisă: prețul pe care îl spunem este prețul pe care îl plătiți.
 708|întâi vă salvăm dinții naturali.
 709|Un dinte sănătos, odată pierdut, nu mai crește. De aceea tratăm și reparăm mai întâi propriii dinți — tratament de canal înainte de extracție, plombă înainte de coroană, compozit înainte de fațete — și recomandăm un implant doar când un dinte chiar nu poate fi salvat.
 710|Dinții naturali salvați întâi
 711|Întâi salvăm, înlocuim doar la nevoie
-712|Protocolul nostru etic: încercăm să vă păstrăm dinții naturali. Tratamentul de canal, plombele și compozitul vin înaintea implanturilor, coroanelor și fațetelor — fără vânzări forțate, fără proceduri inutile.
+712|Protocolul nostru etic: încercăm să vă păstrăm dinții naturali. Tratamentul de canal, plombele și compozitul vin înaintea implanturilor, coroanelor și fațetelor, și recomandăm doar tratamentul de care aveți nevoie.
 713|Ascultați-i pe pacienții noștri pe Instagram
-714|Culoare și formă naturale, potrivite fiecărui chip. Nu dinți de un alb strălucitor.
-715|Materiale, monitorizare, ce se întâmplă dacă ceva nu merge bine: primiți răspunsuri sincere direct de la medicul stomatolog, nu de la un call center.
+714|Culoare și formă naturale, potrivite fiecărui chip.
+715|Materiale, monitorizare, ce se întâmplă dacă ceva nu merge bine: medicul stomatolog răspunde personal la întrebările dumneavoastră.
 716|Alegerea unei clinici, recenzii, siguranță, călătorie și îngrijire ulterioară: ghiduri sincere despre tratamentul dentar în Turcia, scrise de medici stomatologi din Istanbul.

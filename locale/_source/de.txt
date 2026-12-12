@@ -220,7 +220,7 @@
 220|%(n)s+ Patienten
 221|Zahntourismus in Istanbul —
 222|Tausende vertrauen uns.
-223|Vertrauen Sie uns nicht blind — sehen Sie sich zuerst die echten Geschichten unserer Patienten an. Fragen Sie alles. Kein Druck, keine Eile.
+223|Sehen Sie sich zuerst die Geschichten unserer Patienten an und fragen Sie uns dann, was Sie möchten.
 224|Patientenbewertungen ansehen
 225|Frage stellen
 226|Unverbindlich. Einfach Antworten.
@@ -269,12 +269,12 @@
 269|Nach Istanbul reisen
 270|Wir planen die Termine passend zu Ihren Flügen und helfen bei der Organisation.
 271|Behandlung & Nachsorge
-272|Nach Ihrer Rückkehr geht die Betreuung per WhatsApp weiter — Sie sind nie allein.
+272|Nach Ihrer Rückkehr geht die Betreuung per WhatsApp weiter.
 273|Ersteinschätzung
 274|Wir rufen Sie an
-275|Egal wo Sie sind: Füllen Sie das Formular für ein kurzes Beratungsgespräch aus. Unverbindlich, ohne Druck.
+275|Egal wo Sie sind: Füllen Sie das Formular für ein kurzes Beratungsgespräch aus. Unverbindlich.
 276|Keinerlei Verpflichtung
-277|Festpreis — keine versteckten Kosten
+277|Schriftlicher Festpreis
 278|Für eine schnellere Antwort schreiben Sie der Zahnärztin direkt:
 279|Diese Website wird betrieben von %(name)s. Wir verarbeiten die personenbezogenen Daten, die Sie uns senden (Name, Telefonnummer, E-Mail, Nachricht und Bilder), ausschließlich zur Beantwortung Ihrer Anfrage und zur Planung Ihrer Behandlung.
 280|Welche Daten wir erheben
@@ -385,16 +385,16 @@
 385|Verifizierter Patient
 386|Antwort der Klinik
 387|Was kostet eine Zahnbehandlung in Istanbul?
-388|Sehr günstig im Vergleich zu Westeuropa – mit denselben Materialien und Techniken. Wir veröffentlichen keine Einheitspreise: Rufen Sie uns an oder senden Sie Fotos per WhatsApp, und Sie erhalten vor Behandlungsbeginn einen schriftlichen Festpreis.
+388|Die Behandlung in Istanbul kostet meist weniger als in Westeuropa, mit denselben Materialien und Techniken. Die genauen Kosten hängen von Ihren Zähnen ab: Rufen Sie uns an oder senden Sie Fotos per WhatsApp, und Sie erhalten vor Behandlungsbeginn einen schriftlichen Festpreis.
 389|Ethische Zahnbehandlung in Istanbul bei einem erfahrenen Zahnarzt. Implantate, Veneers, Zirkonkronen – sehr günstig, schriftlicher Festpreis. Beratung per WhatsApp.
 390|Google-Bewertungen
 391|Ruhig, schmerzfrei und Schritt für Schritt erklärt
-392|Örtliche Betäubung, ein Zahnarzt, der zuerst alles erklärt, und keine Entscheidung unter Druck.
+392|Örtliche Betäubung, ein Zahnarzt, der zuerst alles erklärt, und Zeit für Ihre Entscheidung.
 393|Prüfen Sie alles, bevor Sie uns vertrauen
 394|Echte Bewertungen mit Quelle, genannte Materialien und ein schriftlicher Plan vor der Reise.
-395|Sehr günstig – und ein schriftlicher Festpreis
-396|Keine versteckten Kosten. Rufen Sie an oder schreiben Sie uns und erhalten Sie Ihr persönliches Angebot.
-397|Zeit mit Ihrem Zahnarzt, nicht mit einem Verkaufsteam
+395|Ein schriftlicher Festpreis
+396|Rufen Sie an oder schreiben Sie uns und erhalten Sie Ihr persönliches Angebot schriftlich.
+397|Zeit mit Ihrem Zahnarzt
 398|Ein erfahrener Zahnarzt, verantwortlich für Ihre gesamte Behandlung, hochwertige Materialien, diskrete Betreuung.
 399|Keine Vorwürfe – nur Lösungen
 400|Egal in welchem Zustand Ihre Zähne sind, wir haben es schon gesehen. Wir beginnen mit dem, was sich retten lässt.
@@ -404,28 +404,28 @@
 404|Nennen Sie uns Ihre Reisedaten; wir planen die Termine passend zu Ihren Flügen.
 405|Planen Sie Ihren Besuch mit einer Nachricht
 406|Senden Sie Fotos und Reisedaten per WhatsApp – wir antworten mit Ihrem persönlichen Plan.
-407|Zahnmedizin ist mehr als ein Hollywood Smile
+407|Ein gesundes, dauerhaftes Ergebnis steht an erster Stelle
 408|Wir erhalten zuerst gesunde Zähne und planen eine echte Behandlung nur für Sie.
 409|Zahntourismus-Ratgeber – Türkei & Istanbul
 410|Ehrliche Ratgeber zur Zahnbehandlung in der Türkei: Klinikwahl, Bewertungen, Reise, Garantie und Nachsorge – von einem Zahnarzt in Istanbul.
 411|Ratgeber
 412|Ratgeber Zahntourismus: Türkei und Istanbul
-413|Alles, was Sie für eine sichere Entscheidung brauchen – geschrieben von einem Zahnarzt, ohne Verkaufsgerede.
+413|Alles, was Sie für eine sichere Entscheidung brauchen — geschrieben von einem Zahnarzt.
 414|Ratgeber
 415|Was ist Zahntourismus?
 416|Zahntourismus bedeutet, für eine Zahnbehandlung ins Ausland zu reisen – meist um erfahrene Zahnärzte, moderne Kliniken und deutlich niedrigere Kosten mit einer kurzen Reise zu verbinden.
 417|Was ist in einem Zahntourismus-Paket enthalten?
 418|Eine persönliche Einschätzung, 3D-Scan und Untersuchung in Istanbul, die Behandlung selbst, die Organisation von Transfers und Hotel sowie Nachsorge per WhatsApp nach Ihrer Rückkehr.
 419|Was kostet ein Zahnpaket?
-420|Wir verkaufen keine Festpreis-Pakete, denn kein Mund ist wie der andere. Senden Sie Fotos oder ein Röntgenbild per WhatsApp und Sie erhalten einen persönlichen Behandlungsplan mit schriftlichem Festpreis.
+420|Kein Mund ist wie der andere, deshalb steht der Plan an erster Stelle. Senden Sie Fotos oder ein Röntgenbild per WhatsApp und Sie erhalten einen persönlichen Behandlungsplan mit schriftlichem Festpreis.
 421|Ist ein All-inclusive-Hollywood-Smile-Paket eine gute Idee?
-422|Nur wenn Sie es wirklich brauchen. Pakete, die 20 Veneers verkaufen, bevor jemand Ihre Zähne untersucht hat, entfernen oft gesunde Zahnsubstanz. Ein echter Plan beginnt mit einer Diagnose.
+422|Nur wenn Sie es wirklich brauchen. Wie viele Veneers oder Kronen angefertigt werden, wird nach der Untersuchung entschieden, damit gesunde Zahnsubstanz erhalten bleibt. Ein Plan beginnt mit einer Diagnose.
 423|Wie lange dauert eine Zahnreise in die Türkei?
 424|Die meisten Behandlungen dauern 3–7 Tage in Istanbul. Implantate brauchen meist zwei kurze Aufenthalte im Abstand von einigen Monaten; wir planen beide passend zu Ihren Flügen.
 425|Zahnreise-Pakete Istanbul – persönlich statt Einheitslösung
 426|Zahnurlaub in der Türkei auf Basis einer echten Diagnose: Untersuchung, Behandlung, Transfers, Hotel und Nachsorge. Keine Fixpakete – Ihr persönlicher Plan per WhatsApp.
 427|Zahnreise-Pakete
-428|Zahnreise-Pakete in Istanbul – persönlich statt Einheitslösung
+428|Zahnreise-Pakete in Istanbul — für jeden Patienten individuell geplant
 429|Zahnmedizin ist mehr als ein Hollywood Smile. Ihr Paket basiert auf einer echten Diagnose: Untersuchung, Behandlung, Transfers, Hotel und Nachsorge.
 430|%(treatment)s-Paket in Istanbul
 431|%(treatment)s Paket Türkei – persönlicher Plan statt Fixangebot
@@ -440,23 +440,23 @@
 440|Etwa %(hours)s Stunden, je nach Abflughafen und Verbindung.
 441|Wie viele Reisen brauche ich aus %(country)s?
 442|Was passiert, wenn ich wieder in %(country)s bin?
-443|Die Betreuung geht per WhatsApp und E-Mail weiter. Bei Bedarf stimmen wir uns mit einem Zahnarzt vor Ort ab und begleiten Sie per Videoanruf – Sie sind nie allein.
+443|Die Betreuung geht per WhatsApp und E-Mail weiter. Bei Bedarf stimmen wir uns mit einem Zahnarzt vor Ort ab und begleiten Sie per Videoanruf.
 444|Wie erhalte ich einen Preis für mein Zahnpaket?
-445|Senden Sie Ihre Fotos oder Ihr Röntgenbild per WhatsApp. Nachdem der Zahnarzt Ihren Fall geprüft hat, erhalten Sie einen persönlichen Plan mit schriftlichem Festpreis – Einheitspreise veröffentlichen wir nie.
+445|Senden Sie Ihre Fotos oder Ihr Röntgenbild per WhatsApp. Nachdem der Zahnarzt Ihren Fall geprüft hat, erhalten Sie einen persönlichen Plan mit schriftlichem Festpreis.
 446|%(treatment)s in %(city)s – persönlicher Plan
 447|%(treatment)s in %(city)s vergleichen: günstige persönliche Angebote, Aufenthaltsdauer, Erfahrung des Zahnarztes und Patientenbewertungen. Beratung per WhatsApp.
 448|Was kostet eine Zahnbehandlung in der Türkei?
 449|Zahnbehandlung in der Türkei ist im Vergleich zu Westeuropa sehr günstig. Die genauen Kosten hängen von Ihren Zähnen ab, deshalb erhalten Sie einen persönlichen Festpreis, nachdem der Zahnarzt Ihre Fotos oder Ihr Röntgenbild gesehen hat – rufen Sie an oder senden Sie sie per WhatsApp.
 450|Warum veröffentlichen Sie keine Preisliste?
-451|Weil eine Preisliste allen dieselbe Behandlung verkauft. Zwei Patienten, die nach „Implantaten“ fragen, brauchen oft völlig verschiedene Pläne. Wir nennen Ihnen lieber Ihren echten Preis.
-452|Sind billige Zahnkliniken in der Türkei ein Risiko?
-453|Ein sehr niedriger Preis bedeutet oft billigere Materialien, keine Diagnose oder unnötige Behandlung. Fragen Sie nach Materialmarken, dem Namen des Zahnarztes und einem schriftlichen Plan – Qualität und günstige Preise schließen sich nicht aus.
+451|Weil zwei Patienten, die nach „Implantaten“ fragen, völlig verschiedene Pläne brauchen können. Nachdem der Zahnarzt Ihren Fall gesehen hat, nennen wir Ihnen Ihren eigenen Preis schriftlich.
+452|Wie kann ich Zahnarzt-Angebote aus der Türkei vergleichen?
+453|Fragen Sie, welche Materialmarken verwendet werden, wer der behandelnde Zahnarzt ist, und nach einem schriftlichen Plan auf Grundlage Ihres Röntgenbilds. Mit diesen Antworten können Sie Angebote auf gleicher Basis vergleichen.
 454|Ist der Preis fest?
-455|Ja. Was wir vor der Behandlung schriftlich vereinbaren, zahlen Sie – keine versteckten Kosten.
+455|Ja. Was wir vor der Behandlung schriftlich vereinbaren, zahlen Sie.
 456|Zahnarzt Türkei Preise 2026 – günstig, persönliches Angebot
 457|Was kosten Zähne in der Türkei? Sehr günstige Zahnbehandlung in Istanbul mit schriftlichem Festpreis. Rufen Sie an oder schreiben Sie per WhatsApp.
 458|Zahnbehandlung Türkei Kosten: günstig – und persönlich
-459|Was kosten Zähne in der Türkei? Sehr günstig im Vergleich zu zu Hause – die ehrliche Antwort ist aber ein persönliches Angebot, keine Preisliste.
+459|Was kosten Zähne in der Türkei? Meist weniger als zu Hause. Der genaue Betrag kommt als persönliches schriftliches Angebot, nachdem der Zahnarzt Ihren Fall gesehen hat.
 460|%(treatment)s Kosten in der Türkei – günstig, mit Festpreis
 461|%(treatment)s Türkei Kosten 2026 – persönliches Angebot
 462|Was kostet %(treatment)s in der Türkei? Sehr günstig in Istanbul, mit schriftlichem Festpreis, nachdem der Zahnarzt Ihren Fall gesehen hat. Anruf oder WhatsApp.
@@ -465,7 +465,7 @@
 465|pakete/
 466|zahnurlaub-aus/
 467|ratgeber/
-468|Sehr günstig – mit schriftlichem Festpreis und ohne versteckte Kosten.
+468|Ein persönlicher Plan mit schriftlichem Festpreis.
 469|Persönliche Zahnreise-Pakete ansehen
 470|Nach Behandlung, Stadt und Sprache filtern – und geprüfte Kliniken nebeneinander vergleichen.
 471|Rufen Sie uns an
@@ -476,12 +476,12 @@
 476|Persönliche Zahnreise-Pakete entdecken
 477|Was ein persönliches Zahnpaket enthält
 478|Zuerst die Diagnose
-479|Untersuchung, Röntgen und 3D-Scan durch den Zahnarzt – der Plan folgt der Diagnose, nicht einer Preisliste.
+479|Untersuchung, Röntgen und 3D-Scan durch den Zahnarzt — der Plan folgt der Diagnose.
 480|Nur die Behandlung, die Sie brauchen
-481|Wir erhalten zuerst die eigenen Zähne. Keine unnötigen Kronen, kein abgeschliffener gesunder Zahnschmelz.
+481|Wir erhalten zuerst die eigenen Zähne und lassen gesunden Zahnschmelz, wo immer möglich, unberührt.
 482|Einfach reisen
 483|Termine passend zu Ihren Flügen, Hilfe bei Transfers und ein Hotel nahe der Klinik.
-484|Sehr günstig – und was wir schriftlich vereinbaren, zahlen Sie.
+484|Was wir schriftlich vereinbaren, zahlen Sie.
 485|Nachsorge zu Hause
 486|Betreuung per WhatsApp und Videoanruf, wenn Sie wieder zu Hause sind.
 487|7 Tage die Woche geöffnet
@@ -500,7 +500,7 @@
 500|Abflugorte
 501|Patienten aus %(c)s fliegen meist ab %(list)s nach Istanbul.
 502|Für Fernreisende planen wir die Behandlung so, dass möglichst wenige Reisen nötig sind, und nehmen uns beim ersten Besuch genug Zeit.
-503|Viele Zahnurlaub-Pakete verkaufen jedem dieselben Veneers. Wir beginnen mit einer Diagnose, erhalten zuerst gesunde Zähne und empfehlen nur die Behandlung, die Sie wirklich brauchen.
+503|Es gibt auch günstigere Optionen; fragen Sie einfach.
 504|Flugzeit
 505|Geöffnet
 506|7 Tage die Woche
@@ -513,18 +513,18 @@
 513|Nachsorge per WhatsApp nach Ihrer Rückkehr
 514|Typischer Aufenthalt in Istanbul: %(d)s Tage.
 515|So wählen Sie die beste Klinik für %(name)s in Istanbul
-516|Die beste Klinik für %(name)s in Istanbul und der Türkei ist nicht die mit dem billigsten Angebot oder der größten Werbung – sondern die, in der ein erfahrener Zahnarzt Sie untersucht, die Alternativen erklärt und %(name)s nur empfiehlt, wenn Sie es wirklich brauchen.
+516|Eine gute Klinik für %(name)s in Istanbul und der Türkei ist eine, in der ein erfahrener Zahnarzt Sie untersucht, die Alternativen erklärt und %(name)s nur empfiehlt, wenn Sie es wirklich brauchen.
 517|Fragen Sie, wer Sie behandelt, und nach der Qualifikation des Zahnarztes
 518|Fragen Sie nach Marke und Herkunft jedes Materials
 519|Lesen Sie Bewertungen auf Google und Trustpilot – und wie die Klinik antwortet
-520|Akzeptieren Sie nie einen Plan, bevor jemand Ihre Zähne untersucht hat
+520|Bitten Sie um eine Untersuchung, bevor Sie einem Plan zustimmen
 521|Alles über %(name)s
 522|%(name)s Kosten in der Türkei
 523|Anreise aus
 524|%(n)s Google-Bewertung‖%(n)s Google-Bewertungen
 525|auf Google lesen
 526|Foto für eine Einschätzung senden
-527|Unverbindlich · Antwort vom Zahnarzt, nicht vom Callcenter · 7 Tage die Woche geöffnet
+527|Unverbindlich · der Zahnarzt antwortet persönlich · 7 Tage die Woche geöffnet
 528|Echtes Foto aus unserer Klinik in Şişli, Istanbul
 529|Mehr über uns
 530|Transparent aus Prinzip – prüfen Sie uns selbst
@@ -534,7 +534,7 @@
 534|Nach der Behandlung
 535|In unserer Klinik
 536|Was kostet es?
-537|Unsere Preise sind sehr günstig – aber wir veröffentlichen nie Einheitspreise, denn kein Mund ist wie der andere. Nachdem der Zahnarzt Ihre Fotos oder Ihr Röntgenbild gesehen hat, erhalten Sie einen schriftlichen Festpreis. Was wir vereinbaren, zahlen Sie.
+537|Kein Mund ist wie der andere, deshalb richtet sich der Preis nach dem Behandlungsplan. Nachdem der Zahnarzt Ihre Fotos oder Ihr Röntgenbild gesehen hat, erhalten Sie einen schriftlichen Festpreis. Was wir vereinbaren, zahlen Sie.
 538|Meinen Preis per WhatsApp anfragen
 539|Wer Sie behandelt
 540|Absolvent der Zahnmedizinischen Fakultät der Universität Ankara
@@ -547,7 +547,7 @@
 547|mit schriftlichem Festpreis, unverbindlich.
 548|Nach Istanbul kommen
 549|wir planen die Termine passend zu Ihren Flügen.
-550|Gesunder Zahnschmelz wächst nie nach. Bevor jemand Ihre Zähne für ein Schablonen-Lächeln abschleift, holen Sie eine Zweitmeinung von einem Zahnarzt ein, der zuerst Zähne erhält.
+550|Gesunder Zahnschmelz wächst nicht nach, deshalb planen wir so, dass er erhalten bleibt. Wenn Sie bereits einen Behandlungsplan haben, können Sie ihn uns für eine Zweitmeinung senden.
 551|Was unsere Patienten sagen
 552|Weitere Ratgeber
 553|Was den Preis Ihrer Behandlung bestimmt
@@ -557,7 +557,7 @@
 557|Implantatsystem, Zirkon oder E.max – wir nennen jede Marke in Ihrem Plan.
 558|Anzahl der Besuche
 559|Manche Behandlungen brauchen eine Reise, Implantate meist zwei.
-560|Das billigste Angebot ist oft das teuerste: unnötige Kronen, abgeschliffene gesunde Zähne und Reparaturen zu Hause. Qualität und günstige Preise schließen sich nicht aus.
+560|Wir planen nur die Behandlung, die Sie brauchen, und nennen die Materialien schriftlich. Qualität und günstige Preise schließen sich nicht aus.
 561|Nach den Kosten einer bestimmten Behandlung fragen
 562|%(name)s Kosten
 563|Was den Preis für %(name)s beeinflusst
@@ -570,7 +570,7 @@
 570|Behandlung persönlich durch den Zahnarzt
 571|Schriftliche Garantieinformationen
 572|Nachsorge per WhatsApp
-573|Zahnmedizin ist mehr als ein Hollywood Smile. Wir empfehlen nur, was Sie wirklich brauchen – das ist auch der günstigste Plan.
+573|Wir empfehlen nur, was Sie wirklich brauchen — das ist auch der günstigste Plan.
 574|Schlecht
 575|Mittel
 576|Gut
@@ -587,7 +587,7 @@
 587|Für Reiseplanung, Transfers und Unterkunft arbeiten wir mit unserer Partneragentur zusammen. Medizinische Entscheidungen trifft immer der Zahnarzt.
 588|Zahntourismus mit Sterr Agency
 589|Ich möchte einen individuellen Behandlungsplan.
-590|Eine Behandlung, für Sie geplant — keine Schablone
+590|Eine Behandlung, für Sie geplant
 591|Digitales Smile Design, minimale Präparation und ein erfahrener Zahnarzt für jeden Schritt. Gesunde Zahnsubstanz wird zuerst erhalten.
 592|Erhalten Sie einen Behandlungsplan für Ihre Zähne
 593|Senden Sie ein Foto oder Röntgenbild. Der Zahnarzt prüft Ihren Fall persönlich und erklärt, welche Option am längsten hält — und warum.
@@ -601,12 +601,12 @@
 601|Meinen persönlichen Behandlungsplan erhalten
 602|Lernen Sie Ihren Zahnarzt kennen
 603|Behandlungen, die um Sie herum geplant werden
-604|Keine Pauschalpakete: Ihr Plan wird nur für Sie erstellt, nachdem der Zahnarzt Ihren Fall geprüft hat.
+604|Ihr Plan wird für Sie erstellt, nachdem der Zahnarzt Ihren Fall geprüft hat.
 605|Alles hier ist echt
 606|Tut die Behandlung weh?
 607|Die Behandlung erfolgt unter örtlicher Betäubung: Sie spüren Druck, aber keinen Schmerz. Der Zahnarzt erklärt jeden Schritt vorher, und Sie können jederzeit um eine Pause bitten.
 608|Wird mein Behandlungsplan persönlich für mich erstellt?
-609|Ja. Wir verkaufen keine Pauschalpakete: Der Zahnarzt prüft Ihre Fotos oder Ihr Röntgenbild, erhält zuerst gesunde Zähne und plant nur, was Sie wirklich brauchen.
+609|Ja. Der Zahnarzt prüft Ihre Fotos oder Ihr Röntgenbild, erhält zuerst gesunde Zähne und plant nur, was Sie wirklich brauchen.
 610|Sind die Bewertungen und Fotos auf dieser Website echt?
 611|Ja. Unsere Bewertungen stehen mit Quelle auf Google, und die Fotos zeigen unsere eigene Klinik, unser Team und unsere Patienten (mit deren Einverständnis).
 612|Kann ich einen privaten, diskreten Termin bekommen?
@@ -616,16 +616,16 @@
 616|Vorher & nachher — unsere eigenen Patienten
 617|Jedes Foto zeigt einen echten Patienten unserer Klinik, veröffentlicht mit Einverständnis. Zum Vergleichen ziehen.
 618|Ziehen, um vorher und nachher zu vergleichen
-619|Persönliche Beurteilung, 3D-Scan und Untersuchung in Istanbul, die Behandlung selbst und Nachsorge per WhatsApp, wenn Sie wieder zu Hause sind. Statt Extras zu bündeln, investieren wir Ihr Budget in Ihren Behandlungsplan — und es gibt auch günstigere Optionen.
+619|Persönliche Beurteilung, 3D-Scan und Untersuchung in Istanbul, die Behandlung selbst und Nachsorge per WhatsApp, wenn Sie wieder zu Hause sind. Ihr Budget fließt in Ihren Behandlungsplan, und es gibt auch günstigere Optionen.
 620|Warum ist ein individuelles Paket das bessere Angebot?
-621|Weil Sie für Ihre Behandlung bezahlen, nicht für Extras. Ihr Budget fließt in die Zeit des Zahnarztes, hochwertige Materialien und ein langlebiges Ergebnis — und es gibt auch günstigere Optionen. Fragen Sie uns per WhatsApp.
+621|Weil Ihr Budget in die Zeit des Zahnarztes, hochwertige Materialien und ein langlebiges Ergebnis fließt. Es gibt auch günstigere Optionen — fragen Sie uns per WhatsApp.
 622|Zahnurlaub-Pakete in der Türkei auf Basis einer echten Diagnose: Beurteilung, Behandlung und Nachsorge. Ihr Budget fließt in Ihre Behandlung, nicht in Extras. Ihren persönlichen Plan erhalten Sie per WhatsApp.
-623|Zahnbehandlung ist mehr als ein Hollywood-Lächeln. Ihr Paket basiert auf einer echten Diagnose — und Ihr Budget fließt in Ihre Behandlung, nicht in Extras.
+623|Ihr Paket basiert auf einer echten Diagnose, und Ihr Budget fließt in Ihre Behandlung.
 624|%(treatment)s-Paket in Istanbul auf Basis Ihrer Diagnose: Beurteilung, Behandlung und Nachsorge. Ihr Budget fließt in Ihre Behandlung, nicht in Extras. Ihren persönlichen Plan erhalten Sie per WhatsApp.
 625|Wir konzentrieren uns auf Ihre Behandlung und arbeiten mit unserer Partneragentur zusammen. Medizinische Entscheidungen bleiben immer beim Zahnarzt.
 626|Wir planen Ihre Termine passend zu Ihren Reisedaten.
 627|Ihr Budget fließt in Ihre Behandlung
-628|Keine Paket-Extras — stattdessen investieren wir in Ihren Behandlungsplan, und es gibt auch günstigere Optionen.
+628|Ihr Budget fließt in Ihren Behandlungsplan, und es gibt auch günstigere Optionen.
 629|Ihr Budget fließt in Ihre Behandlung, nicht in Extras
 630|Ihr Budget fließt dorthin, wo es zählt — in Ihre Behandlung. Es gibt auch günstigere Optionen; fragen Sie einfach.
 631|Hallo, ich würde gern per WhatsApp-Anruf mit Ihnen sprechen.
@@ -677,7 +677,7 @@
 677|Über uns — Dr. Devrim & Dt. Ekin Sipahi, Familienpraxis
 678|Familiengeführte Zahnpraxis in Şişli, Istanbul: 35+ Jahre Erfahrung, zuerst die Diagnose, nur die nötige Behandlung. Lernen Sie Ihre Zahnärzte kennen.
 679|Zahn-Einschätzung per WhatsApp — Antwort vom Zahnarzt
-680|Foto oder Röntgenbild senden und persönlichen Plan mit schriftlichem Festpreis erhalten — Antwort vom Zahnarzt, nicht vom Callcenter. 7 Tage geöffnet.
+680|Foto oder Röntgenbild senden und persönlichen Plan mit schriftlichem Festpreis erhalten — die Antwort kommt persönlich vom Zahnarzt. 7 Tage geöffnet.
 681|Zahnarzt nahe %(area)s ★%(rating)s — Familienpraxis, 7 Tage offen
 682|Zahnarzt nahe %(area)s: unsere Familienpraxis in Şişli ist %(km)s km entfernt, 7 Tage geöffnet. 35+ Jahre Erfahrung, ★ %(rating)s bei Google. Einschätzung per WhatsApp.
 683|Zahnarzt in %(area)s ★%(rating)s — Familienpraxis, 7 Tage offen
@@ -687,13 +687,13 @@
 687|Ratgeber Zahntourismus 2026 — Türkei & Istanbul, von Zahnärzten
 688|Klinikwahl, Bewertungen, Sicherheit, Reise, Garantie und Nachsorge — ehrliche Ratgeber zur Zahnbehandlung in der Türkei, geschrieben von Zahnärzten in Istanbul.
 689|Zahnurlaub Istanbul 2026 — Ihr Paket, geplant nach Röntgenbild
-690|Kein Einheitspaket: Ihre Zahnbehandlung in Istanbul wird nach Fotos oder Röntgenbild geplant, mit schriftlichem Festpreis und Nachsorge zu Hause.
+690|Ihre Zahnbehandlung in Istanbul wird nach Fotos oder Röntgenbild geplant, mit schriftlichem Festpreis und Nachsorge zu Hause.
 691|%(treatment)s Paket Istanbul — geplant nach Ihrem Röntgenbild
 692|%(treatment)s-Paket in Istanbul: Untersuchung, Behandlung und Nachsorge nach Befund und Reisedaten geplant. Schriftlicher Festpreis.
 693|Zahnbehandlung Istanbul aus %(country)s — Ratgeber 2026
 694|Aus %(country)s zur Zahnbehandlung nach Istanbul? Flugzeit, wie viele Reisen nötig sind, was ein faires Paket enthält und wie die Nachsorge zu Hause läuft.
 695|Zahnarzt Preise Türkei 2026 — was die Kosten wirklich bestimmt
-696|Warum eine Preisliste nicht für jeden Mund passt, was ein faires Angebot enthält und wie Sie per WhatsApp einen schriftlichen Festpreis vom Zahnarzt bekommen.
+696|Was ein Zahnarzt-Angebot enthält, warum es von Ihren eigenen Zähnen abhängt und wie Sie per WhatsApp einen schriftlichen Festpreis vom Zahnarzt bekommen.
 697|%(treatment)s Kosten Türkei 2026 — schriftlicher Festpreis
 698|%(treatment)s in Istanbul: was die Kosten bestimmt, was ein faires Angebot enthält und wie Sie einen schriftlichen Festpreis vom Zahnarzt bekommen.
 699|Zahnbehandlungen in Istanbul 2026 — Implantate, Veneers, Kronen
@@ -704,13 +704,13 @@
 704|Wie eine Wurzelbehandlung einen Zahn rettet
 705|Günstige Zahnbehandlung in Istanbul —
 706|Ihre eigenen Zähne werden zuerst gerettet.
-707|Einen Zahn zu retten kostet meist weit weniger, als ihn zu ersetzen. CE-zertifizierte Materialien, schriftlicher Festpreis, keine versteckten Kosten — der genannte Preis ist der Preis, den Sie zahlen.
+707|Einen Zahn zu retten kostet meist weit weniger, als ihn zu ersetzen. CE-zertifizierte Materialien und ein schriftlicher Festpreis: Der genannte Preis ist der Preis, den Sie zahlen.
 708|wir retten zuerst Ihre natürlichen Zähne.
 709|Ein gesunder Zahn wächst nicht nach. Deshalb behandeln und reparieren wir zuerst Ihre eigenen Zähne — Wurzelbehandlung vor Extraktion, Füllung vor Krone, Komposit vor Veneers — und empfehlen ein Implantat nur, wenn ein Zahn wirklich nicht zu retten ist.
 710|Natürliche Zähne zuerst erhalten
 711|Zuerst erhalten, nur wenn nötig ersetzen
-712|Unser ethisches Protokoll: Wir versuchen, Ihre natürlichen Zähne zu erhalten. Wurzelbehandlung, Füllungen und Komposit kommen vor Implantaten, Kronen und Veneers — kein Upselling, keine unnötigen Eingriffe.
+712|Unser ethisches Protokoll: Wir versuchen, Ihre natürlichen Zähne zu erhalten. Wurzelbehandlung, Füllungen und Komposit kommen vor Implantaten, Kronen und Veneers, und wir empfehlen nur die Behandlung, die Sie brauchen.
 713|Hören Sie unsere Patienten auf Instagram
-714|Natürliche Farbe und Form, passend zu jedem Gesicht. Keine grellweißen Zähne.
-715|Materialien, Nachsorge, was passiert, wenn etwas schiefgeht: Sie erhalten ehrliche Antworten direkt vom Zahnarzt, nicht von einem Callcenter.
+714|Natürliche Farbe und Form, passend zu jedem Gesicht.
+715|Materialien, Nachsorge, was passiert, wenn etwas schiefgeht: Der Zahnarzt beantwortet Ihre Fragen persönlich.
 716|Klinikwahl, Bewertungen, Sicherheit, Reise und Nachsorge: ehrliche Ratgeber zur Zahnbehandlung in der Türkei, geschrieben von Zahnärzten in Istanbul.

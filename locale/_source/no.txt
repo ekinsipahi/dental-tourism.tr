@@ -220,7 +220,7 @@
 220|%(n)s+ pasienter
 221|Tannturisme i Istanbul —
 222|tusenvis stoler på oss.
-223|Ikke stol blindt på oss — se først pasientenes ekte historier. Spør om alt. Ikke noe press, ingen hast.
+223|Se først pasientenes egne historier, og spør oss så om alt du vil.
 224|Se pasientomtaler
 225|Still et spørsmål
 226|Uforpliktende. Bare svar.
@@ -269,12 +269,12 @@
 269|Reis til Istanbul
 270|Vi planlegger timene etter flyreisene dine og hjelper med logistikken.
 271|Behandling og oppfølging
-272|Etter at du har reist hjem, fortsetter oppfølgingen på WhatsApp — du er aldri alene.
+272|Etter at du har reist hjem, fortsetter oppfølgingen på WhatsApp.
 273|Første vurdering
 274|Vi ringer deg
-275|Uansett hvor du er, fyll ut skjemaet for en kort konsultasjon. Uforpliktende og uten press.
+275|Uansett hvor du er, fyll ut skjemaet for en kort konsultasjon. Uforpliktende.
 276|Ingen forpliktelser overhodet
-277|Fast pris — ingen skjulte gebyrer
+277|Fast pris skriftlig
 278|For raskere svar kan du skrive direkte til tannlegen:
 279|Nettstedet drives av %(name)s. Vi behandler personopplysningene du sender oss (navn, telefonnummer, e-post, melding og bilder) kun for å besvare henvendelsen din og planlegge behandlingen.
 280|Hvilke opplysninger vi samler inn
@@ -385,16 +385,16 @@
 385|Bekreftet pasient
 386|Svar fra klinikken
 387|Hva koster tannbehandling i Istanbul?
-388|Svært rimelig sammenlignet med Vest-Europa – med de samme materialene og teknikkene. Vi publiserer ikke standardpriser: ring oss eller send bilder på WhatsApp, så får du en skriftlig fast pris før behandlingen starter.
+388|Behandling i Istanbul koster vanligvis mindre enn i Vest-Europa, med de samme materialene og teknikkene. Den nøyaktige prisen avhenger av tennene dine: ring oss eller send bilder på WhatsApp, så får du en skriftlig fast pris før behandlingen starter.
 389|Etisk tannbehandling i Istanbul hos en erfaren tannlege. Implantater, fasetter, zirkoniakroner – svært rimelig, skriftlig fast pris. Rådgivning på WhatsApp.
 390|Google-omtaler
 391|Rolig, smertefritt og forklart steg for steg
-392|Lokalbedøvelse, en tannlege som forklarer alt først, og ingen beslutninger under press.
+392|Lokalbedøvelse, en tannlege som forklarer alt først, og tid til å bestemme deg.
 393|Sjekk alt før du stoler på oss
 394|Ekte omtaler med kilde, navngitte materialer og en skriftlig plan før reisen.
-395|Svært rimelig – og fast pris på papiret
-396|Ingen skjulte kostnader. Ring eller skriv til oss og få ditt personlige tilbud.
-397|Tid med tannlegen din, ikke med et salgsteam
+395|Fast pris på papiret
+396|Ring eller skriv til oss og få ditt personlige tilbud skriftlig.
+397|Tid med tannlegen din
 398|Én erfaren tannlege med ansvar for hele behandlingen, førsteklasses materialer og diskret oppfølging.
 399|Ingen fordømmelse – bare løsninger
 400|Uansett hvordan tennene dine ser ut, har vi sett det før. Vi starter med det som kan reddes.
@@ -404,28 +404,28 @@
 404|Fortell oss reisedatoene dine; vi planlegger timene etter flyreisene.
 405|Planlegg besøket med én melding
 406|Send bilder og reisedatoer på WhatsApp – vi svarer med din personlige plan.
-407|Tannbehandling er mer enn et Hollywood-smil
+407|Et friskt og varig resultat kommer først
 408|Vi bevarer friske tenner først og planlegger en ekte behandling bare for deg.
 409|Guider om tannturisme – Tyrkia & Istanbul
 410|Ærlige guider om tannbehandling i Tyrkia: valg av klinikk, omtaler, reise, garanti og oppfølging – fra en tannlege i Istanbul.
 411|Guider
 412|Guider om tannturisme: Tyrkia og Istanbul
-413|Alt du trenger for å bestemme deg trygt – skrevet av en tannlege, uten salgsprat.
+413|Alt du trenger for å bestemme deg trygt — skrevet av en tannlege.
 414|Guide
 415|Hva er tannturisme?
 416|Tannturisme betyr å reise til et annet land for tannbehandling – som regel for å kombinere erfarne tannleger, moderne klinikker og betydelig lavere kostnader med en kort reise.
 417|Hva inngår i en tannturismepakke?
 418|En personlig vurdering, 3D-skanning og undersøkelse i Istanbul, selve behandlingen, koordinering av transport og hotell og oppfølging på WhatsApp når du er hjemme.
 419|Hva koster en tannpakke?
-420|Vi selger ikke pakker til fast pris, for ingen munn er lik. Send bilder eller røntgen på WhatsApp, så får du en personlig behandlingsplan med skriftlig fast pris.
+420|Ingen munn er lik, så planen kommer først. Send bilder eller røntgen på WhatsApp, så får du en personlig behandlingsplan med skriftlig fast pris.
 421|Er en all inclusive Hollywood-smil-pakke en god idé?
-422|Bare hvis du virkelig trenger den. Pakker som selger 20 fasetter før noen har undersøkt tennene dine, fjerner ofte frisk tannsubstans. En ekte plan starter med en diagnose.
+422|Bare hvis du virkelig trenger den. Hvor mange fasetter eller kroner som lages, avgjøres etter undersøkelsen, slik at frisk tannsubstans bevares. En plan starter med en diagnose.
 423|Hvor lang tid tar en tannreise til Tyrkia?
 424|De fleste behandlinger tar 3–7 dager i Istanbul. Implantater krever som regel to korte besøk med noen måneders mellomrom; vi planlegger begge etter flyreisene dine.
 425|Tannreiser til Istanbul – personlige, ikke standardpakker
 426|Tannreise til Tyrkia basert på en ekte diagnose: undersøkelse, behandling, transport, hotell og oppfølging. Ingen ferdigpakker – din personlige plan på WhatsApp.
 427|Tannreiser
-428|Tannreiser til Istanbul – personlige, ikke standardpakker
+428|Tannreiser til Istanbul — planlagt for hver pasient
 429|Tannbehandling er mer enn et Hollywood-smil. Pakken din bygger på en ekte diagnose: undersøkelse, behandling, transport, hotell og oppfølging.
 430|%(treatment)s – pakke i Istanbul
 431|%(treatment)s pakke Tyrkia – personlig plan, ikke et ferdig tilbud
@@ -440,23 +440,23 @@
 440|Omtrent %(hours)s timer, avhengig av avgangsflyplass og forbindelse.
 441|Hvor mange reiser trenger jeg fra %(country)s?
 442|Hva skjer når jeg er tilbake i %(country)s?
-443|Oppfølgingen fortsetter på WhatsApp og e-post. Ved behov samarbeider vi med en lokal tannlege og veileder deg via videosamtale – du står aldri alene.
+443|Oppfølgingen fortsetter på WhatsApp og e-post. Ved behov samarbeider vi med en lokal tannlege og veileder deg via videosamtale.
 444|Hvordan får jeg pris på tannpakken min?
-445|Send bilder eller røntgen på WhatsApp. Når tannlegen har gått gjennom saken din, får du en personlig plan med skriftlig fast pris – vi publiserer aldri standardpriser.
+445|Send bilder eller røntgen på WhatsApp. Når tannlegen har gått gjennom saken din, får du en personlig plan med skriftlig fast pris.
 446|%(treatment)s i %(city)s – personlig plan
 447|Sammenlign %(treatment)s i %(city)s: rimelige personlige tilbud, oppholdets lengde, tannlegens erfaring og pasientomtaler. Rådgivning på WhatsApp.
 448|Hva koster tannbehandling i Tyrkia?
 449|Tannbehandling i Tyrkia er svært rimelig sammenlignet med Vest-Europa. Nøyaktig pris avhenger av tennene dine, så du får en personlig fast pris når tannlegen har sett bildene eller røntgenbildet – ring oss eller send dem på WhatsApp.
 450|Hvorfor publiserer dere ikke en prisliste?
-451|Fordi en prisliste selger samme behandling til alle. To pasienter som spør etter «implantater», kan trenge helt forskjellige planer. Vi forteller deg heller den reelle prisen.
-452|Er billige tannklinikker i Tyrkia en risiko?
-453|En svært lav pris betyr ofte billigere materialer, ingen diagnose eller unødvendig behandling. Spør om materialmerker, tannlegens navn og en skriftlig plan – kvalitet og rimelige priser kan gå hånd i hånd.
+451|Fordi to pasienter som spør etter «implantater», kan trenge helt forskjellige planer. Når tannlegen har sett saken din, oppgir vi din egen pris skriftlig.
+452|Hvordan kan jeg sammenligne tannlegetilbud fra Tyrkia?
+453|Spør hvilke materialmerker som brukes, hvem tannlegen er, og be om en skriftlig plan basert på røntgenbildet ditt. Med disse svarene kan du sammenligne tilbud på samme grunnlag.
 454|Er prisen fast?
-455|Ja. Det vi avtaler skriftlig før behandlingen, er det du betaler – ingen skjulte kostnader.
+455|Ja. Det vi avtaler skriftlig før behandlingen, er det du betaler.
 456|Tannlege Tyrkia priser 2026 – rimelig, personlig tilbud
 457|Hva koster tenner i Tyrkia? Svært rimelig tannbehandling i Istanbul med skriftlig fast pris. Ring eller skriv på WhatsApp.
 458|Tannbehandling i Tyrkia – priser: rimelig og personlig
-459|Hva koster tenner i Tyrkia? Svært rimelig sammenlignet med hjemme – men det ærlige svaret er et personlig tilbud, ikke en prisliste.
+459|Hva koster tenner i Tyrkia? Vanligvis mindre enn hjemme. Det nøyaktige beløpet kommer som et personlig skriftlig tilbud, etter at tannlegen har sett saken din.
 460|%(treatment)s pris i Tyrkia – rimelig, med fast pris
 461|%(treatment)s pris Tyrkia 2026 – personlig tilbud
 462|Hva koster %(treatment)s i Tyrkia? Svært rimelig i Istanbul, med skriftlig fast pris når tannlegen har sett saken din. Ring eller WhatsApp.
@@ -465,7 +465,7 @@
 465|pakker/
 466|tannreise-fra/
 467|guide/
-468|Svært rimelig – med skriftlig fast pris og ingen skjulte kostnader.
+468|En personlig plan med fast skriftlig pris.
 469|Se personlige tannreiser
 470|Filtrer på behandling, by og språk – og sammenlign verifiserte klinikker side om side.
 471|Ring oss
@@ -476,12 +476,12 @@
 476|Utforsk personlige tannreiser
 477|Hva en personlig tannpakke inneholder
 478|Diagnose først
-479|Undersøkelse, røntgen og 3D-skanning av tannlegen – planen følger diagnosen, ikke en prisliste.
+479|Undersøkelse, røntgen og 3D-skanning av tannlegen — planen følger diagnosen.
 480|Bare behandlingen du trenger
-481|Vi bevarer egne tenner først. Ingen unødvendige kroner, ingen frisk emalje slipt bort.
+481|Vi bevarer egne tenner først og lar frisk emalje bli der den er, så langt det er mulig.
 482|Enkel reise
 483|Timer etter flyreisene dine, hjelp med transport og et hotell nær klinikken.
-484|Svært rimelig – og det vi avtaler skriftlig, er det du betaler.
+484|Det vi avtaler skriftlig, er det du betaler.
 485|Oppfølging hjemme
 486|Oppfølging på WhatsApp og videosamtale når du er hjemme.
 487|Åpent 7 dager i uken
@@ -500,7 +500,7 @@
 500|Avreisebyer
 501|Pasienter fra %(c)s flyr som regel fra %(list)s til Istanbul.
 502|For pasienter langveisfra planlegger vi behandlingen med så få reiser som mulig og tar oss god tid ved første besøk.
-503|Mange tannreiser selger de samme fasettene til alle. Vi starter med en diagnose, bevarer friske tenner først og anbefaler bare behandlingen du virkelig trenger.
+503|Det finnes også rimeligere alternativer; bare spør.
 504|Flytid
 505|Åpent
 506|7 dager i uken
@@ -513,18 +513,18 @@
 513|Oppfølging på WhatsApp når du er hjemme
 514|Vanlig opphold i Istanbul: %(d)s dager.
 515|Slik velger du den beste klinikken for %(name)s i Istanbul
-516|Den beste klinikken for %(name)s i Istanbul og Tyrkia er ikke den med billigst tilbud eller mest reklame – men den der en erfaren tannlege undersøker deg, forklarer alternativene og bare anbefaler %(name)s hvis du virkelig trenger det.
+516|En god klinikk for %(name)s i Istanbul og Tyrkia er en der en erfaren tannlege undersøker deg, forklarer alternativene og bare anbefaler %(name)s hvis du virkelig trenger det.
 517|Spør hvem som behandler deg, og om tannlegens kvalifikasjoner
 518|Spør om merke og opprinnelse for hvert materiale
 519|Les omtaler på Google og Trustpilot – og hvordan klinikken svarer
-520|Godta aldri en plan før noen har undersøkt tennene dine
+520|Be om en undersøkelse før du godtar en plan
 521|Alt om %(name)s
 522|%(name)s – pris i Tyrkia
 523|Reiser du fra
 524|%(n)s Google-omtale‖%(n)s Google-omtaler
 525|les dem på Google
 526|Send et bilde for en vurdering
-527|Uforpliktende · svar fra tannlegen, ikke et kundesenter · åpent 7 dager i uken
+527|Uforpliktende · tannlegen svarer personlig · åpent 7 dager i uken
 528|Ekte bilde fra klinikken vår i Şişli, Istanbul
 529|Les mer om oss
 530|Åpne av prinsipp – sjekk oss selv
@@ -534,7 +534,7 @@
 534|Etter behandlingen
 535|Inne på klinikken vår
 536|Hva koster det?
-537|Prisene våre er svært rimelige – men vi publiserer aldri standardpriser, for ingen munn er lik. Når tannlegen har sett bildene eller røntgenbildet ditt, får du en skriftlig fast pris. Det vi avtaler, er det du betaler.
+537|Ingen munn er lik, så prisen følger behandlingsplanen. Når tannlegen har sett bildene eller røntgenbildet ditt, får du en skriftlig fast pris. Det vi avtaler, er det du betaler.
 538|Spør om min pris på WhatsApp
 539|Hvem som behandler deg
 540|Utdannet ved det odontologiske fakultet ved Ankara universitet
@@ -547,7 +547,7 @@
 547|med skriftlig fast pris, uforpliktende.
 548|Kom til Istanbul
 549|vi planlegger timene etter flyreisene dine.
-550|Frisk emalje vokser aldri ut igjen. Før noen sliper ned tennene dine for et malsmil, få en annen vurdering fra en tannlege som bevarer tenner først.
+550|Frisk emalje vokser ikke ut igjen, så vi planlegger ut fra å bevare den. Har du allerede en behandlingsplan, kan du sende den til oss for en annen vurdering.
 551|Hva pasientene våre sier
 552|Flere guider
 553|Hva som avgjør prisen på behandlingen din
@@ -557,7 +557,7 @@
 557|Implantatsystem, zirkonia eller E.max – vi oppgir hvert merke i planen din.
 558|Antall besøk
 559|Noen behandlinger krever én reise, implantater som regel to.
-560|Det billigste tilbudet er ofte det dyreste: unødvendige kroner, nedslipte friske tenner og reparasjoner hjemme. Kvalitet og rimelige priser kan gå hånd i hånd.
+560|Vi planlegger bare behandlingen du trenger, og oppgir materialene skriftlig. Kvalitet og rimelige priser kan gå hånd i hånd.
 561|Spør om prisen på en bestemt behandling
 562|%(name)s – pris
 563|Hva som påvirker prisen på %(name)s
@@ -570,7 +570,7 @@
 570|Behandling personlig av tannlegen
 571|Skriftlig garantiinformasjon
 572|Oppfølging på WhatsApp
-573|Tannbehandling er mer enn et Hollywood-smil. Vi anbefaler bare det du virkelig trenger – det er også den rimeligste planen.
+573|Vi anbefaler bare det du virkelig trenger — det er også den rimeligste planen.
 574|Dårlig
 575|Middels
 576|Bra
@@ -587,7 +587,7 @@
 587|For reiseplanlegging, transport og overnatting samarbeider vi med partnerbyrået vårt. Medisinske beslutninger tas alltid av tannlegen.
 588|Tannturisme med Sterr Agency
 589|Jeg ønsker en personlig behandlingsplan.
-590|En behandling planlagt for deg — ikke en mal
+590|En behandling planlagt for deg
 591|Digital smile design, minimal preparering og én erfaren tannlege i hvert steg. Frisk tannsubstans bevares først.
 592|Få en behandlingsplan laget for dine tenner
 593|Send et bilde eller røntgen. Tannlegen vurderer saken din personlig og forklarer hvilket alternativ som varer lengst — og hvorfor.
@@ -601,12 +601,12 @@
 601|Få min personlige behandlingsplan
 602|Møt tannlegen din
 603|Behandlinger planlagt rundt deg
-604|Ingen standardpakker: planen din lages bare for deg, etter at tannlegen har vurdert saken din.
+604|Planen din lages for deg, etter at tannlegen har vurdert saken din.
 605|Alt her er ekte
 606|Gjør behandlingen vondt?
 607|Behandlingen gjøres med lokalbedøvelse: du kjenner trykk, men ikke smerte. Tannlegen forklarer hvert steg før start, og du kan når som helst be om en pause.
 608|Blir behandlingsplanen min laget personlig for meg?
-609|Ja. Vi selger ikke ferdige pakker: tannlegen vurderer bildene eller røntgen, bevarer friske tenner først og planlegger bare det du faktisk trenger.
+609|Ja. Tannlegen vurderer bildene eller røntgen, bevarer friske tenner først og planlegger bare det du faktisk trenger.
 610|Er anmeldelsene og bildene på denne siden ekte?
 611|Ja. Anmeldelsene våre ligger på Google med kilde, og bildene viser vår egen klinikk, vårt team og våre pasienter (med deres samtykke).
 612|Kan jeg få en privat, diskret time?
@@ -616,16 +616,16 @@
 616|Før & etter — våre egne pasienter
 617|Hvert bilde viser en ekte pasient ved klinikken vår, delt med samtykke. Dra for å sammenligne.
 618|Dra for å sammenligne før og etter
-619|En personlig vurdering, 3D-skanning og undersøkelse i Istanbul, selve behandlingen og oppfølging på WhatsApp når du er hjemme igjen. I stedet for å legge til ekstra tjenester investerer vi budsjettet ditt i behandlingsplanen din — og det finnes også rimeligere alternativer.
+619|En personlig vurdering, 3D-skanning og undersøkelse i Istanbul, selve behandlingen og oppfølging på WhatsApp når du er hjemme igjen. Budsjettet ditt går til behandlingsplanen din — og det finnes også rimeligere alternativer.
 620|Hvorfor gir en personlig pakke mer for pengene?
-621|Fordi du betaler for behandlingen din, ikke for ekstra tjenester. Budsjettet ditt går til tannlegens tid, kvalitetsmaterialer og et varig resultat — og det finnes også rimeligere alternativer. Spør oss på WhatsApp.
+621|Fordi budsjettet ditt går til tannlegens tid, kvalitetsmaterialer og et varig resultat. Det finnes også rimeligere alternativer — spør oss på WhatsApp.
 622|Tannlegereiser til Tyrkia bygget på en ekte diagnose: vurdering, behandling og oppfølging. Budsjettet ditt går til behandlingen, ikke til ekstra tjenester. Få din personlige plan på WhatsApp.
-623|Tannbehandling er mer enn et Hollywood-smil. Pakken din bygger på en ekte diagnose — og budsjettet ditt går til behandlingen, ikke til ekstra tjenester.
+623|Pakken din bygger på en ekte diagnose, og budsjettet ditt går til behandlingen.
 624|%(treatment)s-pakke i Istanbul bygget på diagnosen din: vurdering, behandling og oppfølging. Budsjettet ditt går til behandlingen, ikke til ekstra tjenester. Få din personlige plan på WhatsApp.
 625|Vi fokuserer på behandlingen din og samarbeider med vårt partnerbyrå. Medisinske beslutninger ligger alltid hos tannlegen.
 626|Vi planlegger timene dine etter reisedatoene dine.
 627|Budsjettet ditt går til behandlingen
-628|Ingen ekstra tjenester i pakken — i stedet investerer vi i behandlingsplanen din, og det finnes også rimeligere alternativer.
+628|Budsjettet ditt går til behandlingsplanen din, og det finnes også rimeligere alternativer.
 629|Budsjettet ditt går til behandlingen, ikke til ekstra tjenester
 630|Budsjettet ditt går dit det betyr noe — til behandlingen din. Det finnes også rimeligere alternativer; bare spør.
 631|Hei, jeg vil gjerne snakke med dere via en WhatsApp-samtale.
@@ -677,7 +677,7 @@
 677|Om oss — Dr. Devrim & Dt. Ekin Sipahi, Familietannleger
 678|Familietannklinikk i Şişli, Istanbul: 35+ års erfaring, diagnose først og bare den behandlingen du trenger. Møt tannlegene som behandler deg.
 679|Tannvurdering på WhatsApp — Tannlegen Svarer
-680|Send et bilde eller røntgenbilde og få en personlig plan med fast skriftlig tilbud — tannlegen svarer, ikke et kundesenter. Åpent 7 dager i uken.
+680|Send et bilde eller røntgenbilde og få en personlig plan med fast skriftlig tilbud — tannlegen svarer personlig. Åpent 7 dager i uken.
 681|Tannlege nær %(area)s ★%(rating)s — Familieklinikk, 7 Dager
 682|Tannlege nær %(area)s: familieklinikken vår i Şişli ligger %(km)s km unna, åpent 7 dager. 35+ års erfaring, ★ %(rating)s på Google. Vurdering på WhatsApp.
 683|Tannlege i %(area)s ★%(rating)s — Familieklinikk, Åpent 7 Dager
@@ -687,13 +687,13 @@
 687|Guider om Tannturisme 2026 — Tyrkia & Istanbul
 688|Velge klinikk, anmeldelser, sikkerhet, reise, garanti og oppfølging — ærlige guider om tannbehandling i Tyrkia, skrevet av tannleger i Istanbul.
 689|Tannlegereise Istanbul 2026 — Planlagt etter Ditt Røntgen
-690|Ingen standardpakke: tannbehandlingen din i Istanbul planlegges ut fra bildene eller røntgenbildet ditt, med fast skriftlig tilbud og oppfølging hjemme.
+690|Tannbehandlingen din i Istanbul planlegges ut fra bildene eller røntgenbildet ditt, med fast skriftlig tilbud og oppfølging hjemme.
 691|%(treatment)s Pakke Istanbul — Planlagt etter Ditt Røntgen
 692|%(treatment)s-pakke i Istanbul: undersøkelse, behandling og oppfølging planlagt etter ditt tilfelle og reisedatoer. Fast skriftlig tilbud.
 693|Tannbehandling i Istanbul fra %(country)s — Guide 2026
 694|Reiser du fra %(country)s for tannbehandling? Flytid, hvor mange reiser som trengs, hva en rettferdig pakke inneholder og hvordan oppfølgingen fungerer hjemme.
 695|Tannlegepriser Tyrkia 2026 — Hva Bestemmer Egentlig Prisen?
-696|Hvorfor én prisliste ikke passer alle munner, hva et rettferdig tilbud inneholder og hvordan du får en fast skriftlig pris fra tannlegen på WhatsApp.
+696|Hva et tannlegetilbud inneholder, hvorfor det avhenger av dine egne tenner og hvordan du får en fast skriftlig pris fra tannlegen på WhatsApp.
 697|%(treatment)s Pris Tyrkia 2026 — Fast Skriftlig Tilbud
 698|%(treatment)s i Istanbul: hva som bestemmer prisen, hva et rettferdig tilbud inneholder og hvordan du får et fast skriftlig tilbud fra tannlegen.
 699|Tannbehandlinger i Istanbul 2026 — Implantater, Fasetter, Kroner
@@ -704,13 +704,13 @@
 704|Slik redder en rotfylling en tann
 705|Rimelig tannbehandling i Istanbul —
 706|dine egne tenner reddes først.
-707|Å redde en tann koster som regel langt mindre enn å erstatte den. CE-merkede materialer, fast skriftlig tilbud og ingen skjulte kostnader — prisen vi oppgir er prisen du betaler.
+707|Å redde en tann koster som regel langt mindre enn å erstatte den. CE-merkede materialer og fast skriftlig tilbud: prisen vi oppgir er prisen du betaler.
 708|vi redder dine egne tenner først.
 709|En frisk tann som går tapt, vokser aldri ut igjen. Derfor behandler og reparerer vi dine egne tenner først — rotfylling før trekking, fylling før krone, kompositt før fasetter — og anbefaler implantat bare når en tann virkelig ikke kan reddes.
 710|Egne tenner reddes først
 711|Redd først, erstatt bare ved behov
-712|Vår etiske protokoll: vi prøver å bevare dine egne tenner. Rotfylling, fyllinger og kompositt kommer før implantater, kroner og fasetter — ingen mersalg, ingen unødvendige inngrep.
+712|Vår etiske protokoll: vi prøver å bevare dine egne tenner. Rotfylling, fyllinger og kompositt kommer før implantater, kroner og fasetter, og vi anbefaler bare behandlingen du trenger.
 713|Hør pasientene våre på Instagram
-714|Naturlig farge og form, tilpasset ansiktet. Ikke kritthvite tenner.
-715|Materialer, oppfølging, hva som skjer hvis noe går galt: du får ærlige svar direkte fra tannlegen, ikke fra et callsenter.
+714|Naturlig farge og form, tilpasset ansiktet.
+715|Materialer, oppfølging, hva som skjer hvis noe går galt: tannlegen svarer personlig på spørsmålene dine.
 716|Valg av klinikk, anmeldelser, sikkerhet, reise og oppfølging: ærlige guider om tannbehandling i Tyrkia, skrevet av tannleger i Istanbul.

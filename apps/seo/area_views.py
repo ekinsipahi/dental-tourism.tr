@@ -69,8 +69,8 @@ def _faq(key, name, routes):
          "answer": _("Yes. Many of our patients are expats or visitors staying in Istanbul. Send a photo or an X-ray on "
                      "WhatsApp and the dentist will reply with your options.")},
         {"question": _("How much does treatment cost?"),
-         "answer": _("Send your photos or X-ray on WhatsApp. After the dentist has reviewed your case you receive "
-                     "a personal plan with a fixed written quote — we never publish one-size-fits-all prices.")},
+         "answer": _("Send your photos or X-ray on WhatsApp. After the dentist has reviewed your case you receive a "
+                     "personal plan with a fixed written quote.")},
     ]
 
 

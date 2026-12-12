@@ -311,14 +311,12 @@ msgid "per smile"
 msgstr "للابتسامة"
 
 #: apps/core/templatetags/site_tags.py:165 apps/seo/common.py:99
-msgid "A treatment planned for you — not a template"
-msgstr "علاج مخطط لك — وليس قالبًا جاهزًا"
+msgid "A treatment planned for you"
+msgstr "علاج مخطط لك"
 
 #: apps/core/templatetags/site_tags.py:166
-msgid ""
-"No one-size-fits-all packages: your plan is made only for you, after the "
-"dentist has examined your case."
-msgstr "لا باقات جاهزة: تُعدّ خطتك لك وحدك بعد أن يفحص الطبيب حالتك."
+msgid "Your plan is made for you, after the dentist has examined your case."
+msgstr "تُعدّ خطتك لك بعد أن يفحص الطبيب حالتك."
 
 #: apps/core/templatetags/site_tags.py:167
 #: templates/home/sections/hero.html:140
@@ -382,14 +380,14 @@ msgstr "كم تكلفة علاج الأسنان في إسطنبول؟"
 
 #: apps/core/templatetags/site_tags.py:200 apps/core/views.py:26
 msgid ""
-"Very affordable compared with Western Europe — with the same materials and "
-"techniques. We do not publish one-size-fits-all prices: call us or send "
-"photos on WhatsApp and you receive a fixed written quote before treatment "
-"starts."
+"Treatment in Istanbul usually costs less than in Western Europe, with the "
+"same materials and techniques. The exact cost depends on your teeth: call us"
+" or send photos on WhatsApp and you receive a fixed written quote before "
+"treatment starts."
 msgstr ""
-"تكلفة مناسبة جداً مقارنة بأوروبا الغربية — بنفس المواد والتقنيات. لا ننشر "
-"أسعاراً موحدة للجميع: اتصل بنا أو أرسل صوراً عبر واتساب وستحصل على سعر ثابت "
-"مكتوب قبل بدء العلاج."
+"العلاج في إسطنبول يكلّف عادةً أقل مما هو في أوروبا الغربية، بنفس المواد "
+"والتقنيات. التكلفة الدقيقة تعتمد على أسنانك: اتصل بنا أو أرسل صوراً عبر "
+"واتساب وستحصل على سعر ثابت مكتوب قبل بدء العلاج."
 
 #: apps/core/templatetags/site_tags.py:203
 msgid "Does the treatment hurt?"
@@ -410,11 +408,11 @@ msgstr "هل ستُعدّ خطة علاجي لي شخصيًا؟"
 
 #: apps/core/templatetags/site_tags.py:207
 msgid ""
-"Yes. We do not sell ready-made packages: the dentist examines your photos or"
-" X-ray, saves healthy teeth first and plans only what you actually need."
+"Yes. The dentist examines your photos or X-ray, saves healthy teeth first "
+"and plans only what you actually need."
 msgstr ""
-"نعم. لا نبيع باقات جاهزة: يفحص الطبيب صورك أو الأشعة، ويحافظ أولًا على "
-"الأسنان السليمة، ولا يخطط إلا لما تحتاجه فعلًا."
+"نعم. يفحص الطبيب صورك أو الأشعة، ويحافظ أولًا على الأسنان السليمة، ولا يخطط "
+"إلا لما تحتاجه فعلًا."
 
 #: apps/core/templatetags/site_tags.py:209
 msgid "Are the reviews and photos on this site real?"
@@ -547,11 +545,11 @@ msgstr "تقييم لأسنانك عبر واتساب — يرد عليك طبي
 
 #: apps/core/views.py:179
 msgid ""
-"Send a photo or X-ray and receive a personal plan with a fixed written quote"
-" — answered by the dentist, not a call centre. Open 7 days a week."
+"Send a photo or X-ray and receive a personal plan with a fixed written "
+"quote, answered by the dentist personally. Open 7 days a week."
 msgstr ""
 "أرسل صورة أو أشعة واحصل على خطة شخصية بعرض سعر ثابت مكتوب — يرد عليك الطبيب "
-"لا مركز اتصال. مفتوحون 7 أيام في الأسبوع."
+"شخصياً. مفتوحون 7 أيام في الأسبوع."
 
 #: apps/core/views.py:191
 msgid "Thank you — we will contact you shortly"
@@ -628,11 +626,10 @@ msgstr "كم تكلفة العلاج؟"
 #: apps/seo/area_views.py:72 apps/seo/package_views.py:198
 msgid ""
 "Send your photos or X-ray on WhatsApp. After the dentist has reviewed your "
-"case you receive a personal plan with a fixed written quote — we never "
-"publish one-size-fits-all prices."
+"case you receive a personal plan with a fixed written quote."
 msgstr ""
 "أرسل صورك أو الأشعة عبر واتساب. بعد أن يراجع الطبيب حالتك ستحصل على خطة "
-"شخصية مع سعر ثابت مكتوب — لا ننشر أسعاراً موحدة أبداً."
+"شخصية مع سعر ثابت مكتوب."
 
 #: apps/seo/area_views.py:89
 #, python-format
@@ -752,25 +749,25 @@ msgstr "بهدوء ودون ألم ومع شرح كل خطوة"
 
 #: apps/seo/common.py:92
 msgid ""
-"Local anaesthesia, a dentist who explains everything first, and no decision "
-"under pressure."
-msgstr "تخدير موضعي، وطبيب يشرح كل شيء أولاً، ولا قرارات تحت الضغط."
+"Local anaesthesia, a dentist who explains everything first, and time to "
+"decide."
+msgstr "تخدير موضعي، وطبيب يشرح كل شيء أولاً، ووقت كافٍ لتقرر."
 
 #: apps/seo/common.py:93
 msgid "Check everything before you trust us"
 msgstr "تحقق من كل شيء قبل أن تثق بنا"
 
 #: apps/seo/common.py:95
-msgid "Very affordable — and a fixed price in writing"
-msgstr "تكلفة مناسبة جداً — وسعر ثابت مكتوب"
+msgid "A fixed price in writing"
+msgstr "سعر ثابت مكتوب"
 
 #: apps/seo/common.py:96
-msgid "No hidden costs. Call or message us and receive your personal quote."
-msgstr "لا تكاليف خفية. اتصل بنا أو راسلنا لتحصل على عرض سعرك الشخصي."
+msgid "Call or message us and receive your personal quote in writing."
+msgstr "اتصل بنا أو راسلنا لتحصل على عرض سعرك الشخصي مكتوباً."
 
 #: apps/seo/common.py:97
-msgid "Time with your dentist, not with a sales team"
-msgstr "وقت مع طبيبك، لا مع فريق مبيعات"
+msgid "Time with your dentist"
+msgstr "وقت مع طبيبك"
 
 #: apps/seo/common.py:98
 msgid ""
@@ -826,8 +823,8 @@ msgstr "أرسل صورك ومواعيد سفرك عبر واتساب — ونر
 
 #: apps/seo/common.py:110 templates/components/footer.html:6
 #: templates/packages/origin.html:19
-msgid "Dental work is more than a Hollywood smile"
-msgstr "علاج الأسنان أكثر من مجرد ابتسامة هوليود"
+msgid "A healthy, lasting result comes first"
+msgstr "النتيجة الصحية الدائمة أولاً"
 
 #: apps/seo/common.py:111
 msgid ""
@@ -857,10 +854,8 @@ msgid "Dental tourism guides: Turkey and Istanbul"
 msgstr "أدلة السياحة العلاجية للأسنان: تركيا وإسطنبول"
 
 #: apps/seo/guide_views.py:45
-msgid ""
-"Everything you need to decide with confidence — written by a dentist, "
-"without sales talk."
-msgstr "كل ما تحتاجه لتقرر بثقة — كتبه طبيب أسنان، دون كلام تسويقي."
+msgid "Everything you need to decide with confidence — written by a dentist."
+msgstr "كل ما تحتاجه لتقرر بثقة — كتبه طبيب أسنان."
 
 #: apps/seo/guide_views.py:108
 msgid "Guide"
@@ -886,13 +881,12 @@ msgstr "ماذا تشمل باقة السياحة العلاجية للأسنا�
 #: apps/seo/package_views.py:26
 msgid ""
 "A personal assessment, 3D scan and examination in Istanbul, the treatment "
-"itself and aftercare via WhatsApp when you are back home. Instead of "
-"bundling extras, we put your budget into your treatment plan — and more "
-"affordable options are available too."
+"itself and aftercare via WhatsApp when you are back home. Your budget goes "
+"into your treatment plan, and more affordable options are available too."
 msgstr ""
 "تقييم شخصي وتصوير ثلاثي الأبعاد وفحص في إسطنبول، ثم العلاج نفسه، ومتابعة عبر"
-" واتساب بعد عودتك إلى بلدك. بدلاً من إضافة خدمات إضافية إلى الباقة، نستثمر "
-"ميزانيتك في خطة علاجك — وتتوفر أيضاً خيارات أقل تكلفة."
+" واتساب بعد عودتك إلى بلدك. تذهب ميزانيتك إلى خطة علاجك — وتتوفر أيضاً "
+"خيارات أقل تكلفة."
 
 #: apps/seo/package_views.py:29
 msgid "Why is a personalised package better value?"
@@ -900,13 +894,12 @@ msgstr "لماذا تكون الباقة المخصصة أفضل قيمة؟"
 
 #: apps/seo/package_views.py:30
 msgid ""
-"Because you pay for your treatment, not for extras. Your budget goes into "
-"the dentist's time, quality materials and a result that lasts — and more "
-"affordable options are available too. Ask us on WhatsApp."
+"Because your budget goes into the dentist's time, quality materials and a "
+"result that lasts. More affordable options are available too — ask us on "
+"WhatsApp."
 msgstr ""
-"لأنك تدفع مقابل علاجك، لا مقابل الإضافات. تذهب ميزانيتك إلى وقت الطبيب ومواد"
-" عالية الجودة ونتيجة تدوم طويلاً — وتتوفر أيضاً خيارات أقل تكلفة. اسألنا عبر"
-" واتساب."
+"لأن ميزانيتك تذهب إلى وقت الطبيب ومواد عالية الجودة ونتيجة تدوم طويلاً. "
+"وتتوفر أيضاً خيارات أقل تكلفة — اسألنا عبر واتساب."
 
 #: apps/seo/package_views.py:33
 msgid "How much does a dental package cost?"
@@ -914,12 +907,12 @@ msgstr "كم تكلف باقة علاج الأسنان؟"
 
 #: apps/seo/package_views.py:34
 msgid ""
-"We do not sell fixed-price packages, because no two mouths are the same. "
-"Send photos or an X-ray on WhatsApp and you receive a personal treatment "
-"plan with a fixed written quote."
+"No two mouths are the same, so the plan comes first. Send photos or an X-ray"
+" on WhatsApp and you receive a personal treatment plan with a fixed written "
+"quote."
 msgstr ""
-"لا نبيع باقات بسعر ثابت لأنه لا يوجد فم يشبه الآخر. أرسل صوراً أو أشعة عبر "
-"واتساب وستحصل على خطة علاج شخصية مع سعر ثابت مكتوب."
+"لا يوجد فم يشبه الآخر، لذلك تأتي الخطة أولاً. أرسل صوراً أو أشعة عبر واتساب "
+"وستحصل على خطة علاج شخصية مع سعر ثابت مكتوب."
 
 #: apps/seo/package_views.py:36
 msgid "Is an all-inclusive Hollywood smile package a good idea?"
@@ -927,12 +920,12 @@ msgstr "هل باقة ابتسامة هوليود الشاملة فكرة جيد
 
 #: apps/seo/package_views.py:37
 msgid ""
-"Only if you actually need it. Packages that sell 20 veneers before anyone "
-"has examined your teeth often remove healthy tooth structure. A real plan "
+"Only if you actually need it. How many veneers or crowns are made is decided"
+" after the examination, so that healthy tooth structure is kept. A plan "
 "starts with a diagnosis."
 msgstr ""
-"فقط إذا كنت بحاجة إليها فعلاً. الباقات التي تبيع 20 قشرة قبل أن يفحص أحد "
-"أسنانك تزيل غالباً جزءاً سليماً من السن. الخطة الحقيقية تبدأ بالتشخيص."
+"فقط إذا كنت بحاجة إليها فعلاً. عدد القشور أو التيجان التي تُصنع يُقرَّر بعد "
+"الفحص، حتى يبقى نسيج السن السليم محفوظاً. الخطة تبدأ بالتشخيص."
 
 #: apps/seo/package_views.py:39
 msgid "How long does a dental trip to Turkey take?"
@@ -952,11 +945,11 @@ msgstr "باقات علاج الأسنان في إسطنبول 2026 — خطة �
 
 #: apps/seo/package_views.py:68
 msgid ""
-"No one-size-fits-all deal: your dental package in Istanbul is planned from "
-"your photos or X-ray, with a fixed written quote and aftercare at home."
+"Your dental package in Istanbul is planned from your photos or X-ray, with a"
+" fixed written quote and aftercare at home."
 msgstr ""
-"لا باقة واحدة للجميع: يُخطَّط علاجك في إسطنبول من صورك أو أشعتك، مع عرض سعر "
-"ثابت مكتوب ومتابعة بعد عودتك."
+"يُخطَّط علاجك في إسطنبول من صورك أو أشعتك، مع عرض سعر ثابت مكتوب ومتابعة بعد"
+" عودتك."
 
 #: apps/seo/package_views.py:72 apps/seo/package_views.py:84
 #: apps/seo/package_views.py:120 apps/seo/package_views.py:128
@@ -967,17 +960,14 @@ msgid "Dental packages"
 msgstr "باقات علاج الأسنان"
 
 #: apps/seo/package_views.py:81
-msgid ""
-"Dental tourism packages in Istanbul — personalised, not one-size-fits-all"
-msgstr "باقات السياحة العلاجية للأسنان في إسطنبول — شخصية لا قوالب جاهزة"
+msgid "Dental tourism packages in Istanbul — planned for each patient"
+msgstr "باقات السياحة العلاجية للأسنان في إسطنبول — تُخطَّط لكل مريض"
 
 #: apps/seo/package_views.py:82
 msgid ""
-"Dental work is more than a Hollywood smile. Your package is built around a "
-"real diagnosis — and your budget goes into your treatment, not into extras."
-msgstr ""
-"علاج الأسنان أكثر من مجرد ابتسامة هوليوود. باقتك مبنية على تشخيص حقيقي — "
-"وميزانيتك تذهب إلى علاجك لا إلى الإضافات."
+"Your package is built around a real diagnosis, and your budget goes into "
+"your treatment."
+msgstr "باقتك مبنية على تشخيص حقيقي، وميزانيتك تذهب إلى علاجك."
 
 #: apps/seo/package_views.py:108
 #, python-format
@@ -1072,10 +1062,10 @@ msgstr "ماذا يحدث بعد عودتي إلى %(country)s؟"
 #: apps/seo/package_views.py:195
 msgid ""
 "Follow-up continues on WhatsApp and email. If needed we coordinate with a "
-"local dentist and guide you by video call — you are never left alone."
+"local dentist and guide you by video call."
 msgstr ""
 "تستمر المتابعة عبر واتساب والبريد الإلكتروني. وعند الحاجة ننسق مع طبيب محلي "
-"ونرافقك عبر مكالمة فيديو — لن تكون وحدك أبداً."
+"ونرافقك عبر مكالمة فيديو."
 
 #: apps/seo/package_views.py:197
 msgid "How do I get a price for my dental package?"
@@ -1132,36 +1122,33 @@ msgstr "لماذا لا تنشرون قائمة أسعار؟"
 
 #: apps/seo/views.py:92
 msgid ""
-"Because a price list sells the same treatment to everyone. Two patients "
-"asking for 'implants' may need completely different plans. We prefer to tell"
-" you your real price."
+"Because two patients asking for 'implants' may need completely different "
+"plans. After the dentist has seen your case, we tell you your own price in "
+"writing."
 msgstr ""
-"لأن قائمة الأسعار تبيع العلاج نفسه للجميع. مريضان يسألان عن «الزراعة» قد "
-"يحتاجان إلى خطتين مختلفتين تماماً. نفضل أن نخبرك بسعرك الحقيقي."
+"لأن مريضين يسألان عن «الزراعة» قد يحتاجان إلى خطتين مختلفتين تماماً. بعد أن "
+"يرى الطبيب حالتك، نخبرك بسعرك الخاص كتابياً."
 
 #: apps/seo/views.py:94
-msgid "Are cheap dental clinics in Turkey a risk?"
-msgstr "هل عيادات الأسنان الرخيصة في تركيا خطرة؟"
+msgid "How can I compare dental quotes from Turkey?"
+msgstr "كيف أقارن عروض أسعار علاج الأسنان في تركيا؟"
 
 #: apps/seo/views.py:95
 msgid ""
-"A very low price often means cheaper materials, no diagnosis or unnecessary "
-"treatment. Ask for material brands, the dentist's name and a written plan — "
-"quality and affordability can go together."
+"Ask which material brands are used, who the treating dentist is, and for a "
+"written plan based on your X-ray. With these answers you can compare quotes "
+"on the same basis."
 msgstr ""
-"السعر المنخفض جداً يعني غالباً مواد أرخص أو غياب التشخيص أو علاجاً غير "
-"ضروري. اسأل عن أنواع المواد واسم الطبيب واطلب خطة مكتوبة — الجودة والتكلفة "
-"المناسبة يمكن أن تجتمعا."
+"اسأل عن أنواع المواد المستخدمة ومن هو الطبيب المعالج، واطلب خطة مكتوبة مبنية"
+" على أشعتك. بهذه الإجابات يمكنك مقارنة العروض على الأساس نفسه."
 
 #: apps/seo/views.py:98
 msgid "Is the quote fixed?"
 msgstr "هل السعر ثابت؟"
 
 #: apps/seo/views.py:99
-msgid ""
-"Yes. What we agree in writing before treatment is what you pay — no hidden "
-"costs."
-msgstr "نعم. ما نتفق عليه كتابياً قبل العلاج هو ما تدفعه — دون تكاليف خفية."
+msgid "Yes. What we agree in writing before treatment is what you pay."
+msgstr "نعم. ما نتفق عليه كتابياً قبل العلاج هو ما تدفعه."
 
 #: apps/seo/views.py:112
 msgid "Dental Prices in Turkey 2026 — What Really Decides the Cost"
@@ -1172,11 +1159,11 @@ msgstr "أسعار الأسنان في تركيا 2026 — ما الذي يحد�
 #| "Why one price list can't fit every mouth, what a fair quote includes and how"
 #| " to get a fixed written price from the dentist — free on WhatsApp."
 msgid ""
-"Why one price list can't fit every mouth, what a fair quote includes and how"
-" to get a fixed written price from the dentist on WhatsApp."
+"What a dental quote includes, why it depends on your own teeth and how to "
+"get a fixed written price from the dentist on WhatsApp."
 msgstr ""
-"لماذا لا تناسب قائمة أسعار واحدة كل فم، وما الذي يتضمنه العرض العادل، وكيف "
-"تحصل على سعر ثابت مكتوب من الطبيب عبر واتساب."
+"ما الذي يتضمنه عرض سعر علاج الأسنان، ولماذا يعتمد على أسنانك أنت، وكيف تحصل "
+"على سعر ثابت مكتوب من الطبيب عبر واتساب."
 
 #: apps/seo/views.py:117 apps/seo/views.py:120 apps/seo/views.py:149
 #: apps/seo/views.py:158 templates/components/footer.html:31
@@ -1190,11 +1177,12 @@ msgstr "أسعار علاج الأسنان في تركيا: مناسبة — و�
 
 #: apps/seo/views.py:122
 msgid ""
-"How much do teeth cost in Turkey? Very affordable compared with home — but "
-"the honest answer is a personal quote, not a price list."
+"How much do teeth cost in Turkey? Usually less than at home. The exact "
+"figure comes as a personal written quote, after the dentist has seen your "
+"case."
 msgstr ""
-"كم تكلفة الأسنان في تركيا؟ مناسبة جداً مقارنة ببلدك — لكن الإجابة الصادقة هي"
-" عرض سعر شخصي، لا قائمة أسعار."
+"كم تكلفة الأسنان في تركيا؟ عادةً أقل مما هي عليه في بلدك. يصلك المبلغ الدقيق"
+" في عرض سعر شخصي مكتوب بعد أن يرى الطبيب حالتك."
 
 #: apps/seo/views.py:140
 #, python-format
@@ -1338,22 +1326,17 @@ msgstr "التشخيص أولاً"
 #: templates/about.html:28 templates/packages/index.html:9
 msgid ""
 "Examination, X-ray and 3D scan by the dentist — the plan follows the "
-"diagnosis, not a price list."
-msgstr ""
-"فحص وأشعة ومسح ثلاثي الأبعاد على يد الطبيب — الخطة تتبع التشخيص لا قائمة "
-"الأسعار."
+"diagnosis."
+msgstr "فحص وأشعة ومسح ثلاثي الأبعاد على يد الطبيب — الخطة تتبع التشخيص."
 
 #: templates/about.html:29 templates/packages/index.html:10
 msgid "Only the treatment you need"
 msgstr "فقط العلاج الذي تحتاجه"
 
 #: templates/about.html:29 templates/packages/index.html:10
-msgid ""
-"We save natural teeth first. No unnecessary crowns, no healthy enamel ground"
-" away."
+msgid "We save natural teeth first and keep healthy enamel wherever possible."
 msgstr ""
-"نحافظ على الأسنان الطبيعية أولاً. لا تيجان غير ضرورية ولا برد للمينا "
-"السليمة."
+"نحافظ على الأسنان الطبيعية أولاً ونُبقي المينا السليمة كما هي كلما أمكن."
 
 #: templates/about.html:30 templates/home/sections/hero.html:12
 #: templates/home/sections/hero.html:33 templates/home/sections/hero.html:200
@@ -1362,8 +1345,8 @@ msgid "Fixed written quote"
 msgstr "عرض سعر مكتوب وثابت"
 
 #: templates/about.html:30 templates/packages/index.html:12
-msgid "Very affordable, and what we agree in writing is what you pay."
-msgstr "تكلفة مناسبة جداً — وما نتفق عليه كتابياً هو ما تدفعه."
+msgid "What we agree in writing is what you pay."
+msgstr "ما نتفق عليه كتابياً هو ما تدفعه."
 
 #: templates/about.html:45
 msgid "Your dentist"
@@ -1482,8 +1465,8 @@ msgid "Close"
 msgstr "إغلاق"
 
 #: templates/base.html:48
-msgid "Very affordable — with a fixed written quote and no hidden costs."
-msgstr "تكلفة مناسبة جداً — مع سعر ثابت مكتوب ودون تكاليف خفية."
+msgid "A personal plan with a fixed written quote."
+msgstr "خطة شخصية مع سعر ثابت مكتوب."
 
 #: templates/base.html:48
 msgid "See personalised dental packages"
@@ -1903,11 +1886,11 @@ msgstr "اسأل الطبيبة عن كل شيء — قبل أن تقرر"
 
 #: templates/components/cta.html:8
 msgid ""
-"Materials, follow-up, what happens if something goes wrong: you get honest "
-"answers directly from the dentist, not a call centre."
+"Materials, follow-up, what happens if something goes wrong: the dentist "
+"answers your questions personally."
 msgstr ""
-"المواد، المتابعة، وما يحدث إذا حدث خطأ ما: تحصل على إجابات صادقة مباشرة من "
-"طبيب الأسنان، لا من مركز اتصالات."
+"المواد، المتابعة، وما يحدث إذا حدث خطأ ما: يجيب طبيب الأسنان عن أسئلتك "
+"شخصياً."
 
 #: templates/components/cta.html:10
 msgid "Request a private consultation"
@@ -1966,10 +1949,8 @@ msgid "Frequently asked questions"
 msgstr "الأسئلة الشائعة"
 
 #: templates/components/footer.html:7 templates/pseo/_hero.html:15
-msgid ""
-"No obligation · reply from the dentist, not a call centre · open 7 days a "
-"week"
-msgstr "دون التزام · يرد الطبيب وليس مركز اتصال · مفتوحة 7 أيام في الأسبوع"
+msgid "No obligation · the dentist replies personally · open 7 days a week"
+msgstr "دون التزام · يرد الطبيب شخصياً · مفتوحة 7 أيام في الأسبوع"
 
 #: templates/components/footer.html:18
 msgid ""
@@ -2088,9 +2069,8 @@ msgid ""
 msgstr "كل صورة لمريض حقيقي في عيادتنا، نُشرت بموافقته. اسحب للمقارنة."
 
 #: templates/components/results.html:9
-msgid ""
-"Natural shades and shapes, matched to each face. Not bright-white teeth."
-msgstr "لون وشكل طبيعيان يناسبان كل وجه. ليست أسناناً بيضاء ناصعة."
+msgid "Natural shades and shapes, matched to each face."
+msgstr "لون وشكل طبيعيان يناسبان كل وجه."
 
 #: templates/components/results.html:15 templates/home/sections/hero.html:63
 #: templates/home/sections/hero.html:66
@@ -2251,17 +2231,16 @@ msgstr "دعنا نتصل بك"
 
 #: templates/home/sections/contact.html:9
 msgid ""
-"Wherever you are, fill in the form for a short consultation. No commitment, "
-"no pressure."
-msgstr "أينما كنت، املأ النموذج لاستشارة قصيرة. دون التزام أو ضغط."
+"Wherever you are, fill in the form for a short consultation. No commitment."
+msgstr "أينما كنت، املأ النموذج لاستشارة قصيرة. دون التزام."
 
 #: templates/home/sections/contact.html:12
 msgid "No obligation whatsoever"
 msgstr "دون أي التزام على الإطلاق"
 
 #: templates/home/sections/contact.html:13
-msgid "Fixed price — no hidden fees"
-msgstr "سعر ثابت — دون رسوم خفية"
+msgid "Fixed price in writing"
+msgstr "سعر ثابت مكتوب"
 
 #: templates/home/sections/contact.html:15
 msgid "For a faster reply, message the dentist directly:"
@@ -2289,11 +2268,11 @@ msgstr "ونبدأ بإنقاذ أسنانك."
 #: templates/home/sections/hero.html:11
 msgid ""
 "Saving a tooth usually costs far less than replacing it. CE-certified "
-"materials, a fixed written quote and no hidden costs — the price we quote is"
-" the price you pay."
+"materials and a fixed written quote: the price we quote is the price you "
+"pay."
 msgstr ""
-"إنقاذ السن يكلّف عادةً أقل بكثير من استبداله. مواد حاصلة على شهادة CE، عرض "
-"سعر ثابت مكتوب ولا تكاليف خفية — السعر الذي نذكره هو ما تدفعه."
+"إنقاذ السن يكلّف عادةً أقل بكثير من استبداله. مواد حاصلة على شهادة CE وعرض "
+"سعر ثابت مكتوب: السعر الذي نذكره هو ما تدفعه."
 
 #: templates/home/sections/hero.html:12 templates/home/sections/hero.html:205
 #| msgid "Free assessment — WhatsApp"
@@ -2449,12 +2428,8 @@ msgid "trusted by thousands."
 msgstr "يثق بنا الآلاف."
 
 #: templates/home/sections/hero.html:100
-msgid ""
-"Don't trust us blindly — watch our patients' real stories first. Ask "
-"anything. No pressure, no rush."
-msgstr ""
-"لا تثق بنا ثقة عمياء — شاهد أولًا قصص مرضانا الحقيقية. اسأل عن أي شيء. دون "
-"ضغط أو استعجال."
+msgid "Watch our patients' own stories first, then ask us anything."
+msgstr "شاهد أولًا قصص مرضانا، ثم اسألنا عن أي شيء."
 
 #: templates/home/sections/hero.html:102
 msgid "See patient reviews"
@@ -2635,9 +2610,8 @@ msgid "Treatment & aftercare"
 msgstr "العلاج والمتابعة"
 
 #: templates/home/sections/how.html:11
-msgid ""
-"After you fly home, WhatsApp follow-up continues — you are never alone."
-msgstr "بعد عودتك إلى بلدك تستمر المتابعة عبر واتساب — لن تكون وحدك أبدًا."
+msgid "After you fly home, follow-up continues on WhatsApp."
+msgstr "بعد عودتك إلى بلدك تستمر المتابعة عبر واتساب."
 
 #: templates/home/sections/reviews.html:6
 msgid "Patient experiences"
@@ -2682,27 +2656,26 @@ msgstr "الإنقاذ أولاً، والاستبدال عند الضرورة �
 #: templates/home/sections/treatments.html:8
 msgid ""
 "Our ethical protocol: we try to keep your natural teeth. Root canal "
-"treatment, fillings and composite come before implants, crowns and veneers —"
-" no upselling, no unnecessary procedures."
+"treatment, fillings and composite come before implants, crowns and veneers, "
+"and we recommend only the treatment you need."
 msgstr ""
 "بروتوكولنا الأخلاقي: نحاول الحفاظ على أسنانك الطبيعية. علاج العصب والحشوات "
-"والكومبوزيت تأتي قبل الزراعة والتيجان والقشور — بلا مبيعات إضافية وبلا "
-"إجراءات غير ضرورية."
+"والكومبوزيت تأتي قبل الزراعة والتيجان والقشور، ولا نوصي إلا بالعلاج الذي "
+"تحتاجه."
 
 #: templates/packages/index.html:7
 msgid "What a personalised dental package includes"
 msgstr "ماذا تشمل باقة علاج الأسنان الشخصية"
 
-#: templates/packages/index.html:11
+#: templates/packages/index.html:11 templates/packages/treatment.html:15
 msgid "Your budget goes into your treatment"
 msgstr "ميزانيتك تذهب إلى علاجك"
 
 #: templates/packages/index.html:11
 msgid ""
-"No package extras — we invest in your treatment plan instead, and more "
-"affordable options are available too."
-msgstr ""
-"لا إضافات في الباقة — بل نستثمر في خطة علاجك، وتتوفر أيضاً خيارات أقل تكلفة."
+"Your budget goes into your treatment plan, and more affordable options are "
+"available too."
+msgstr "تذهب ميزانيتك إلى خطة علاجك، وتتوفر أيضاً خيارات أقل تكلفة."
 
 #: templates/packages/index.html:13
 msgid "Aftercare at home"
@@ -2775,13 +2748,8 @@ msgstr ""
 "كافياً للزيارة الأولى."
 
 #: templates/packages/origin.html:20
-msgid ""
-"Many dental holiday packages sell the same set of veneers to everyone. We "
-"start with a diagnosis, save healthy teeth first, and recommend only the "
-"treatment you really need."
-msgstr ""
-"كثير من باقات الأسنان تبيع القشور نفسها للجميع. نحن نبدأ بالتشخيص، ونحافظ "
-"على الأسنان السليمة أولاً، ولا نوصي إلا بالعلاج الذي تحتاجه فعلاً."
+msgid "More affordable options are available too — just ask."
+msgstr "وتتوفر أيضاً خيارات أقل تكلفة؛ فقط اسألنا."
 
 #: templates/packages/origin.html:25
 msgid "Flight time"
@@ -2809,10 +2777,6 @@ msgstr "خطة علاج مكتوبة بأنواع جميع المواد"
 msgid "Appointments planned around your flights"
 msgstr "مواعيد حسب رحلاتك"
 
-#: templates/packages/treatment.html:15
-msgid "Your budget goes into your treatment, not into extras"
-msgstr "ميزانيتك تذهب إلى علاجك لا إلى الإضافات"
-
 #: templates/packages/treatment.html:16
 msgid "Aftercare on WhatsApp when you are back home"
 msgstr "المتابعة عبر واتساب بعد عودتك"
@@ -2835,14 +2799,12 @@ msgstr "كيف تختار أفضل عيادة لـ %(name)s في إسطنبول"
 #: templates/packages/treatment.html:25
 #, python-format
 msgid ""
-"The best clinic for %(name)s in Istanbul and Turkey is not the one with the "
-"cheapest offer or the biggest advertising — it is the one where an "
+"A good clinic for %(name)s in Istanbul and Turkey is one where an "
 "experienced dentist examines you, explains the alternatives and recommends "
 "%(name)s only if you really need it."
 msgstr ""
-"أفضل عيادة لـ %(name)s في إسطنبول وتركيا ليست صاحبة العرض الأرخص أو "
-"الإعلانات الأكثر، بل التي يفحصك فيها طبيب خبير ويشرح البدائل ولا يوصي بـ "
-"%(name)s إلا إذا كنت تحتاجه فعلاً."
+"العيادة الجيدة لـ %(name)s في إسطنبول وتركيا هي التي يفحصك فيها طبيب خبير "
+"ويشرح البدائل ولا يوصي بـ %(name)s إلا إذا كنت تحتاجه فعلاً."
 
 #: templates/packages/treatment.html:27
 msgid "Ask who will treat you, and for the dentist's qualifications"
@@ -2857,8 +2819,8 @@ msgid "Read reviews on Google and Trustpilot — and how the clinic replies"
 msgstr "اقرأ التقييمات على Google وTrustpilot — وكيف ترد العيادة"
 
 #: templates/packages/treatment.html:30
-msgid "Never accept a plan before anyone has examined your teeth"
-msgstr "لا تقبل أي خطة قبل أن يفحص أحد أسنانك"
+msgid "Ask for an examination before you agree to a plan"
+msgstr "اطلب فحصاً قبل أن توافق على أي خطة"
 
 #: templates/packages/treatment.html:36 templates/seo/treatment_price.html:25
 #, python-format
@@ -2939,14 +2901,12 @@ msgstr "مرضانا في الفيديو"
 
 #: templates/pseo/_price_note.html:4
 msgid ""
-"Our prices are very affordable — but we never publish one-size-fits-all "
-"prices, because no two mouths are the same. After the dentist has seen your "
-"photos or X-ray, you receive a fixed written quote. What we agree is what "
-"you pay."
+"No two mouths are the same, so the price follows the treatment plan. After "
+"the dentist has seen your photos or X-ray, you receive a fixed written "
+"quote. What we agree is what you pay."
 msgstr ""
-"أسعارنا مناسبة جداً — لكننا لا ننشر أسعاراً موحدة أبداً، لأنه لا يوجد فم "
-"يشبه الآخر. بعد أن يرى الطبيب صورك أو الأشعة تحصل على سعر ثابت مكتوب. ما "
-"نتفق عليه هو ما تدفعه."
+"لا يوجد فم يشبه الآخر، لذلك يتبع السعر خطة العلاج. بعد أن يرى الطبيب صورك أو"
+" الأشعة تحصل على سعر ثابت مكتوب. ما نتفق عليه هو ما تدفعه."
 
 #: templates/pseo/_price_note.html:5
 msgid ""
@@ -3008,11 +2968,11 @@ msgstr "نرتب المواعيد حسب رحلاتك."
 
 #: templates/pseo/_proof.html:26
 msgid ""
-"Healthy enamel never grows back. Before anyone grinds your teeth for a "
-"template smile, get a second opinion from a dentist who saves teeth first."
+"Healthy enamel does not grow back, so we plan around keeping it. If you "
+"already have a treatment plan, you can send it to us for a second opinion."
 msgstr ""
-"المينا السليمة لا تنمو من جديد. قبل أن يبرد أحد أسنانك من أجل ابتسامة جاهزة،"
-" احصل على رأي ثانٍ من طبيب يحافظ على الأسنان أولاً."
+"المينا السليمة لا تنمو من جديد، لذلك نخطط بحيث نحافظ عليها. إذا كانت لديك "
+"خطة علاج بالفعل، يمكنك إرسالها إلينا للحصول على رأي ثانٍ."
 
 #: templates/pseo/_proof.html:29
 msgid "What our patients say"
@@ -3052,12 +3012,11 @@ msgstr "بعض العلاجات تحتاج إلى رحلة واحدة، والز
 
 #: templates/seo/price_index.html:13
 msgid ""
-"The cheapest offer is often the most expensive one: unnecessary crowns, "
-"ground-down healthy teeth and repairs at home. Quality and affordability can"
-" go together."
+"We plan only the treatment you need and name the materials in writing. "
+"Quality and affordability can go together."
 msgstr ""
-"العرض الأرخص غالباً هو الأغلى: تيجان غير ضرورية، أسنان سليمة مبرودة، "
-"وإصلاحات في بلدك. الجودة والتكلفة المناسبة يمكن أن تجتمعا."
+"لا نخطط إلا للعلاج الذي تحتاجه، ونذكر المواد كتابياً. الجودة والتكلفة "
+"المناسبة يمكن أن تجتمعا."
 
 #: templates/seo/price_index.html:16
 msgid "Ask about the cost of a specific treatment"
@@ -3132,11 +3091,9 @@ msgstr "المتابعة عبر واتساب"
 
 #: templates/seo/treatment_price.html:24
 msgid ""
-"Dental work is more than a Hollywood smile. We recommend only what you "
-"really need — that is also the most affordable plan."
-msgstr ""
-"علاج الأسنان أكثر من ابتسامة هوليود. لا نوصي إلا بما تحتاجه فعلاً — وهذه "
-"أيضاً الخطة الأقل تكلفة."
+"We recommend only what you really need — that is also the most affordable "
+"plan."
+msgstr "لا نوصي إلا بما تحتاجه فعلاً — وهذه أيضاً الخطة الأقل تكلفة."
 
 #: templates/thanks.html:6
 msgid "Thank you — your request has been received"

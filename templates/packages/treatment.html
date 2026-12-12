@@ -12,7 +12,7 @@
       <li>{% trans "Examination, X-ray and 3D scan by the dentist" %}</li>
       <li>{% trans "A written treatment plan with the brands of all materials" %}</li>
       <li>{% trans "Appointments planned around your flights" %}</li>
-      <li>{% trans "Your budget goes into your treatment, not into extras" %}</li>
+      <li>{% trans "Your budget goes into your treatment" %}</li>
       <li>{% trans "Aftercare on WhatsApp when you are back home" %}</li>
     </ul>
     <p class="muted">{% blocktrans with d=t.stay_days|default:"3–7" %}Typical stay in Istanbul: {{ d }} days.{% endblocktrans %}</p>
@@ -22,12 +22,12 @@
     {% include "pseo/_doctor_note.html" with text=t.program %}
     {% else %}
     <h2>{% blocktrans with name=t.name %}How to choose the best {{ name }} clinic in Istanbul{% endblocktrans %}</h2>
-    <p>{% blocktrans with name=t.name %}The best clinic for {{ name }} in Istanbul and Turkey is not the one with the cheapest offer or the biggest advertising — it is the one where an experienced dentist examines you, explains the alternatives and recommends {{ name }} only if you really need it.{% endblocktrans %}</p>
+    <p>{% blocktrans with name=t.name %}A good clinic for {{ name }} in Istanbul and Turkey is one where an experienced dentist examines you, explains the alternatives and recommends {{ name }} only if you really need it.{% endblocktrans %}</p>
     <ul>
       <li>{% trans "Ask who will treat you, and for the dentist's qualifications" %}</li>
       <li>{% trans "Ask for the brand and origin of every material" %}</li>
       <li>{% trans "Read reviews on Google and Trustpilot — and how the clinic replies" %}</li>
-      <li>{% trans "Never accept a plan before anyone has examined your teeth" %}</li>
+      <li>{% trans "Ask for an examination before you agree to a plan" %}</li>
     </ul>
     {% endif %}
     {% if page.body %}<div class="prose">{{ page.body|markdown }}</div>{% endif %}

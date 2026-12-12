@@ -24,18 +24,17 @@ def _hub_faq():
                      "experienced dentists, modern clinics and significantly lower costs with a short trip.")},
         {"question": _("What is included in a dental tourism package?"),
          "answer": _("A personal assessment, 3D scan and examination in Istanbul, the treatment itself and aftercare "
-                     "via WhatsApp when you are back home. Instead of bundling extras, we put your budget into your "
-                     "treatment plan — and more affordable options are available too.")},
+                     "via WhatsApp when you are back home. Your budget goes into your treatment plan, and more "
+                     "affordable options are available too.")},
         {"question": _("Why is a personalised package better value?"),
-         "answer": _("Because you pay for your treatment, not for extras. Your budget goes into the dentist's time, "
-                     "quality materials and a result that lasts — and more affordable options are available too. "
-                     "Ask us on WhatsApp.")},
+         "answer": _("Because your budget goes into the dentist's time, quality materials and a result that lasts. "
+                     "More affordable options are available too — ask us on WhatsApp.")},
         {"question": _("How much does a dental package cost?"),
-         "answer": _("We do not sell fixed-price packages, because no two mouths are the same. Send photos or an "
-                     "X-ray on WhatsApp and you receive a personal treatment plan with a fixed written quote.")},
+         "answer": _("No two mouths are the same, so the plan comes first. Send photos or an X-ray on WhatsApp and you"
+                     " receive a personal treatment plan with a fixed written quote.")},
         {"question": _("Is an all-inclusive Hollywood smile package a good idea?"),
-         "answer": _("Only if you actually need it. Packages that sell 20 veneers before anyone has examined your "
-                     "teeth often remove healthy tooth structure. A real plan starts with a diagnosis.")},
+         "answer": _("Only if you actually need it. How many veneers or crowns are made is decided after the "
+                     "examination, so that healthy tooth structure is kept. A plan starts with a diagnosis.")},
         {"question": _("How long does a dental trip to Turkey take?"),
          "answer": _("Most treatments take 3–7 days in Istanbul. Implants usually need two short visits a few "
                      "months apart; we plan both around your flights.")},
@@ -65,8 +64,8 @@ def package_index(request):
     faq = _hub_faq()
     title, desc = page_meta(
         "packages", _("Dental Holiday Packages Istanbul 2026 — Planned on Your X-ray"),
-        _("No one-size-fits-all deal: your dental package in Istanbul is planned from your photos or X-ray, with a "
-          "fixed written quote and aftercare at home."))
+        _("Your dental package in Istanbul is planned from your photos or X-ray, with a fixed written quote"
+          " and aftercare at home."))
     seo = Seo(
         title=title, description=desc, canonical=absolute(request.path), alternates=alternates_for("packages:index"),
         breadcrumbs=[(_("Home"), reverse("core:home")), (_("Dental packages"), request.path)],
@@ -78,9 +77,8 @@ def package_index(request):
     ctx = pseo_context(request, offset=1, show_cases=True)
     ctx.update({
         "seo": seo, "cards": _cards(lang), "origins": _origin_links(lang), "faq": faq,
-        "h1": _("Dental tourism packages in Istanbul — personalised, not one-size-fits-all"),
-        "lead": _("Dental work is more than a Hollywood smile. Your package is built around a real diagnosis — "
-                  "and your budget goes into your treatment, not into extras."),
+        "h1": _("Dental tourism packages in Istanbul — planned for each patient"),
+        "lead": _("Your package is built around a real diagnosis, and your budget goes into your treatment."),
         "eyebrow": _("Dental packages"), "compare_url": _guide_url("best-country-dental-tourism"),
         "keywords": P.keywords_for(lang, "hub"), "page_type": "packages",
     })
@@ -193,10 +191,10 @@ def _origin_faq(name, info):
         {"question": _("How many trips will I need from %(country)s?") % {"country": name}, "answer": trips},
         {"question": _("What happens when I am back in %(country)s?") % {"country": name},
          "answer": _("Follow-up continues on WhatsApp and email. If needed we coordinate with a local dentist and "
-                     "guide you by video call — you are never left alone.")},
+                     "guide you by video call.")},
         {"question": _("How do I get a price for my dental package?"),
-         "answer": _("Send your photos or X-ray on WhatsApp. After the dentist has reviewed your case you receive "
-                     "a personal plan with a fixed written quote — we never publish one-size-fits-all prices.")},
+         "answer": _("Send your photos or X-ray on WhatsApp. After the dentist has reviewed your case you receive a "
+                     "personal plan with a fixed written quote.")},
     ]
 
 

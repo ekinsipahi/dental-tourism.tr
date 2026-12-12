@@ -220,7 +220,7 @@
 220|%(n)s+ pasiyent
 221|İstanbulda diş turizmi —
 222|minlərlə insan bizə güvənir.
-223|Bizə kor-koranə inanmayın — əvvəlcə pasiyentlərimizin real hekayələrinə baxın. Hər şeyi soruşun. Təzyiq yox, tələsik yox.
+223|Əvvəlcə pasiyentlərimizin öz hekayələrinə baxın, sonra bizdən hər şeyi soruşun.
 224|Pasiyent rəylərinə baxın
 225|Sual verin
 226|Öhdəlik yoxdur. Sadəcə cavablar.
@@ -269,12 +269,12 @@
 269|İstanbula gəlin
 270|Qəbulları uçuşlarınıza uyğun planlaşdırır, logistikada kömək edirik.
 271|Müalicə və nəzarət
-272|Evə qayıtdıqdan sonra WhatsApp-da nəzarət davam edir — heç vaxt tək deyilsiniz.
+272|Evə qayıtdıqdan sonra nəzarət WhatsApp-da davam edir.
 273|İlkin qiymətləndirmə
 274|Sizə zəng edək
-275|Harada olmağınızdan asılı olmayaraq, qısa məsləhət üçün formu doldurun. Öhdəlik yox, təzyiq yox.
+275|Harada olmağınızdan asılı olmayaraq, qısa məsləhət üçün formu doldurun. Öhdəlik yoxdur.
 276|Heç bir öhdəlik yoxdur
-277|Sabit qiymət — gizli ödəniş yoxdur
+277|Yazılı sabit qiymət
 278|Daha sürətli cavab üçün həkimə birbaşa yazın:
 279|Bu sayt %(name)s tərəfindən idarə olunur. Bizə göndərdiyiniz şəxsi məlumatları (ad, telefon, e-poçt, mesaj və şəkillər) yalnız müraciətinizə cavab vermək və müalicənizi planlaşdırmaq üçün emal edirik.
 280|Hansı məlumatları toplayırıq
@@ -385,16 +385,16 @@
 385|Təsdiqlənmiş pasiyent
 386|Klinikanın cavabı
 387|İstanbulda diş müalicəsi neçəyə başa gəlir?
-388|Qərbi Avropa ilə müqayisədə çox münasibdir — eyni materiallar və texnologiyalarla. Hamı üçün eyni qiymət dərc etmirik: bizə zəng edin və ya WhatsApp-a şəkil göndərin, müalicədən əvvəl yazılı sabit qiymət alacaqsınız.
+388|İstanbulda müalicə eyni materiallar və texnologiyalarla adətən Qərbi Avropadakından ucuz başa gəlir. Dəqiq məbləğ dişlərinizdən asılıdır: bizə zəng edin və ya WhatsApp-a şəkil göndərin, müalicədən əvvəl yazılı sabit qiymət alacaqsınız.
 389|İstanbulda təcrübəli stomatoloqda etik diş müalicəsi. İmplant, vinir, sirkonium tac — çox münasib, yazılı sabit qiymət. WhatsApp-da məsləhət.
 390|Google rəyləri
 391|Sakit, ağrısız və addım-addım izahla
-392|Yerli anesteziya, əvvəlcə hər şeyi izah edən həkim və heç bir təzyiq altında qərar yoxdur.
+392|Yerli anesteziya, əvvəlcə hər şeyi izah edən həkim və qərar vermək üçün vaxt.
 393|Bizə etibar etməzdən əvvəl hər şeyi yoxlayın
 394|Mənbəyi göstərilən real rəylər, adı çəkilən materiallar və səfərdən əvvəl yazılı plan.
-395|Çox münasib — və yazılı sabit qiymət
-396|Gizli xərc yoxdur. Zəng edin və ya yazın, şəxsi təklifinizi alın.
-397|Satış komandası ilə yox, həkiminizlə vaxt
+395|Yazılı sabit qiymət
+396|Zəng edin və ya yazın, şəxsi təklifinizi yazılı şəkildə alın.
+397|Həkiminizlə vaxt
 398|Bütün müalicənizə cavabdeh bir təcrübəli həkim, premium materiallar və məxfi qayğı.
 399|Qınaq yoxdur — yalnız həll yolları
 400|Dişlərinizin vəziyyəti necə olursa olsun, biz bunu artıq görmüşük. Xilas edilə biləndən başlayırıq.
@@ -404,28 +404,28 @@
 404|Səfər tarixlərinizi bildirin; görüşləri uçuşlarınıza uyğun planlaşdırırıq.
 405|Səfərinizi bir mesajla planlaşdırın
 406|Şəkilləri və səfər tarixlərini WhatsApp-a göndərin — şəxsi planınızla cavab veririk.
-407|Stomatologiya Hollywood təbəssümündən daha çoxdur
+407|Əvvəlcə sağlam və uzunömürlü nəticə
 408|Əvvəlcə sağlam dişləri qoruyur və yalnız sizin üçün real müalicə planlaşdırırıq.
 409|Diş turizmi bələdçiləri — Türkiyə və İstanbul
 410|Türkiyədə diş müalicəsi haqqında dürüst bələdçilər: klinika seçimi, rəylər, səfər, zəmanət və nəzarət — İstanbuldakı stomatoloqdan.
 411|Bələdçilər
 412|Diş turizmi bələdçiləri: Türkiyə və İstanbul
-413|Əminliklə qərar vermək üçün lazım olan hər şey — həkim tərəfindən yazılıb, reklam danışığı olmadan.
+413|Əminliklə qərar vermək üçün lazım olan hər şey — həkim tərəfindən yazılıb.
 414|Bələdçi
 415|Diş turizmi nədir?
 416|Diş turizmi diş müalicəsi üçün başqa ölkəyə səfər etmək deməkdir — adətən təcrübəli həkimləri, müasir klinikaları və xeyli aşağı xərcləri qısa səfərlə birləşdirmək üçün.
 417|Diş turizmi paketinə nə daxildir?
 418|Şəxsi qiymətləndirmə, İstanbulda 3D skan və müayinə, müalicənin özü, transfer və otelin təşkili və evə qayıtdıqdan sonra WhatsApp-da nəzarət.
 419|Diş paketi neçəyə başa gəlir?
-420|Sabit qiymətli paket satmırıq, çünki heç bir ağız digərinə bənzəmir. WhatsApp-a şəkil və ya rentgen göndərin, yazılı sabit qiymətli şəxsi müalicə planı alın.
+420|Heç bir ağız digərinə bənzəmir, buna görə əvvəlcə plan hazırlanır. WhatsApp-a şəkil və ya rentgen göndərin, yazılı sabit qiymətli şəxsi müalicə planı alın.
 421|Hamısı daxil «Hollywood təbəssümü» paketi yaxşı fikirdirmi?
-422|Yalnız həqiqətən ehtiyacınız varsa. Dişləriniz müayinə olunmadan 20 vinir satan paketlər çox vaxt sağlam diş toxumasını məhv edir. Əsl plan diaqnozla başlayır.
+422|Yalnız həqiqətən ehtiyacınız varsa. Neçə vinir və ya tac hazırlanacağına müayinədən sonra qərar verilir ki, sağlam diş toxuması qorunsun. Plan diaqnozla başlayır.
 423|Türkiyəyə diş səfəri nə qədər çəkir?
 424|Əksər müalicələr İstanbulda 3–7 gün çəkir. İmplantlar üçün adətən bir neçə ay fasilə ilə iki qısa səfər lazımdır; hər ikisini uçuşlarınıza uyğun planlaşdırırıq.
 425|İstanbulda diş turizmi paketləri — fərdi, şablon yox
 426|Real diaqnoza əsaslanan Türkiyədə diş səfəri: müayinə, müalicə, transfer, otel və nəzarət. Hazır paket yoxdur — şəxsi planınız WhatsApp-da.
 427|Diş paketləri
-428|İstanbulda diş turizmi paketləri — fərdi, şablon yox
+428|İstanbulda diş turizmi paketləri — hər pasiyent üçün ayrıca planlaşdırılır
 429|Stomatologiya Hollywood təbəssümündən daha çoxdur. Paketiniz real diaqnoza əsaslanır: müayinə, müalicə, transfer, otel və nəzarət.
 430|İstanbulda %(treatment)s paketi
 431|%(treatment)s paketi Türkiyə — şəxsi plan, hazır təklif yox
@@ -440,23 +440,23 @@
 440|Uçuş limanı və aktarmadan asılı olaraq təxminən %(hours)s saat.
 441|%(country)s ölkəsindən neçə səfər lazım olacaq?
 442|%(country)s ölkəsinə qayıtdıqdan sonra nə olur?
-443|Nəzarət WhatsApp və e-poçtla davam edir. Lazım olduqda yerli həkimlə əlaqə saxlayır və video zənglə yol göstəririk — heç vaxt tək qalmırsınız.
+443|Nəzarət WhatsApp və e-poçtla davam edir. Lazım olduqda yerli həkimlə əlaqə saxlayır və video zənglə yol göstəririk.
 444|Diş paketim üçün qiyməti necə öyrənim?
-445|Şəkil və ya rentgeni WhatsApp-a göndərin. Həkim vəziyyətinizi araşdırdıqdan sonra yazılı sabit qiymətli şəxsi plan alırsınız — hamı üçün eyni qiyməti heç vaxt dərc etmirik.
+445|Şəkil və ya rentgeni WhatsApp-a göndərin. Həkim vəziyyətinizi araşdırdıqdan sonra yazılı sabit qiymətli şəxsi plan alırsınız.
 446|%(city)s — %(treatment)s — şəxsi plan
 447|%(city)s şəhərində %(treatment)s müqayisə edin: münasib şəxsi təkliflər, qalma müddəti, həkimin təcrübəsi və rəylər. WhatsApp-da məsləhət.
 448|Türkiyədə diş müalicəsi neçəyə başa gəlir?
 449|Türkiyədə diş müalicəsi Avropa ilə müqayisədə çox münasibdir. Dəqiq qiymət dişlərinizdən asılıdır, ona görə həkim şəkillərinizi və ya rentgeni gördükdən sonra şəxsi sabit qiymət alırsınız — zəng edin və ya WhatsApp-a göndərin.
 450|Niyə qiymət siyahısı dərc etmirsiniz?
-451|Çünki qiymət siyahısı hər kəsə eyni müalicəni satır. «İmplant» soruşan iki pasiyentə tamamilə fərqli planlar lazım ola bilər. Sizə real qiymətinizi demək istəyirik.
-452|Türkiyədə ucuz diş klinikaları risklidirmi?
-453|Çox aşağı qiymət çox vaxt ucuz materiallar, diaqnozun olmaması və ya lazımsız müalicə deməkdir. Material markalarını, həkimin adını və yazılı plan istəyin — keyfiyyət və münasib qiymət birlikdə ola bilər.
+451|Çünki «implant» soruşan iki pasiyentə tamamilə fərqli planlar lazım ola bilər. Həkim vəziyyətinizi gördükdən sonra öz qiymətinizi sizə yazılı bildiririk.
+452|Türkiyədən aldığım diş müalicəsi təklifləri necə müqayisə edim?
+453|Hansı material markalarının istifadə olunduğunu, sizi hansı həkimin müalicə edəcəyini soruşun və rentgeninizə əsaslanan yazılı plan istəyin. Bu cavablarla təklifləri eyni əsasda müqayisə edə bilərsiniz.
 454|Qiymət sabitdirmi?
-455|Bəli. Müalicədən əvvəl yazılı razılaşdığımız qiyməti ödəyirsiniz — gizli xərc yoxdur.
+455|Bəli. Müalicədən əvvəl yazılı razılaşdığımız qiyməti ödəyirsiniz.
 456|Türkiyədə diş qiymətləri 2026 — münasib, şəxsi təklif
 457|Türkiyədə dişlər neçəyə başa gəlir? İstanbulda yazılı sabit qiymətlə çox münasib diş müalicəsi. Zəng edin və ya WhatsApp-a yazın.
 458|Türkiyədə diş müalicəsi qiymətləri: münasib — və fərdi
-459|Türkiyədə dişlər neçəyə başa gəlir? Evlə müqayisədə çox münasib — amma dürüst cavab qiymət siyahısı yox, şəxsi təklifdir.
+459|Türkiyədə dişlər neçəyə başa gəlir? Adətən öz ölkənizdən ucuz. Dəqiq məbləğ həkim vəziyyətinizi gördükdən sonra şəxsi yazılı təklif kimi verilir.
 460|Türkiyədə %(treatment)s qiyməti — münasib, sabit qiymətlə
 461|%(treatment)s qiyməti Türkiyə 2026 — şəxsi təklif
 462|Türkiyədə %(treatment)s neçəyə başa gəlir? İstanbulda çox münasib, həkim vəziyyətinizi gördükdən sonra yazılı sabit qiymətlə. Zəng və ya WhatsApp.
@@ -465,7 +465,7 @@
 465|paketler/
 466|dis-seferi/
 467|beledci/
-468|Çox münasib — yazılı sabit qiymətlə və gizli xərc olmadan.
+468|Yazılı sabit təklifli şəxsi plan.
 469|Fərdi diş paketlərinə baxın
 470|Müalicə, şəhər və dil üzrə süzün — və yoxlanılmış klinikaları yan-yana müqayisə edin.
 471|Bizə zəng edin
@@ -476,12 +476,12 @@
 476|Fərdi diş paketlərini kəşf edin
 477|Fərdi diş paketinə nə daxildir
 478|Əvvəlcə diaqnoz
-479|Həkim tərəfindən müayinə, rentgen və 3D skan — plan qiymət siyahısını yox, diaqnozu izləyir.
+479|Həkim tərəfindən müayinə, rentgen və 3D skan — plan diaqnoza görə qurulur.
 480|Yalnız lazım olan müalicə
-481|Əvvəlcə öz dişlərinizi qoruyuruq. Lazımsız tac yoxdur, sağlam mina yonulmur.
+481|Əvvəlcə öz dişlərinizi qoruyuruq və sağlam minanı mümkün qədər toxunulmaz saxlayırıq.
 482|Asan səfər
 483|Uçuşlarınıza uyğun görüşlər, transferdə kömək və klinikaya yaxın otel.
-484|Çox münasib — və yazılı razılaşdığımızı ödəyirsiniz.
+484|Yazılı razılaşdığımızı ödəyirsiniz.
 485|Evdə nəzarət
 486|Evə qayıtdıqdan sonra WhatsApp və video zənglə nəzarət.
 487|Həftənin 7 günü açıq
@@ -500,7 +500,7 @@
 500|Uçuş şəhərləri
 501|%(c)s pasiyentləri adətən %(list)s şəhərlərindən İstanbula uçur.
 502|Uzaqdan gələn pasiyentlər üçün müalicəni minimum səfərlə planlaşdırır və ilk görüşə kifayət qədər vaxt ayırırıq.
-503|Bir çox diş turları hər kəsə eyni vinirləri satır. Biz diaqnozla başlayır, əvvəlcə sağlam dişləri qoruyur və yalnız həqiqətən lazım olan müalicəni tövsiyə edirik.
+503|Daha sərfəli seçimlər də mövcuddur; sadəcə soruşun.
 504|Uçuş müddəti
 505|Açıqdır
 506|Həftənin 7 günü
@@ -513,18 +513,18 @@
 513|Evə qayıtdıqdan sonra WhatsApp-da nəzarət
 514|İstanbulda adi qalma müddəti: %(d)s gün.
 515|İstanbulda %(name)s üçün ən yaxşı klinikanı necə seçmək olar
-516|İstanbul və Türkiyədə %(name)s üçün ən yaxşı klinika ən ucuz təklifi və ya ən çox reklamı olan deyil — təcrübəli həkimin sizi müayinə etdiyi, alternativləri izah etdiyi və %(name)s yalnız həqiqətən lazım olduqda tövsiyə etdiyi klinikadır.
+516|İstanbul və Türkiyədə %(name)s üçün yaxşı klinika təcrübəli həkimin sizi müayinə etdiyi, alternativləri izah etdiyi və %(name)s yalnız həqiqətən lazım olduqda tövsiyə etdiyi klinikadır.
 517|Sizi kimin müalicə edəcəyini və həkimin ixtisasını soruşun
 518|Hər materialın markasını və mənşəyini soruşun
 519|Google və Trustpilot-da rəyləri oxuyun — və klinikanın necə cavab verdiyinə baxın
-520|Dişləriniz müayinə olunmadan heç bir planı qəbul etməyin
+520|Plana razılıq verməzdən əvvəl müayinə istəyin
 521|%(name)s haqqında hər şey
 522|Türkiyədə %(name)s qiyməti
 523|Haradan gəlirsiniz
 524|%(n)s Google rəyi‖%(n)s Google rəyi
 525|Google-da oxuyun
 526|Qiymətləndirmə üçün şəkil göndərin
-527|Öhdəlik yoxdur · zəng mərkəzi yox, həkim cavab verir · həftənin 7 günü açıq
+527|Öhdəlik yoxdur · həkim özü cavab verir · həftənin 7 günü açıq
 528|Şişli, İstanbuldakı klinikamızdan real şəkil
 529|Bizim haqqımızda ətraflı
 530|Prinsipcə şəffafıq — özünüz yoxlayın
@@ -534,7 +534,7 @@
 534|Müalicədən sonra
 535|Klinikamızın içi
 536|Neçəyə başa gəlir?
-537|Qiymətlərimiz çox münasibdir — amma hamı üçün eyni qiyməti heç vaxt dərc etmirik, çünki heç bir ağız digərinə bənzəmir. Həkim şəkillərinizi və ya rentgeni gördükdən sonra yazılı sabit qiymət alırsınız. Razılaşdığımızı ödəyirsiniz.
+537|Heç bir ağız digərinə bənzəmir, buna görə qiymət müalicə planına görə müəyyən olunur. Həkim şəkillərinizi və ya rentgeni gördükdən sonra yazılı sabit qiymət alırsınız. Razılaşdığımızı ödəyirsiniz.
 538|Qiymətimi WhatsApp-da soruş
 539|Sizi kim müalicə edəcək
 540|Ankara Universitetinin Stomatologiya fakültəsinin məzunu
@@ -547,7 +547,7 @@
 547|yazılı sabit qiymətlə, öhdəliksiz.
 548|İstanbula gəlin
 549|görüşləri uçuşlarınıza uyğun planlaşdırırıq.
-550|Sağlam mina heç vaxt yenidən bərpa olunmur. Kimsə dişlərinizi şablon təbəssüm üçün yonmazdan əvvəl, dişləri əvvəlcə qoruyan həkimdən ikinci rəy alın.
+550|Sağlam mina bərpa olunmur, buna görə planı onu qorumaq üçün qururuq. Əgər artıq müalicə planınız varsa, ikinci rəy üçün onu bizə göndərə bilərsiniz.
 551|Pasiyentlərimiz nə deyir
 552|Daha çox bələdçi
 553|Müalicənizin qiymətini nə müəyyən edir
@@ -557,7 +557,7 @@
 557|İmplant sistemi, sirkonium və ya E.max — planınızda hər markanı göstəririk.
 558|Görüş sayı
 559|Bəzi müalicələr bir səfər, implantlar isə adətən iki səfər tələb edir.
-560|Ən ucuz təklif çox vaxt ən bahalısı olur: lazımsız taclar, yonulmuş sağlam dişlər və evdə təmir. Keyfiyyət və münasib qiymət birlikdə ola bilər.
+560|Yalnız sizə lazım olan müalicəni planlaşdırır və materialları yazılı göstəririk. Keyfiyyət və münasib qiymət birlikdə ola bilər.
 561|Konkret müalicənin qiymətini soruşun
 562|%(name)s qiyməti
 563|%(name)s qiymətinə nə təsir edir
@@ -570,7 +570,7 @@
 570|Həkim tərəfindən şəxsən müalicə
 571|Yazılı zəmanət məlumatı
 572|WhatsApp-da nəzarət
-573|Stomatologiya Hollywood təbəssümündən daha çoxdur. Yalnız həqiqətən ehtiyacınız olanı tövsiyə edirik — bu, həm də ən münasib plandır.
+573|Yalnız həqiqətən ehtiyacınız olanı tövsiyə edirik — bu, həm də ən münasib plandır.
 574|Zəif
 575|Orta
 576|Yaxşı
@@ -587,7 +587,7 @@
 587|Səfərin planlanması, transfer və qalma üçün tərəfdaş agentliyimizlə işləyirik. Tibbi qərarları həmişə həkim verir.
 588|Sterr Agency ilə diş turizmi
 589|Fərdi müalicə planı istəyirəm.
-590|Sizin üçün planlaşdırılmış müalicə — şablon deyil
+590|Sizin üçün planlaşdırılmış müalicə
 591|Rəqəmsal təbəssüm dizaynı, minimal yonma və hər addımda bir təcrübəli həkim. Əvvəlcə sağlam diş toxuması qorunur.
 592|Dişləriniz üçün hazırlanmış müalicə planı alın
 593|Foto və ya rentgen göndərin. Həkim vəziyyətinizi şəxsən araşdırır və hansı variantın daha uzunömürlü olduğunu — və səbəbini — izah edir.
@@ -601,12 +601,12 @@
 601|Fərdi müalicə planımı al
 602|Həkiminizlə tanış olun
 603|Sizə uyğun planlaşdırılan müalicələr
-604|Hazır paket yoxdur: planınız həkim vəziyyətinizi araşdırdıqdan sonra yalnız sizin üçün hazırlanır.
+604|Planınız həkim vəziyyətinizi araşdırdıqdan sonra sizin üçün hazırlanır.
 605|Burada hər şey realdır
 606|Müalicə ağrılıdırmı?
 607|Müalicə yerli anesteziya altında aparılır: təzyiq hiss edirsiniz, amma ağrı yox. Həkim başlamazdan əvvəl hər addımı izah edir və istənilən an fasilə istəyə bilərsiniz.
 608|Müalicə planım şəxsən mənim üçün hazırlanacaq?
-609|Bəli. Hazır paket satmırıq: həkim foto və ya rentgeninizi araşdırır, əvvəlcə sağlam dişləri qoruyur və yalnız həqiqətən ehtiyacınız olanı planlaşdırır.
+609|Bəli. Həkim foto və ya rentgeninizi araşdırır, əvvəlcə sağlam dişləri qoruyur və yalnız həqiqətən ehtiyacınız olanı planlaşdırır.
 610|Bu saytdakı rəylər və fotolar realdırmı?
 611|Bəli. Rəylərimiz mənbəyi ilə Google-dadır, fotolar isə öz klinikamızı, komandamızı və pasiyentlərimizi (onların razılığı ilə) göstərir.
 612|Şəxsi və məxfi qəbul ala bilərəmmi?
@@ -616,16 +616,16 @@
 616|Əvvəl və sonra — öz pasiyentlərimiz
 617|Hər foto klinikamızın real pasiyentinə aiddir və razılığı ilə paylaşılıb. Müqayisə üçün sürüşdürün.
 618|Əvvəl və sonranı müqayisə etmək üçün sürüşdürün
-619|İstanbulda fərdi qiymətləndirmə, 3D skan və müayinə, müalicənin özü və evə qayıtdıqdan sonra WhatsApp vasitəsilə izləmə. Paketə əlavələr qoşmaq əvəzinə büdcənizi müalicə planınıza yatırırıq — daha sərfəli seçimlər də mövcuddur.
+619|İstanbulda fərdi qiymətləndirmə, 3D skan və müayinə, müalicənin özü və evə qayıtdıqdan sonra WhatsApp vasitəsilə izləmə. Büdcəniz müalicə planınıza gedir — daha sərfəli seçimlər də mövcuddur.
 620|Fərdi paket niyə daha sərfəlidir?
-621|Çünki əlavələrə deyil, müalicənizə ödəyirsiniz. Büdcəniz həkimin vaxtına, keyfiyyətli materiallara və uzunömürlü nəticəyə gedir — daha sərfəli seçimlər də mövcuddur. WhatsApp-da bizdən soruşun.
+621|Çünki büdcəniz həkimin vaxtına, keyfiyyətli materiallara və uzunömürlü nəticəyə gedir. Daha sərfəli seçimlər də mövcuddur — WhatsApp-da bizdən soruşun.
 622|Real diaqnoza əsaslanan Türkiyə diş turizmi paketləri: qiymətləndirmə, müalicə və izləmə. Büdcəniz əlavələrə deyil, müalicənizə gedir. Fərdi planınızı WhatsApp-da alın.
-623|Diş müalicəsi Hollivud təbəssümündən daha çoxdur. Paketiniz real diaqnoza əsaslanır — büdcəniz isə əlavələrə deyil, müalicənizə gedir.
+623|Paketiniz real diaqnoza əsaslanır, büdcəniz isə müalicənizə gedir.
 624|Diaqnozunuza əsaslanan İstanbulda %(treatment)s paketi: qiymətləndirmə, müalicə və izləmə. Büdcəniz əlavələrə deyil, müalicənizə gedir. Fərdi planınızı WhatsApp-da alın.
 625|Biz müalicənizə fokuslanırıq və tərəfdaş agentliyimizlə birlikdə işləyirik. Tibbi qərarlar həmişə diş həkimində qalır.
 626|Görüşlərinizi səfər tarixlərinizə uyğun planlaşdırırıq.
 627|Büdcəniz müalicənizə gedir
-628|Paketdə əlavələr yoxdur — bunun əvəzinə müalicə planınıza investisiya edirik, daha sərfəli seçimlər də mövcuddur.
+628|Büdcəniz müalicə planınıza gedir, daha sərfəli seçimlər də mövcuddur.
 629|Büdcəniz əlavələrə deyil, müalicənizə gedir
 630|Büdcəniz əsl vacib olana — müalicənizə gedir. Daha sərfəli seçimlər də mövcuddur; sadəcə soruşun.
 631|Salam, sizinlə WhatsApp zəngi ilə danışmaq istəyirəm.
@@ -677,7 +677,7 @@
 677|Haqqımızda — Dr. Devrim və Dt. Ekin Sipahi, Ailə Həkimləri
 678|Şişli, İstanbulda ailə diş klinikası: 35+ il təcrübə, əvvəlcə diaqnoz, yalnız lazım olan müalicə. Sizi müalicə edəcək diş həkimləri ilə tanış olun.
 679|WhatsApp-da Diş Qiymətləndirməsi — Diş Həkimi Cavablayır
-680|Şəkil və ya rentgen göndərin, yazılı sabit təklifli şəxsi plan alın — zəng mərkəzi yox, diş həkimi cavablayır. Həftənin 7 günü açığıq.
+680|Şəkil və ya rentgen göndərin, yazılı sabit təklifli şəxsi plan alın — diş həkimi özü cavablayır. Həftənin 7 günü açığıq.
 681|%(area)s Yaxınlığında Diş Həkimi ★%(rating)s — Ailə Klinikası, 7 Gün
 682|%(area)s yaxınlığında diş həkimi: Şişlidəki ailə klinikamız %(km)s km məsafədədir, 7 gün açıq. 35+ il təcrübə, Google-da ★ %(rating)s. WhatsApp-da qiymətləndirmə.
 683|%(area)s Diş Həkimi ★%(rating)s — Ailə Klinikası, Həftənin 7 Günü Açıq
@@ -687,13 +687,13 @@
 687|Diş Turizmi Bələdçiləri 2026 — Türkiyə və İstanbul
 688|Klinika seçimi, rəylər, təhlükəsizlik, səfər, zəmanət və müalicədən sonrakı nəzarət — İstanbuldakı diş həkimlərinin yazdığı dürüst bələdçilər.
 689|İstanbulda Diş Müalicəsi Paketləri 2026 — Rentgeninizə Görə Plan
-690|Hamıya eyni paket yoxdur: İstanbuldakı müalicəniz şəkil və ya rentgeninizə görə planlanır, yazılı sabit təklif və evə qayıdandan sonra nəzarətlə.
+690|İstanbuldakı müalicəniz şəkil və ya rentgeninizə görə planlanır, yazılı sabit təklif və evə qayıdandan sonra nəzarətlə.
 691|%(treatment)s Paketi İstanbul — Rentgeninizə Görə Plan
 692|İstanbulda %(treatment)s paketi: müayinə, müalicə və nəzarət vəziyyətinizə və səfər tarixlərinizə görə planlanır. Yazılı sabit təklif.
 693|%(country)s → İstanbul Diş Müalicəsi — 2026 Bələdçisi
 694|%(country)s ərazisindən diş müalicəsinə gəlirsiniz? Uçuş müddəti, neçə səfər lazımdır, ədalətli paketə nə daxildir və evdə nəzarət necə işləyir.
 695|Türkiyədə Diş Qiymətləri 2026 — Qiyməti Əslində Nə Müəyyən Edir?
-696|Niyə bir qiymət siyahısı hər ağıza uyğun deyil, ədalətli təklifə nə daxildir və həkimdən yazılı sabit qiyməti necə almaq olar — WhatsApp-da.
+696|Diş müalicəsi təklifinə nələr daxildir, niyə dişlərinizdən asılıdır və həkimdən WhatsApp-da yazılı sabit qiyməti necə almaq olar.
 697|%(treatment)s Qiyməti Türkiyə 2026 — Yazılı Sabit Təklif
 698|İstanbulda %(treatment)s: qiyməti nə müəyyən edir, ədalətli təklifə nə daxildir və həkimdən yazılı sabit təklifi necə almaq olar — WhatsApp-da.
 699|İstanbulda Diş Müalicələri 2026 — İmplant, Laminat, Tac
@@ -704,13 +704,13 @@
 704|Kanal müalicəsi dişi necə xilas edir
 705|İstanbulda sərfəli diş müalicəsi —
 706|əvvəlcə öz dişləriniz xilas edilir.
-707|Dişi xilas etmək adətən onu əvəz etməkdən çox daha ucuzdur. CE sertifikatlı materiallar, yazılı sabit təklif və gizli xərc yoxdur — dediyimiz qiymət ödədiyiniz qiymətdir.
+707|Dişi xilas etmək adətən onu əvəz etməkdən çox daha ucuzdur. CE sertifikatlı materiallar və yazılı sabit təklif: dediyimiz qiymət ödədiyiniz qiymətdir.
 708|əvvəlcə təbii dişlərinizi xilas edirik.
 709|Sağlam diş bir dəfə itirilsə, bir daha bitmir. Buna görə əvvəlcə öz dişlərinizi müalicə edib bərpa edirik — çəkimdən əvvəl kanal müalicəsi, tacdan əvvəl plomb, vinirdən əvvəl kompozit — və implantı yalnız diş həqiqətən xilas edilə bilmədikdə tövsiyə edirik.
 710|Əvvəlcə təbii dişlər xilas edilir
 711|Əvvəlcə xilas et, yalnız lazım olduqda əvəz et
-712|Etik protokolumuz: təbii dişlərinizi qorumağa çalışırıq. Kanal müalicəsi, plomb və kompozit implant, tac və vinirlərdən əvvəl gəlir — artıq satış yoxdur, lazımsız prosedur yoxdur.
+712|Etik protokolumuz: təbii dişlərinizi qorumağa çalışırıq. Kanal müalicəsi, plomb və kompozit implant, tac və vinirlərdən əvvəl gəlir və yalnız sizə lazım olan müalicəni tövsiyə edirik.
 713|Pasiyentlərimizi Instagram-da dinləyin
-714|Hər üzə uyğun təbii rəng və forma. Ağappaq dişlər yox.
-715|Materiallar, izləmə, nəsə düz getməsə nə olur: dürüst cavabları call-mərkəzdən yox, birbaşa diş həkimindən alırsınız.
+714|Hər üzə uyğun təbii rəng və forma.
+715|Materiallar, izləmə, nəsə düz getməsə nə olur: suallarınızı diş həkimi özü cavablayır.
 716|Klinika seçimi, rəylər, təhlükəsizlik, səfər və müalicədən sonra izləmə: Türkiyədə diş müalicəsi haqqında İstanbuldakı diş həkimlərinin yazdığı dürüst bələdçilər.

@@ -8,7 +8,7 @@
       <div class="h-badge h-badge--red au1">✓ {% trans "Very affordable · fixed written quote" %}</div>
       <p class="h-eyebrow au1">{% cblock "home-hero-eyebrow" "title" _("Dental tourism Turkey — Istanbul") %}</p>
       <h1 id="hero-h1" class="h-h1 au2">{% cblock "home-hero-price" "title" _("Affordable dental treatment in Istanbul —") %} <em>{% cblock "home-hero-price" "subtitle" _("your own teeth saved first.") %}</em></h1>
-      <p class="h-lead au3">{% cblock "home-hero-price" "body" _("Saving a tooth usually costs far less than replacing it. CE-certified materials, a fixed written quote and no hidden costs — the price we quote is the price you pay.") %}</p>
+      <p class="h-lead au3">{% cblock "home-hero-price" "body" _("Saving a tooth usually costs far less than replacing it. CE-certified materials and a fixed written quote: the price we quote is the price you pay.") %}</p>
       <ul class="h-pills au3" style="list-style:none;padding:0"><li class="h-pill">✓ {% trans "Personal treatment plan" %}</li><li class="h-pill">✓ {% trans "Fixed written quote" %}</li><li class="h-pill">✓ {% trans "Assessment — WhatsApp" %}</li></ul>
       <div class="h-cta-row au4">
         <a href="{{ wa_url }}" target="_blank" rel="noopener" data-track="whatsapp" class="h-btn-wa h-btn-wa-lg">{% include "components/wa-icon.html" with size=18 color="#fff" %} {% cblock "home-hero-price" "button_text" _("Get a price quote") %}</a> {% include "components/email_cta.html" %}
@@ -97,7 +97,7 @@
       {% if rating %}<div class="h-badge au1"><span class="h-dot"></span>{{ rating }}★ Google · {% blocktrans count n=clinic.google_review_count|default:0 %}{{ n }} review{% plural %}{{ n }} reviews{% endblocktrans %}{% if patients %} · {% blocktrans with n=patients|intcomma %}{{ n }}+ patients{% endblocktrans %}{% endif %}</div>{% endif %}
       <p class="h-eyebrow au1">{% cblock "home-hero-eyebrow" "title" _("Dental tourism Turkey — Istanbul") %}</p>
       <h1 id="hero-h1" class="h-h1 au2">{% cblock "home-hero-trust" "title" _("Dental tourism in Istanbul —") %} <em>{% cblock "home-hero-trust" "subtitle" _("trusted by thousands.") %}</em></h1>
-      <p class="h-lead au3">{% cblock "home-hero-trust" "body" _("Don't trust us blindly — watch our patients' real stories first. Ask anything. No pressure, no rush.") %}</p>
+      <p class="h-lead au3">{% cblock "home-hero-trust" "body" _("Watch our patients' own stories first, then ask us anything.") %}</p>
       <div class="h-cta-row au4">
         <a href="#reviews" class="h-btn-outline">{% trans "See patient reviews" %}</a>
         <a href="{{ wa_url }}" target="_blank" rel="noopener" data-track="whatsapp" class="h-btn-wa">{% include "components/wa-icon.html" with size=17 color="#fff" %} {% cblock "home-hero-trust" "button_text" _("Ask a question") %}</a> {% include "components/email_cta.html" %}

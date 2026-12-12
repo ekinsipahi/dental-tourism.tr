@@ -1,7 +1,7 @@
 {% load i18n %}
 <div class="card pseo-price" data-track-section="price-note">
   <h2>{% trans "What does it cost?" %}</h2>
-  <p>{% trans "Our prices are very affordable — but we never publish one-size-fits-all prices, because no two mouths are the same. After the dentist has seen your photos or X-ray, you receive a fixed written quote. What we agree is what you pay." %}</p>
+  <p>{% trans "No two mouths are the same, so the price follows the treatment plan. After the dentist has seen your photos or X-ray, you receive a fixed written quote. What we agree is what you pay." %}</p>
   <p><strong>{% trans "Your budget goes where it matters — into your treatment. More affordable options are available too; just ask." %}</strong></p>
   <div class="btn-row">
     {% if wa_url %}<a class="btn btn-wa btn-sm" href="{{ wa_url }}" data-track="whatsapp" target="_blank" rel="noopener">{% include "components/wa-icon.html" with size=15 %} {% trans "Ask for my price on WhatsApp" %}</a>{% endif %} {% include "components/email_cta.html" %}

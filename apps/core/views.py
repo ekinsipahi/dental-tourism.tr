@@ -23,8 +23,8 @@ def _home_faq(clinic):
                      "Ask for the dentist's credentials, the brands of implants and crowns, and a written "
                      "treatment plan before you travel.")},
         {"question": _("How much does dental treatment in Istanbul cost?"),
-         "answer": _("Very affordable compared with Western Europe — with the same materials and techniques. "
-                     "We do not publish one-size-fits-all prices: call us or send photos on WhatsApp and you "
+         "answer": _("Treatment in Istanbul usually costs less than in Western Europe, with the same materials and "
+                     "techniques. The exact cost depends on your teeth: call us or send photos on WhatsApp and you "
                      "receive a fixed written quote before treatment starts.")},
         {"question": _("How long do I need to stay in Istanbul?"),
          "answer": _("It depends on the treatment: fillings, cleaning and composite veneers take 1–3 days, "
@@ -176,8 +176,8 @@ def contact(request):
     else:
         form = ContactForm()
     _meta_contact = page_meta("contact", _("Dental Assessment on WhatsApp — Answered by the Dentist"),
-                           _("Send a photo or X-ray and receive a personal plan with a fixed written quote — answered by "
-                             "the dentist, not a call centre. Open 7 days a week."))
+                           _("Send a photo or X-ray and receive a personal plan with a fixed written quote, answered by the "
+                             "dentist personally. Open 7 days a week."))
     seo = Seo(
         title=_meta_contact[0],
         description=_meta_contact[1],

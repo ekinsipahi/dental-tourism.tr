@@ -315,16 +315,12 @@ msgid "per smile"
 msgstr "за улыбку"
 
 #: apps/core/templatetags/site_tags.py:165 apps/seo/common.py:99
-msgid "A treatment planned for you — not a template"
-msgstr "Лечение, спланированное для вас, — а не по шаблону"
+msgid "A treatment planned for you"
+msgstr "Лечение, спланированное для вас"
 
 #: apps/core/templatetags/site_tags.py:166
-msgid ""
-"No one-size-fits-all packages: your plan is made only for you, after the "
-"dentist has examined your case."
-msgstr ""
-"Никаких типовых пакетов: план составляется только для вас — после того, как "
-"врач изучит ваш случай."
+msgid "Your plan is made for you, after the dentist has examined your case."
+msgstr "План составляется для вас — после того, как врач изучит ваш случай."
 
 #: apps/core/templatetags/site_tags.py:167
 #: templates/home/sections/hero.html:140
@@ -391,14 +387,15 @@ msgstr "Сколько стоит лечение зубов в Стамбуле?
 
 #: apps/core/templatetags/site_tags.py:200 apps/core/views.py:26
 msgid ""
-"Very affordable compared with Western Europe — with the same materials and "
-"techniques. We do not publish one-size-fits-all prices: call us or send "
-"photos on WhatsApp and you receive a fixed written quote before treatment "
-"starts."
+"Treatment in Istanbul usually costs less than in Western Europe, with the "
+"same materials and techniques. The exact cost depends on your teeth: call us"
+" or send photos on WhatsApp and you receive a fixed written quote before "
+"treatment starts."
 msgstr ""
-"Очень доступно по сравнению с Европой — с теми же материалами и "
-"технологиями. Мы не публикуем единых цен: позвоните нам или отправьте фото в"
-" WhatsApp, и до начала лечения вы получите письменную фиксированную цену."
+"Лечение в Стамбуле обычно стоит дешевле, чем в Западной Европе, — с теми же "
+"материалами и технологиями. Точная стоимость зависит от ваших зубов: "
+"позвоните нам или отправьте фото в WhatsApp, и до начала лечения вы получите"
+" письменную фиксированную цену."
 
 #: apps/core/templatetags/site_tags.py:203
 msgid "Does the treatment hurt?"
@@ -420,12 +417,11 @@ msgstr "Мой план лечения будет составлен лично 
 
 #: apps/core/templatetags/site_tags.py:207
 msgid ""
-"Yes. We do not sell ready-made packages: the dentist examines your photos or"
-" X-ray, saves healthy teeth first and plans only what you actually need."
+"Yes. The dentist examines your photos or X-ray, saves healthy teeth first "
+"and plans only what you actually need."
 msgstr ""
-"Да. Мы не продаём готовые пакеты: врач изучает ваши фото или рентген, в "
-"первую очередь сохраняет здоровые зубы и планирует только то, что вам "
-"действительно нужно."
+"Да. Врач изучает ваши фото или рентген, в первую очередь сохраняет здоровые "
+"зубы и планирует только то, что вам действительно нужно."
 
 #: apps/core/templatetags/site_tags.py:209
 msgid "Are the reviews and photos on this site real?"
@@ -559,11 +555,11 @@ msgstr "Оценка в WhatsApp — отвечает сам стоматоло�
 
 #: apps/core/views.py:179
 msgid ""
-"Send a photo or X-ray and receive a personal plan with a fixed written quote"
-" — answered by the dentist, not a call centre. Open 7 days a week."
+"Send a photo or X-ray and receive a personal plan with a fixed written "
+"quote, answered by the dentist personally. Open 7 days a week."
 msgstr ""
 "Отправьте фото или снимок и получите личный план с фиксированной письменной "
-"сметой — отвечает врач, а не колл-центр. Работаем 7 дней в неделю."
+"сметой — вам лично отвечает врач. Работаем 7 дней в неделю."
 
 #: apps/core/views.py:191
 msgid "Thank you — we will contact you shortly"
@@ -642,12 +638,10 @@ msgstr "Сколько стоит лечение?"
 #: apps/seo/area_views.py:72 apps/seo/package_views.py:198
 msgid ""
 "Send your photos or X-ray on WhatsApp. After the dentist has reviewed your "
-"case you receive a personal plan with a fixed written quote — we never "
-"publish one-size-fits-all prices."
+"case you receive a personal plan with a fixed written quote."
 msgstr ""
 "Отправьте фото или снимок в WhatsApp. После того как врач изучит ваш случай,"
-" вы получите личный план с письменной фиксированной ценой — единых цен мы не"
-" публикуем."
+" вы получите личный план с письменной фиксированной ценой."
 
 #: apps/seo/area_views.py:89
 #, python-format
@@ -772,29 +766,28 @@ msgstr "Спокойно, без боли и с объяснением кажд�
 
 #: apps/seo/common.py:92
 msgid ""
-"Local anaesthesia, a dentist who explains everything first, and no decision "
-"under pressure."
+"Local anaesthesia, a dentist who explains everything first, and time to "
+"decide."
 msgstr ""
-"Местная анестезия, врач, который сначала всё объясняет, и никаких решений "
-"под давлением."
+"Местная анестезия, врач, который сначала всё объясняет, и время на принятие "
+"решения."
 
 #: apps/seo/common.py:93
 msgid "Check everything before you trust us"
 msgstr "Проверьте всё, прежде чем доверять нам"
 
 #: apps/seo/common.py:95
-msgid "Very affordable — and a fixed price in writing"
-msgstr "Очень доступно — и фиксированная цена письменно"
+msgid "A fixed price in writing"
+msgstr "Фиксированная цена письменно"
 
 #: apps/seo/common.py:96
-msgid "No hidden costs. Call or message us and receive your personal quote."
+msgid "Call or message us and receive your personal quote in writing."
 msgstr ""
-"Никаких скрытых расходов. Позвоните или напишите и получите личное "
-"предложение."
+"Позвоните или напишите и получите личное предложение в письменном виде."
 
 #: apps/seo/common.py:97
-msgid "Time with your dentist, not with a sales team"
-msgstr "Время с вашим врачом, а не с отделом продаж"
+msgid "Time with your dentist"
+msgstr "Время с вашим врачом"
 
 #: apps/seo/common.py:98
 msgid ""
@@ -854,8 +847,8 @@ msgstr ""
 
 #: apps/seo/common.py:110 templates/components/footer.html:6
 #: templates/packages/origin.html:19
-msgid "Dental work is more than a Hollywood smile"
-msgstr "Стоматология — это больше, чем голливудская улыбка"
+msgid "A healthy, lasting result comes first"
+msgstr "Сначала — здоровый и долговечный результат"
 
 #: apps/seo/common.py:111
 msgid ""
@@ -888,12 +881,8 @@ msgid "Dental tourism guides: Turkey and Istanbul"
 msgstr "Гиды по стоматологическому туризму: Турция и Стамбул"
 
 #: apps/seo/guide_views.py:45
-msgid ""
-"Everything you need to decide with confidence — written by a dentist, "
-"without sales talk."
-msgstr ""
-"Всё, что нужно для уверенного решения, — написано врачом, без рекламных "
-"обещаний."
+msgid "Everything you need to decide with confidence — written by a dentist."
+msgstr "Всё, что нужно для уверенного решения, — написано врачом."
 
 #: apps/seo/guide_views.py:108
 msgid "Guide"
@@ -920,14 +909,12 @@ msgstr "Что входит в стоматологический тур?"
 #: apps/seo/package_views.py:26
 msgid ""
 "A personal assessment, 3D scan and examination in Istanbul, the treatment "
-"itself and aftercare via WhatsApp when you are back home. Instead of "
-"bundling extras, we put your budget into your treatment plan — and more "
-"affordable options are available too."
+"itself and aftercare via WhatsApp when you are back home. Your budget goes "
+"into your treatment plan, and more affordable options are available too."
 msgstr ""
 "Персональная оценка, 3D-сканирование и осмотр в Стамбуле, само лечение и "
-"сопровождение в WhatsApp, когда вы уже дома. Вместо дополнительных опций в "
-"пакете мы вкладываем ваш бюджет в план лечения — есть и более доступные "
-"варианты."
+"сопровождение в WhatsApp, когда вы уже дома. Ваш бюджет идёт на план лечения"
+" — есть и более доступные варианты."
 
 #: apps/seo/package_views.py:29
 msgid "Why is a personalised package better value?"
@@ -935,13 +922,13 @@ msgstr "Почему персональный пакет выгоднее?"
 
 #: apps/seo/package_views.py:30
 msgid ""
-"Because you pay for your treatment, not for extras. Your budget goes into "
-"the dentist's time, quality materials and a result that lasts — and more "
-"affordable options are available too. Ask us on WhatsApp."
+"Because your budget goes into the dentist's time, quality materials and a "
+"result that lasts. More affordable options are available too — ask us on "
+"WhatsApp."
 msgstr ""
-"Потому что вы платите за лечение, а не за дополнительные опции. Ваш бюджет "
-"идёт на время врача, качественные материалы и долговечный результат — есть и"
-" более доступные варианты. Спросите нас в WhatsApp."
+"Потому что ваш бюджет идёт на время врача, качественные материалы и "
+"долговечный результат. Есть и более доступные варианты — спросите нас в "
+"WhatsApp."
 
 #: apps/seo/package_views.py:33
 msgid "How much does a dental package cost?"
@@ -949,13 +936,13 @@ msgstr "Сколько стоит стоматологический пакет?
 
 #: apps/seo/package_views.py:34
 msgid ""
-"We do not sell fixed-price packages, because no two mouths are the same. "
-"Send photos or an X-ray on WhatsApp and you receive a personal treatment "
-"plan with a fixed written quote."
+"No two mouths are the same, so the plan comes first. Send photos or an X-ray"
+" on WhatsApp and you receive a personal treatment plan with a fixed written "
+"quote."
 msgstr ""
-"Мы не продаём пакеты с фиксированной ценой — двух одинаковых ртов не бывает."
-" Отправьте фото или снимок в WhatsApp, и вы получите личный план лечения с "
-"письменной фиксированной ценой."
+"Двух одинаковых ртов не бывает, поэтому сначала — план. Отправьте фото или "
+"снимок в WhatsApp, и вы получите личный план лечения с письменной "
+"фиксированной ценой."
 
 #: apps/seo/package_views.py:36
 msgid "Is an all-inclusive Hollywood smile package a good idea?"
@@ -963,13 +950,13 @@ msgstr "Стоит ли брать пакет «голливудская улы�
 
 #: apps/seo/package_views.py:37
 msgid ""
-"Only if you actually need it. Packages that sell 20 veneers before anyone "
-"has examined your teeth often remove healthy tooth structure. A real plan "
+"Only if you actually need it. How many veneers or crowns are made is decided"
+" after the examination, so that healthy tooth structure is kept. A plan "
 "starts with a diagnosis."
 msgstr ""
-"Только если он вам действительно нужен. Пакеты, где продают 20 виниров до "
-"осмотра, часто лишают вас здоровых тканей зуба. Настоящий план начинается с "
-"диагностики."
+"Только если он вам действительно нужен. Сколько виниров или коронок будет "
+"сделано, решается после осмотра — так сохраняются здоровые ткани зуба. План "
+"начинается с диагностики."
 
 #: apps/seo/package_views.py:39
 msgid "How long does a dental trip to Turkey take?"
@@ -990,12 +977,11 @@ msgstr "Стоматологический тур в Стамбул 2026 — п�
 
 #: apps/seo/package_views.py:68
 msgid ""
-"No one-size-fits-all deal: your dental package in Istanbul is planned from "
-"your photos or X-ray, with a fixed written quote and aftercare at home."
+"Your dental package in Istanbul is planned from your photos or X-ray, with a"
+" fixed written quote and aftercare at home."
 msgstr ""
-"Никаких пакетов «для всех»: лечение в Стамбуле планируется по вашим фото или"
-" снимку, с фиксированной письменной сметой и наблюдением после возвращения "
-"домой."
+"Лечение в Стамбуле планируется по вашим фото или снимку, с фиксированной "
+"письменной сметой и наблюдением после возвращения домой."
 
 #: apps/seo/package_views.py:72 apps/seo/package_views.py:84
 #: apps/seo/package_views.py:120 apps/seo/package_views.py:128
@@ -1006,18 +992,14 @@ msgid "Dental packages"
 msgstr "Стоматологические туры"
 
 #: apps/seo/package_views.py:81
-msgid ""
-"Dental tourism packages in Istanbul — personalised, not one-size-fits-all"
-msgstr "Стоматологические туры в Стамбул — индивидуально, а не по шаблону"
+msgid "Dental tourism packages in Istanbul — planned for each patient"
+msgstr "Стоматологические туры в Стамбул — планируются для каждого пациента"
 
 #: apps/seo/package_views.py:82
 msgid ""
-"Dental work is more than a Hollywood smile. Your package is built around a "
-"real diagnosis — and your budget goes into your treatment, not into extras."
-msgstr ""
-"Стоматология — это больше, чем голливудская улыбка. Ваш пакет строится на "
-"реальной диагностике, а бюджет идёт на лечение, а не на дополнительные "
-"опции."
+"Your package is built around a real diagnosis, and your budget goes into "
+"your treatment."
+msgstr "Ваш пакет строится на реальной диагностике, а бюджет идёт на лечение."
 
 #: apps/seo/package_views.py:108
 #, python-format
@@ -1113,11 +1095,10 @@ msgstr "Что будет после возвращения домой (%(countr
 #: apps/seo/package_views.py:195
 msgid ""
 "Follow-up continues on WhatsApp and email. If needed we coordinate with a "
-"local dentist and guide you by video call — you are never left alone."
+"local dentist and guide you by video call."
 msgstr ""
 "Сопровождение продолжается в WhatsApp и по e-mail. При необходимости мы "
-"связываемся с местным врачом и консультируем по видеосвязи — вы никогда не "
-"останетесь один."
+"связываемся с местным врачом и консультируем по видеосвязи."
 
 #: apps/seo/package_views.py:197
 msgid "How do I get a price for my dental package?"
@@ -1175,39 +1156,35 @@ msgstr "Почему у вас нет прайс-листа?"
 
 #: apps/seo/views.py:92
 msgid ""
-"Because a price list sells the same treatment to everyone. Two patients "
-"asking for 'implants' may need completely different plans. We prefer to tell"
-" you your real price."
+"Because two patients asking for 'implants' may need completely different "
+"plans. After the dentist has seen your case, we tell you your own price in "
+"writing."
 msgstr ""
-"Потому что прайс-лист продаёт всем одно и то же лечение. Двум пациентам, "
-"спрашивающим об «имплантах», могут понадобиться совершенно разные планы. Мы "
-"предпочитаем назвать вашу реальную цену."
+"Потому что двум пациентам, спрашивающим об «имплантах», могут понадобиться "
+"совершенно разные планы. После того как врач изучит ваш случай, мы письменно"
+" назовём вашу собственную цену."
 
 #: apps/seo/views.py:94
-msgid "Are cheap dental clinics in Turkey a risk?"
-msgstr "Опасны ли дешёвые стоматологии в Турции?"
+msgid "How can I compare dental quotes from Turkey?"
+msgstr "Как сравнить предложения по лечению зубов в Турции?"
 
 #: apps/seo/views.py:95
 msgid ""
-"A very low price often means cheaper materials, no diagnosis or unnecessary "
-"treatment. Ask for material brands, the dentist's name and a written plan — "
-"quality and affordability can go together."
+"Ask which material brands are used, who the treating dentist is, and for a "
+"written plan based on your X-ray. With these answers you can compare quotes "
+"on the same basis."
 msgstr ""
-"Очень низкая цена часто означает более дешёвые материалы, отсутствие "
-"диагностики или лишнее лечение. Спросите марки материалов, имя врача и "
-"письменный план — качество и доступность совместимы."
+"Спросите, какие марки материалов используются и какой врач будет вас лечить,"
+" и попросите письменный план на основе вашего снимка. С этими ответами вы "
+"сможете сравнивать предложения на одной основе."
 
 #: apps/seo/views.py:98
 msgid "Is the quote fixed?"
 msgstr "Цена фиксированная?"
 
 #: apps/seo/views.py:99
-msgid ""
-"Yes. What we agree in writing before treatment is what you pay — no hidden "
-"costs."
-msgstr ""
-"Да. То, о чём мы письменно договорились до лечения, вы и платите — без "
-"скрытых расходов."
+msgid "Yes. What we agree in writing before treatment is what you pay."
+msgstr "Да. То, о чём мы письменно договорились до лечения, вы и платите."
 
 #: apps/seo/views.py:112
 msgid "Dental Prices in Turkey 2026 — What Really Decides the Cost"
@@ -1218,11 +1195,11 @@ msgstr "Цены на стоматологию в Турции 2026 — что �
 #| "Why one price list can't fit every mouth, what a fair quote includes and how"
 #| " to get a fixed written price from the dentist — free on WhatsApp."
 msgid ""
-"Why one price list can't fit every mouth, what a fair quote includes and how"
-" to get a fixed written price from the dentist on WhatsApp."
+"What a dental quote includes, why it depends on your own teeth and how to "
+"get a fixed written price from the dentist on WhatsApp."
 msgstr ""
-"Почему один прайс не подходит всем, что входит в честную смету и как "
-"получить фиксированную письменную цену от врача в WhatsApp."
+"Что входит в смету на лечение зубов, почему она зависит от ваших зубов и как"
+" получить фиксированную письменную цену от врача в WhatsApp."
 
 #: apps/seo/views.py:117 apps/seo/views.py:120 apps/seo/views.py:149
 #: apps/seo/views.py:158 templates/components/footer.html:31
@@ -1236,11 +1213,13 @@ msgstr "Цены на лечение зубов в Турции: доступн�
 
 #: apps/seo/views.py:122
 msgid ""
-"How much do teeth cost in Turkey? Very affordable compared with home — but "
-"the honest answer is a personal quote, not a price list."
+"How much do teeth cost in Turkey? Usually less than at home. The exact "
+"figure comes as a personal written quote, after the dentist has seen your "
+"case."
 msgstr ""
-"Сколько стоят зубы в Турции? Очень доступно по сравнению с домом — но "
-"честный ответ — это личное предложение, а не прайс-лист."
+"Сколько стоят зубы в Турции? Обычно дешевле, чем дома. Точная сумма "
+"указывается в личном письменном предложении после того, как врач изучит ваш "
+"случай."
 
 #: apps/seo/views.py:140
 #, python-format
@@ -1382,22 +1361,18 @@ msgstr "Сначала диагностика"
 #: templates/about.html:28 templates/packages/index.html:9
 msgid ""
 "Examination, X-ray and 3D scan by the dentist — the plan follows the "
-"diagnosis, not a price list."
-msgstr ""
-"Осмотр, снимок и 3D-сканирование врачом — план следует за диагнозом, а не за"
-" прайс-листом."
+"diagnosis."
+msgstr "Осмотр, снимок и 3D-сканирование врачом — план следует за диагнозом."
 
 #: templates/about.html:29 templates/packages/index.html:10
 msgid "Only the treatment you need"
 msgstr "Только нужное лечение"
 
 #: templates/about.html:29 templates/packages/index.html:10
-msgid ""
-"We save natural teeth first. No unnecessary crowns, no healthy enamel ground"
-" away."
+msgid "We save natural teeth first and keep healthy enamel wherever possible."
 msgstr ""
-"Сначала сохраняем свои зубы. Никаких лишних коронок и сточенной здоровой "
-"эмали."
+"Сначала сохраняем свои зубы и по возможности оставляем здоровую эмаль "
+"нетронутой."
 
 #: templates/about.html:30 templates/home/sections/hero.html:12
 #: templates/home/sections/hero.html:33 templates/home/sections/hero.html:200
@@ -1406,8 +1381,8 @@ msgid "Fixed written quote"
 msgstr "Фиксированная письменная смета"
 
 #: templates/about.html:30 templates/packages/index.html:12
-msgid "Very affordable, and what we agree in writing is what you pay."
-msgstr "Очень доступно — и сколько договорились письменно, столько и платите."
+msgid "What we agree in writing is what you pay."
+msgstr "Сколько договорились письменно, столько и платите."
 
 #: templates/about.html:45
 msgid "Your dentist"
@@ -1529,9 +1504,8 @@ msgid "Close"
 msgstr "Закрыть"
 
 #: templates/base.html:48
-msgid "Very affordable — with a fixed written quote and no hidden costs."
-msgstr ""
-"Очень доступно — с письменной фиксированной ценой и без скрытых расходов."
+msgid "A personal plan with a fixed written quote."
+msgstr "Личный план с письменной фиксированной ценой."
 
 #: templates/base.html:48
 msgid "See personalised dental packages"
@@ -1949,11 +1923,11 @@ msgstr "Спросите врача обо всём — до принятия р
 
 #: templates/components/cta.html:8
 msgid ""
-"Materials, follow-up, what happens if something goes wrong: you get honest "
-"answers directly from the dentist, not a call centre."
+"Materials, follow-up, what happens if something goes wrong: the dentist "
+"answers your questions personally."
 msgstr ""
 "Материалы, наблюдение после лечения, что будет, если что-то пойдёт не так: "
-"вы получаете честные ответы напрямую от стоматолога, а не от колл-центра."
+"на ваши вопросы лично отвечает стоматолог."
 
 #: templates/components/cta.html:10
 msgid "Request a private consultation"
@@ -2014,11 +1988,8 @@ msgid "Frequently asked questions"
 msgstr "Частые вопросы"
 
 #: templates/components/footer.html:7 templates/pseo/_hero.html:15
-msgid ""
-"No obligation · reply from the dentist, not a call centre · open 7 days a "
-"week"
-msgstr ""
-"Без обязательств · отвечает врач, а не колл-центр · открыто 7 дней в неделю"
+msgid "No obligation · the dentist replies personally · open 7 days a week"
+msgstr "Без обязательств · врач отвечает лично · открыто 7 дней в неделю"
 
 #: templates/components/footer.html:18
 msgid ""
@@ -2139,9 +2110,8 @@ msgstr ""
 "Перетащите, чтобы сравнить."
 
 #: templates/components/results.html:9
-msgid ""
-"Natural shades and shapes, matched to each face. Not bright-white teeth."
-msgstr "Естественный цвет и форма, подобранные под лицо. Не белоснежные зубы."
+msgid "Natural shades and shapes, matched to each face."
+msgstr "Естественный цвет и форма, подобранные под лицо."
 
 #: templates/components/results.html:15 templates/home/sections/hero.html:63
 #: templates/home/sections/hero.html:66
@@ -2303,19 +2273,18 @@ msgstr "Мы вам перезвоним"
 
 #: templates/home/sections/contact.html:9
 msgid ""
-"Wherever you are, fill in the form for a short consultation. No commitment, "
-"no pressure."
+"Wherever you are, fill in the form for a short consultation. No commitment."
 msgstr ""
 "Где бы вы ни были, заполните форму для короткой консультации. Без "
-"обязательств и давления."
+"обязательств."
 
 #: templates/home/sections/contact.html:12
 msgid "No obligation whatsoever"
 msgstr "Никаких обязательств"
 
 #: templates/home/sections/contact.html:13
-msgid "Fixed price — no hidden fees"
-msgstr "Фиксированная цена — без скрытых платежей"
+msgid "Fixed price in writing"
+msgstr "Фиксированная цена письменно"
 
 #: templates/home/sections/contact.html:15
 msgid "For a faster reply, message the dentist directly:"
@@ -2343,12 +2312,12 @@ msgstr "сначала сохраняем ваши собственные зуб
 #: templates/home/sections/hero.html:11
 msgid ""
 "Saving a tooth usually costs far less than replacing it. CE-certified "
-"materials, a fixed written quote and no hidden costs — the price we quote is"
-" the price you pay."
+"materials and a fixed written quote: the price we quote is the price you "
+"pay."
 msgstr ""
 "Сохранить зуб обычно гораздо дешевле, чем заменить его. Материалы с "
-"сертификатом CE, фиксированная письменная смета и никаких скрытых платежей —"
-" названная цена и есть цена, которую вы платите."
+"сертификатом CE и фиксированная письменная смета: названная цена и есть "
+"цена, которую вы платите."
 
 #: templates/home/sections/hero.html:12 templates/home/sections/hero.html:205
 #| msgid "Free assessment — WhatsApp"
@@ -2504,12 +2473,9 @@ msgid "trusted by thousands."
 msgstr "нам доверяют тысячи пациентов."
 
 #: templates/home/sections/hero.html:100
-msgid ""
-"Don't trust us blindly — watch our patients' real stories first. Ask "
-"anything. No pressure, no rush."
+msgid "Watch our patients' own stories first, then ask us anything."
 msgstr ""
-"Не верьте нам на слово — сначала посмотрите реальные истории наших "
-"пациентов. Спрашивайте обо всём. Без давления и спешки."
+"Сначала посмотрите истории наших пациентов, а потом спросите нас обо всём."
 
 #: templates/home/sections/hero.html:102
 msgid "See patient reviews"
@@ -2698,11 +2664,8 @@ msgid "Treatment & aftercare"
 msgstr "Лечение и сопровождение"
 
 #: templates/home/sections/how.html:11
-msgid ""
-"After you fly home, WhatsApp follow-up continues — you are never alone."
-msgstr ""
-"После возвращения домой сопровождение в WhatsApp продолжается — вы никогда "
-"не останетесь одни."
+msgid "After you fly home, follow-up continues on WhatsApp."
+msgstr "После возвращения домой сопровождение продолжается в WhatsApp."
 
 #: templates/home/sections/reviews.html:6
 msgid "Patient experiences"
@@ -2747,28 +2710,26 @@ msgstr "Сначала сохранить, заменить — только е�
 #: templates/home/sections/treatments.html:8
 msgid ""
 "Our ethical protocol: we try to keep your natural teeth. Root canal "
-"treatment, fillings and composite come before implants, crowns and veneers —"
-" no upselling, no unnecessary procedures."
+"treatment, fillings and composite come before implants, crowns and veneers, "
+"and we recommend only the treatment you need."
 msgstr ""
 "Наш этический протокол: мы стараемся сохранить ваши родные зубы. Лечение "
-"каналов, пломбы и композит — раньше имплантов, коронок и виниров. Никаких "
-"навязанных услуг и лишних процедур."
+"каналов, пломбы и композит — раньше имплантов, коронок и виниров, и мы "
+"рекомендуем только то лечение, которое вам нужно."
 
 #: templates/packages/index.html:7
 msgid "What a personalised dental package includes"
 msgstr "Что входит в индивидуальный стоматологический пакет"
 
-#: templates/packages/index.html:11
+#: templates/packages/index.html:11 templates/packages/treatment.html:15
 msgid "Your budget goes into your treatment"
 msgstr "Ваш бюджет идёт на лечение"
 
 #: templates/packages/index.html:11
 msgid ""
-"No package extras — we invest in your treatment plan instead, and more "
-"affordable options are available too."
-msgstr ""
-"Никаких лишних опций в пакете — вместо этого мы вкладываемся в ваш план "
-"лечения, есть и более доступные варианты."
+"Your budget goes into your treatment plan, and more affordable options are "
+"available too."
+msgstr "Ваш бюджет идёт на план лечения, есть и более доступные варианты."
 
 #: templates/packages/index.html:13
 msgid "Aftercare at home"
@@ -2841,14 +2802,8 @@ msgstr ""
 "уделяем достаточно времени первому визиту."
 
 #: templates/packages/origin.html:20
-msgid ""
-"Many dental holiday packages sell the same set of veneers to everyone. We "
-"start with a diagnosis, save healthy teeth first, and recommend only the "
-"treatment you really need."
-msgstr ""
-"Многие стоматологические туры продают всем одинаковые виниры. Мы начинаем с "
-"диагностики, сохраняем здоровые зубы и рекомендуем только действительно "
-"нужное лечение."
+msgid "More affordable options are available too — just ask."
+msgstr "Есть и более доступные варианты; просто спросите."
 
 #: templates/packages/origin.html:25
 msgid "Flight time"
@@ -2876,10 +2831,6 @@ msgstr "Письменный план лечения с марками всех 
 msgid "Appointments planned around your flights"
 msgstr "Приёмы под ваши рейсы"
 
-#: templates/packages/treatment.html:15
-msgid "Your budget goes into your treatment, not into extras"
-msgstr "Ваш бюджет идёт на лечение, а не на лишние опции"
-
 #: templates/packages/treatment.html:16
 msgid "Aftercare on WhatsApp when you are back home"
 msgstr "Сопровождение в WhatsApp после возвращения домой"
@@ -2902,13 +2853,11 @@ msgstr "Как выбрать лучшую клинику в Стамбуле: %
 #: templates/packages/treatment.html:25
 #, python-format
 msgid ""
-"The best clinic for %(name)s in Istanbul and Turkey is not the one with the "
-"cheapest offer or the biggest advertising — it is the one where an "
+"A good clinic for %(name)s in Istanbul and Turkey is one where an "
 "experienced dentist examines you, explains the alternatives and recommends "
 "%(name)s only if you really need it."
 msgstr ""
-"Лучшая клиника (%(name)s) в Стамбуле и Турции — не та, у которой самое "
-"дешёвое предложение или больше всего рекламы, а та, где опытный врач вас "
+"Хорошая клиника (%(name)s) в Стамбуле и Турции — та, где опытный врач вас "
 "осматривает, объясняет альтернативы и рекомендует %(name)s, только если это "
 "действительно нужно."
 
@@ -2925,8 +2874,8 @@ msgid "Read reviews on Google and Trustpilot — and how the clinic replies"
 msgstr "Читайте отзывы в Google и Trustpilot — и как клиника отвечает"
 
 #: templates/packages/treatment.html:30
-msgid "Never accept a plan before anyone has examined your teeth"
-msgstr "Никогда не соглашайтесь на план до осмотра ваших зубов"
+msgid "Ask for an examination before you agree to a plan"
+msgstr "Попросите осмотр, прежде чем соглашаться на план"
 
 #: templates/packages/treatment.html:36 templates/seo/treatment_price.html:25
 #, python-format
@@ -3007,15 +2956,13 @@ msgstr "Наши пациенты на видео"
 
 #: templates/pseo/_price_note.html:4
 msgid ""
-"Our prices are very affordable — but we never publish one-size-fits-all "
-"prices, because no two mouths are the same. After the dentist has seen your "
-"photos or X-ray, you receive a fixed written quote. What we agree is what "
-"you pay."
+"No two mouths are the same, so the price follows the treatment plan. After "
+"the dentist has seen your photos or X-ray, you receive a fixed written "
+"quote. What we agree is what you pay."
 msgstr ""
-"Наши цены очень доступные — но мы никогда не публикуем единых цен, ведь двух"
-" одинаковых ртов не бывает. После того как врач увидит фото или снимок, вы "
-"получите письменную фиксированную цену. Сколько договорились — столько и "
-"платите."
+"Двух одинаковых ртов не бывает, поэтому цена следует за планом лечения. "
+"После того как врач увидит фото или снимок, вы получите письменную "
+"фиксированную цену. Сколько договорились — столько и платите."
 
 #: templates/pseo/_price_note.html:5
 msgid ""
@@ -3078,12 +3025,12 @@ msgstr "мы спланируем приёмы под ваши рейсы."
 
 #: templates/pseo/_proof.html:26
 msgid ""
-"Healthy enamel never grows back. Before anyone grinds your teeth for a "
-"template smile, get a second opinion from a dentist who saves teeth first."
+"Healthy enamel does not grow back, so we plan around keeping it. If you "
+"already have a treatment plan, you can send it to us for a second opinion."
 msgstr ""
-"Здоровая эмаль не отрастает. Прежде чем кто-то сточит ваши зубы ради "
-"шаблонной улыбки, получите второе мнение у врача, который сначала сохраняет "
-"зубы."
+"Здоровая эмаль не отрастает, поэтому мы планируем лечение так, чтобы её "
+"сохранить. Если у вас уже есть план лечения, вы можете прислать его нам для "
+"второго мнения."
 
 #: templates/pseo/_proof.html:29
 msgid "What our patients say"
@@ -3126,12 +3073,11 @@ msgstr ""
 
 #: templates/seo/price_index.html:13
 msgid ""
-"The cheapest offer is often the most expensive one: unnecessary crowns, "
-"ground-down healthy teeth and repairs at home. Quality and affordability can"
-" go together."
+"We plan only the treatment you need and name the materials in writing. "
+"Quality and affordability can go together."
 msgstr ""
-"Самое дешёвое предложение часто оказывается самым дорогим: лишние коронки, "
-"сточенные здоровые зубы и переделки дома. Качество и доступность совместимы."
+"Мы планируем только то лечение, которое вам нужно, и письменно указываем "
+"материалы. Качество и доступность совместимы."
 
 #: templates/seo/price_index.html:16
 msgid "Ask about the cost of a specific treatment"
@@ -3203,11 +3149,11 @@ msgstr "Сопровождение в WhatsApp"
 
 #: templates/seo/treatment_price.html:24
 msgid ""
-"Dental work is more than a Hollywood smile. We recommend only what you "
-"really need — that is also the most affordable plan."
+"We recommend only what you really need — that is also the most affordable "
+"plan."
 msgstr ""
-"Стоматология — это больше, чем голливудская улыбка. Мы рекомендуем только "
-"то, что вам действительно нужно, — это и самый доступный план."
+"Мы рекомендуем только то, что вам действительно нужно, — это и самый "
+"доступный план."
 
 #: templates/thanks.html:6
 msgid "Thank you — your request has been received"

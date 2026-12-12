@@ -162,8 +162,8 @@ def mind_messages():
     from apps.seo.common import persona_hook
 
     extra = {
-        "quality": (_("A treatment planned for you — not a template"),
-                    _("No one-size-fits-all packages: your plan is made only for you, after the dentist has examined your case."),
+        "quality": (_("A treatment planned for you"),
+                    _("Your plan is made for you, after the dentist has examined your case."),
                     _("Get my personal treatment plan")),
         "skeptic": (_("Everything here is real"),
                     _("Real reviews with their source, named materials and a written plan before you travel."),
@@ -197,15 +197,15 @@ def core_faq(clinic=None):
            "Ask for the dentist's credentials, the brands of implants and crowns, and a written "
            "treatment plan before you travel.")),
         ("price", _("How much does dental treatment in Istanbul cost?"),
-         _("Very affordable compared with Western Europe — with the same materials and techniques. "
-           "We do not publish one-size-fits-all prices: call us or send photos on WhatsApp and you "
+         _("Treatment in Istanbul usually costs less than in Western Europe, with the same materials and "
+           "techniques. The exact cost depends on your teeth: call us or send photos on WhatsApp and you "
            "receive a fixed written quote before treatment starts.")),
         ("fear", _("Does the treatment hurt?"),
          _("Treatment is done under local anaesthesia, so you feel pressure but not pain. The dentist explains "
            "each step before starting, and you can ask for a break at any time.")),
         ("quality", _("Will my treatment plan be made for me personally?"),
-         _("Yes. We do not sell ready-made packages: the dentist examines your photos or X-ray, saves healthy "
-           "teeth first and plans only what you actually need.")),
+         _("Yes. The dentist examines your photos or X-ray, saves healthy teeth first and plans only what "
+           "you actually need.")),
         ("skeptic", _("Are the reviews and photos on this site real?"),
          _("Yes. Our reviews are on Google with their source, and the photos show our own clinic, team and "
            "patients (shared with their consent).")),

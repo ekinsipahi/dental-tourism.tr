@@ -89,14 +89,13 @@ def _price_faq():
                      "The exact cost depends on your teeth, so we give you a personal, fixed quote after the dentist "
                      "has seen your photos or X-ray — call us or send them on WhatsApp.")},
         {"question": _("Why don't you publish a price list?"),
-         "answer": _("Because a price list sells the same treatment to everyone. Two patients asking for 'implants' "
-                     "may need completely different plans. We prefer to tell you your real price.")},
-        {"question": _("Are cheap dental clinics in Turkey a risk?"),
-         "answer": _("A very low price often means cheaper materials, no diagnosis or unnecessary treatment. Ask "
-                     "for material brands, the dentist's name and a written plan — quality and affordability can "
-                     "go together.")},
+         "answer": _("Because two patients asking for 'implants' may need completely different plans. After the "
+                     "dentist has seen your case, we tell you your own price in writing.")},
+        {"question": _("How can I compare dental quotes from Turkey?"),
+         "answer": _("Ask which material brands are used, who the treating dentist is, and for a written plan based on"
+                     " your X-ray. With these answers you can compare quotes on the same basis.")},
         {"question": _("Is the quote fixed?"),
-         "answer": _("Yes. What we agree in writing before treatment is what you pay — no hidden costs.")},
+         "answer": _("Yes. What we agree in writing before treatment is what you pay.")},
     ]
 
 
@@ -110,8 +109,8 @@ def price_index(request):
 
     title, desc = page_meta(
         "prices", _("Dental Prices in Turkey 2026 — What Really Decides the Cost"),
-        _("Why one price list can't fit every mouth, what a fair quote includes and how to get a fixed written price "
-          "from the dentist on WhatsApp."))
+        _("What a dental quote includes, why it depends on your own teeth and how to get a fixed written "
+          "price from the dentist on WhatsApp."))
     faq = _price_faq()
     seo = Seo(title=title, description=desc, canonical=absolute(request.path), alternates=alternates_for("prices:index"),
               breadcrumbs=[(_("Home"), reverse("core:home")), (_("Prices"), request.path)],
@@ -119,8 +118,8 @@ def price_index(request):
     ctx = pseo_context(request, offset=2)
     ctx.update({"seo": seo, "cards": cards, "faq": faq, "eyebrow": _("Prices"),
                 "h1": _("Dental prices in Turkey: affordable — and personal"),
-                "lead": _("How much do teeth cost in Turkey? Very affordable compared with home — but the honest "
-                          "answer is a personal quote, not a price list."),
+                "lead": _("How much do teeth cost in Turkey? Usually less than at home. The exact figure comes as a "
+                          "personal written quote, after the dentist has seen your case."),
                 "page_type": "price_index"})
     return render(request, "seo/price_index.html", ctx)
 

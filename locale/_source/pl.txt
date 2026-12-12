@@ -220,7 +220,7 @@
 220|%(n)s+ pacjentów
 221|Turystyka dentystyczna w Stambule —
 222|zaufały nam tysiące pacjentów.
-223|Nie ufaj nam na ślepo — najpierw obejrzyj prawdziwe historie naszych pacjentów. Pytaj o wszystko. Bez presji, bez pośpiechu.
+223|Najpierw obejrzyj historie naszych pacjentów, a potem zapytaj nas o wszystko.
 224|Zobacz opinie pacjentów
 225|Zadaj pytanie
 226|Bez zobowiązań. Po prostu odpowiedzi.
@@ -269,12 +269,12 @@
 269|Przyleć do Stambułu
 270|Dopasowujemy wizyty do Twoich lotów i pomagamy w logistyce.
 271|Leczenie i opieka po leczeniu
-272|Po powrocie do domu opieka przez WhatsApp trwa dalej — nigdy nie zostajesz sam.
+272|Po powrocie do domu opieka trwa dalej przez WhatsApp.
 273|Wstępna ocena
 274|Zadzwonimy do Ciebie
-275|Gdziekolwiek jesteś, wypełnij formularz, aby umówić krótką konsultację. Bez zobowiązań i presji.
+275|Gdziekolwiek jesteś, wypełnij formularz, aby umówić krótką konsultację. Bez zobowiązań.
 276|Żadnych zobowiązań
-277|Stała cena — bez ukrytych opłat
+277|Stała cena na piśmie
 278|Aby uzyskać szybszą odpowiedź, napisz bezpośrednio do dentystki:
 279|Ta strona jest prowadzona przez %(name)s. Przetwarzamy przesłane nam dane osobowe (imię, telefon, e-mail, wiadomość i zdjęcia) wyłącznie w celu odpowiedzi na zapytanie i zaplanowania leczenia.
 280|Jakie dane zbieramy
@@ -385,16 +385,16 @@
 385|Zweryfikowany pacjent
 386|Odpowiedź kliniki
 387|Ile kosztuje leczenie zębów w Stambule?
-388|Bardzo przystępnie w porównaniu z Europą Zachodnią – z tymi samymi materiałami i technikami. Nie publikujemy jednakowych cen dla wszystkich: zadzwoń lub wyślij zdjęcia na WhatsAppie, a przed rozpoczęciem leczenia otrzymasz pisemną stałą wycenę.
+388|Leczenie w Stambule zwykle kosztuje mniej niż w Europie Zachodniej, z tymi samymi materiałami i technikami. Dokładny koszt zależy od Twoich zębów: zadzwoń lub wyślij zdjęcia na WhatsAppie, a przed rozpoczęciem leczenia otrzymasz pisemną stałą wycenę.
 389|Etyczne leczenie zębów w Stambule u doświadczonego dentysty. Implanty, licówki, korony z cyrkonu – bardzo przystępnie, pisemna stała wycena. Konsultacja na WhatsAppie.
 390|Opinie Google
 391|Spokojnie, bezboleśnie i krok po kroku
-392|Znieczulenie miejscowe, dentysta, który najpierw wszystko wyjaśnia, i żadnych decyzji pod presją.
+392|Znieczulenie miejscowe, dentysta, który najpierw wszystko wyjaśnia, i czas na decyzję.
 393|Sprawdź wszystko, zanim nam zaufasz
 394|Prawdziwe opinie ze źródłem, wymienione materiały i pisemny plan przed podróżą.
-395|Bardzo przystępnie – i stała cena na piśmie
-396|Bez ukrytych kosztów. Zadzwoń lub napisz i otrzymaj osobistą wycenę.
-397|Czas z dentystą, a nie z działem sprzedaży
+395|Stała cena na piśmie
+396|Zadzwoń lub napisz i otrzymaj osobistą wycenę na piśmie.
+397|Czas z dentystą
 398|Jeden doświadczony dentysta odpowiedzialny za całe leczenie, materiały premium, dyskretna opieka.
 399|Bez oceniania – tylko rozwiązania
 400|Bez względu na stan Twoich zębów, widzieliśmy to już wcześniej. Zaczynamy od tego, co da się uratować.
@@ -404,28 +404,28 @@
 404|Podaj daty podróży; zaplanujemy wizyty pod Twoje loty.
 405|Zaplanuj wizytę jedną wiadomością
 406|Wyślij zdjęcia i daty podróży na WhatsAppie – odpowiemy osobistym planem.
-407|Stomatologia to więcej niż hollywoodzki uśmiech
+407|Na pierwszym miejscu zdrowy, trwały efekt
 408|Najpierw ratujemy zdrowe zęby i planujemy prawdziwe leczenie tylko dla Ciebie.
 409|Poradniki turystyki dentystycznej – Turcja i Stambuł
 410|Uczciwe poradniki o leczeniu zębów w Turcji: wybór kliniki, opinie, podróż, gwarancja i opieka po leczeniu – od dentysty ze Stambułu.
 411|Poradniki
 412|Poradniki turystyki dentystycznej: Turcja i Stambuł
-413|Wszystko, czego potrzebujesz, by podjąć decyzję z pewnością – napisane przez dentystę, bez sprzedażowej gadki.
+413|Wszystko, czego potrzebujesz, by podjąć decyzję z pewnością — napisane przez dentystę.
 414|Poradnik
 415|Czym jest turystyka dentystyczna?
 416|Turystyka dentystyczna to wyjazd do innego kraju w celu leczenia zębów – zwykle by połączyć doświadczonych dentystów, nowoczesne kliniki i znacznie niższe koszty z krótką podróżą.
 417|Co obejmuje pakiet turystyki dentystycznej?
 418|Osobistą ocenę, skan 3D i badanie w Stambule, samo leczenie, organizację transferów i hotelu oraz opiekę na WhatsAppie po powrocie.
 419|Ile kosztuje pakiet dentystyczny?
-420|Nie sprzedajemy pakietów o stałej cenie, bo nie ma dwóch takich samych przypadków. Wyślij zdjęcia lub RTG na WhatsAppie, a otrzymasz osobisty plan leczenia z pisemną stałą wyceną.
+420|Nie ma dwóch takich samych przypadków, dlatego najpierw jest plan. Wyślij zdjęcia lub RTG na WhatsAppie, a otrzymasz osobisty plan leczenia z pisemną stałą wyceną.
 421|Czy pakiet all inclusive „hollywoodzki uśmiech” to dobry pomysł?
-422|Tylko jeśli naprawdę go potrzebujesz. Pakiety, które sprzedają 20 licówek, zanim ktoś zbada zęby, często usuwają zdrową tkankę. Prawdziwy plan zaczyna się od diagnozy.
+422|Tylko jeśli naprawdę go potrzebujesz. Ile licówek lub koron zostanie wykonanych, decyduje się po badaniu, aby zachować zdrową tkankę zęba. Plan zaczyna się od diagnozy.
 423|Ile trwa wyjazd na leczenie zębów do Turcji?
 424|Większość zabiegów trwa 3–7 dni w Stambule. Implanty zwykle wymagają dwóch krótkich pobytów w odstępie kilku miesięcy; oba planujemy pod Twoje loty.
 425|Pakiety dentystyczne Stambuł – indywidualne, nie szablonowe
 426|Wakacje dentystyczne w Turcji oparte na prawdziwej diagnozie: badanie, leczenie, transfery, hotel i opieka. Bez gotowych pakietów – osobisty plan na WhatsAppie.
 427|Pakiety dentystyczne
-428|Pakiety turystyki dentystycznej w Stambule – indywidualne, nie szablonowe
+428|Pakiety turystyki dentystycznej w Stambule — planowane dla każdego pacjenta
 429|Stomatologia to więcej niż hollywoodzki uśmiech. Twój pakiet opiera się na prawdziwej diagnozie: badanie, leczenie, transfery, hotel i opieka.
 430|Pakiet %(treatment)s w Stambule
 431|%(treatment)s pakiet Turcja – osobisty plan, nie gotowa oferta
@@ -440,23 +440,23 @@
 440|Około %(hours)s godz., zależnie od lotniska wylotu i połączenia.
 441|Ile podróży będę potrzebować z %(country)s?
 442|Co się dzieje po powrocie do %(country)s?
-443|Opieka trwa dalej przez WhatsApp i e-mail. W razie potrzeby współpracujemy z miejscowym dentystą i prowadzimy Cię przez wideorozmowę – nigdy nie zostajesz sam.
+443|Opieka trwa dalej przez WhatsApp i e-mail. W razie potrzeby współpracujemy z miejscowym dentystą i prowadzimy Cię przez wideorozmowę.
 444|Jak uzyskać cenę za mój pakiet dentystyczny?
-445|Wyślij zdjęcia lub RTG na WhatsAppie. Gdy dentysta przeanalizuje Twój przypadek, otrzymasz osobisty plan z pisemną stałą wyceną – nigdy nie publikujemy jednakowych cen.
+445|Wyślij zdjęcia lub RTG na WhatsAppie. Gdy dentysta przeanalizuje Twój przypadek, otrzymasz osobisty plan z pisemną stałą wyceną.
 446|%(treatment)s – %(city)s – osobisty plan
 447|Porównaj %(treatment)s – %(city)s: przystępne osobiste wyceny, długość pobytu, doświadczenie dentysty i opinie pacjentów. Konsultacja na WhatsAppie.
 448|Ile kosztuje leczenie zębów w Turcji?
 449|Leczenie zębów w Turcji jest bardzo przystępne w porównaniu z Europą Zachodnią. Dokładny koszt zależy od Twoich zębów, dlatego otrzymujesz osobistą, stałą wycenę po obejrzeniu zdjęć lub RTG przez dentystę – zadzwoń lub wyślij je na WhatsAppie.
 450|Dlaczego nie publikujecie cennika?
-451|Bo cennik sprzedaje wszystkim to samo leczenie. Dwóch pacjentów pytających o „implanty” może potrzebować zupełnie różnych planów. Wolimy podać Ci Twoją prawdziwą cenę.
-452|Czy tanie kliniki dentystyczne w Turcji to ryzyko?
-453|Bardzo niska cena często oznacza tańsze materiały, brak diagnozy lub zbędne zabiegi. Zapytaj o marki materiałów, nazwisko dentysty i pisemny plan – jakość i przystępna cena mogą iść w parze.
+451|Bo dwóch pacjentów pytających o „implanty” może potrzebować zupełnie różnych planów. Gdy dentysta zobaczy Twój przypadek, podamy Ci Twoją własną cenę na piśmie.
+452|Jak porównać wyceny dentystyczne z Turcji?
+453|Zapytaj, jakich marek materiałów użyto, kto jest dentystą prowadzącym leczenie, i poproś o pisemny plan oparty na Twoim RTG. Dzięki tym odpowiedziom możesz porównać wyceny na tej samej podstawie.
 454|Czy wycena jest stała?
-455|Tak. To, co ustalimy na piśmie przed leczeniem, jest tym, co płacisz – bez ukrytych kosztów.
+455|Tak. To, co ustalimy na piśmie przed leczeniem, jest tym, co płacisz.
 456|Dentysta Turcja ceny 2026 – przystępnie, osobista wycena
 457|Ile kosztują zęby w Turcji? Bardzo przystępne leczenie zębów w Stambule ze stałą pisemną wyceną. Zadzwoń lub napisz na WhatsAppie.
 458|Ceny leczenia zębów w Turcji: przystępne – i indywidualne
-459|Ile kosztują zęby w Turcji? Bardzo przystępnie w porównaniu z krajem – ale uczciwa odpowiedź to osobista wycena, nie cennik.
+459|Ile kosztują zęby w Turcji? Zwykle mniej niż w kraju. Dokładna kwota przychodzi jako osobista pisemna wycena, po tym jak dentysta zobaczy Twój przypadek.
 460|%(treatment)s – koszt w Turcji, przystępnie i ze stałą wyceną
 461|%(treatment)s Turcja cena 2026 – osobista wycena
 462|Ile kosztuje %(treatment)s w Turcji? Bardzo przystępnie w Stambule, ze stałą pisemną wyceną po obejrzeniu Twojego przypadku. Zadzwoń lub napisz na WhatsAppie.
@@ -465,7 +465,7 @@
 465|pakiety/
 466|wakacje-dentystyczne-z/
 467|poradnik/
-468|Bardzo przystępnie – ze stałą pisemną wyceną i bez ukrytych kosztów.
+468|Osobisty plan ze stałą pisemną wyceną.
 469|Zobacz indywidualne pakiety dentystyczne
 470|Filtruj według zabiegu, miasta i języka – i porównaj zweryfikowane kliniki obok siebie.
 471|Zadzwoń do nas
@@ -476,12 +476,12 @@
 476|Poznaj indywidualne pakiety dentystyczne
 477|Co obejmuje indywidualny pakiet dentystyczny
 478|Najpierw diagnoza
-479|Badanie, RTG i skan 3D wykonane przez dentystę – plan wynika z diagnozy, a nie z cennika.
+479|Badanie, RTG i skan 3D wykonane przez dentystę — plan wynika z diagnozy.
 480|Tylko leczenie, którego potrzebujesz
-481|Najpierw ratujemy własne zęby. Bez zbędnych koron i szlifowania zdrowego szkliwa.
+481|Najpierw ratujemy własne zęby i, gdzie to możliwe, zachowujemy zdrowe szkliwo.
 482|Prosta podróż
 483|Wizyty dopasowane do lotów, pomoc z transferami i hotel blisko kliniki.
-484|Bardzo przystępnie – a to, co ustalimy na piśmie, jest tym, co płacisz.
+484|To, co ustalimy na piśmie, jest tym, co płacisz.
 485|Opieka w domu
 486|Kontakt na WhatsAppie i przez wideorozmowę po powrocie do domu.
 487|Otwarte 7 dni w tygodniu
@@ -500,7 +500,7 @@
 500|Miasta wylotu
 501|Pacjenci z kraju %(c)s zwykle lecą do Stambułu z: %(list)s.
 502|Dla pacjentów z daleka planujemy leczenie tak, by liczba podróży była jak najmniejsza, a pierwszej wizycie poświęcamy wystarczająco dużo czasu.
-503|Wiele wakacji dentystycznych sprzedaje wszystkim te same licówki. My zaczynamy od diagnozy, najpierw ratujemy zdrowe zęby i polecamy tylko leczenie, którego naprawdę potrzebujesz.
+503|Dostępne są też tańsze opcje; wystarczy zapytać.
 504|Czas lotu
 505|Otwarte
 506|7 dni w tygodniu
@@ -513,18 +513,18 @@
 513|Opieka na WhatsAppie po powrocie do domu
 514|Typowy pobyt w Stambule: %(d)s dni.
 515|Jak wybrać najlepszą klinikę – %(name)s w Stambule
-516|Najlepsza klinika – %(name)s w Stambule i Turcji – to nie ta z najtańszą ofertą czy największą reklamą, ale ta, w której doświadczony dentysta Cię bada, wyjaśnia alternatywy i poleca %(name)s tylko wtedy, gdy naprawdę tego potrzebujesz.
+516|Dobra klinika dla %(name)s w Stambule i Turcji to taka, w której doświadczony dentysta Cię bada, wyjaśnia alternatywy i poleca %(name)s tylko wtedy, gdy naprawdę tego potrzebujesz.
 517|Zapytaj, kto będzie Cię leczył, i o kwalifikacje dentysty
 518|Zapytaj o markę i pochodzenie każdego materiału
 519|Czytaj opinie w Google i na Trustpilot – i sprawdzaj odpowiedzi kliniki
-520|Nigdy nie akceptuj planu, zanim ktoś nie zbada Twoich zębów
+520|Poproś o badanie, zanim zaakceptujesz plan
 521|Wszystko o: %(name)s
 522|%(name)s – koszt w Turcji
 523|Przylatujesz z
 524|%(n)s opinia Google‖%(n)s opinie Google‖%(n)s opinii Google
 525|przeczytaj w Google
 526|Wyślij zdjęcie do oceny
-527|Bez zobowiązań · odpowiada dentysta, a nie call center · otwarte 7 dni w tygodniu
+527|Bez zobowiązań · odpowiada osobiście dentysta · otwarte 7 dni w tygodniu
 528|Prawdziwe zdjęcie z naszej kliniki w Şişli, Stambuł
 529|Dowiedz się więcej o nas
 530|Przejrzystość z zasady – sprawdź nas sam
@@ -534,7 +534,7 @@
 534|Po leczeniu
 535|W naszej klinice
 536|Ile to kosztuje?
-537|Nasze ceny są bardzo przystępne – ale nigdy nie publikujemy jednakowych cen, bo nie ma dwóch takich samych przypadków. Gdy dentysta obejrzy zdjęcia lub RTG, otrzymasz pisemną stałą wycenę. To, co ustalimy, jest tym, co płacisz.
+537|Nie ma dwóch takich samych przypadków, dlatego cena wynika z planu leczenia. Gdy dentysta obejrzy zdjęcia lub RTG, otrzymasz pisemną stałą wycenę. To, co ustalimy, jest tym, co płacisz.
 538|Zapytaj o moją cenę na WhatsAppie
 539|Kto będzie Cię leczył
 540|Absolwent Wydziału Stomatologii Uniwersytetu w Ankarze
@@ -547,7 +547,7 @@
 547|ze stałą pisemną wyceną, bez zobowiązań.
 548|Przyjedź do Stambułu
 549|zaplanujemy wizyty pod Twoje loty.
-550|Zdrowe szkliwo nigdy nie odrasta. Zanim ktoś zeszlifuje Twoje zęby pod szablonowy uśmiech, zasięgnij drugiej opinii u dentysty, który najpierw ratuje zęby.
+550|Zdrowe szkliwo nie odrasta, dlatego planujemy tak, by je zachować. Jeśli masz już plan leczenia, możesz nam go przesłać do drugiej opinii.
 551|Co mówią nasi pacjenci
 552|Więcej poradników
 553|Co decyduje o cenie leczenia
@@ -557,7 +557,7 @@
 557|System implantów, cyrkon lub E.max – podajemy każdą markę w Twoim planie.
 558|Liczba wizyt
 559|Niektóre zabiegi wymagają jednej podróży, implanty zwykle dwóch.
-560|Najtańsza oferta często okazuje się najdroższa: zbędne korony, zeszlifowane zdrowe zęby i naprawy w domu. Jakość i przystępna cena mogą iść w parze.
+560|Planujemy tylko leczenie, którego potrzebujesz, i podajemy materiały na piśmie. Jakość i przystępna cena mogą iść w parze.
 561|Zapytaj o koszt konkretnego zabiegu
 562|%(name)s – koszt
 563|Co wpływa na cenę – %(name)s
@@ -570,7 +570,7 @@
 570|Leczenie osobiście przez dentystę
 571|Pisemne informacje o gwarancji
 572|Opieka na WhatsAppie
-573|Stomatologia to więcej niż hollywoodzki uśmiech. Polecamy tylko to, czego naprawdę potrzebujesz – to także najbardziej przystępny plan.
+573|Polecamy tylko to, czego naprawdę potrzebujesz — to także najbardziej przystępny plan.
 574|Słabo
 575|Przeciętnie
 576|Dobrze
@@ -587,7 +587,7 @@
 587|W planowaniu podróży, transferach i zakwaterowaniu współpracujemy z naszą agencją partnerską. Decyzje medyczne zawsze podejmuje dentysta.
 588|Turystyka dentystyczna z Sterr Agency
 589|Chciałbym/chciałabym otrzymać indywidualny plan leczenia.
-590|Leczenie zaplanowane dla Ciebie — nie szablon
+590|Leczenie zaplanowane dla Ciebie
 591|Cyfrowe projektowanie uśmiechu, minimalne szlifowanie i jeden doświadczony dentysta na każdym etapie. Najpierw chronimy zdrowe tkanki zęba.
 592|Otrzymaj plan leczenia stworzony dla Twoich zębów
 593|Wyślij zdjęcie lub RTG. Dentysta osobiście analizuje Twój przypadek i wyjaśnia, która opcja przetrwa najdłużej — i dlaczego.
@@ -601,12 +601,12 @@
 601|Otrzymaj mój plan leczenia
 602|Poznaj swojego dentystę
 603|Leczenie zaplanowane wokół Ciebie
-604|Żadnych gotowych pakietów: plan powstaje tylko dla Ciebie, po tym jak dentysta przeanalizuje Twój przypadek.
+604|Plan powstaje dla Ciebie, po tym jak dentysta przeanalizuje Twój przypadek.
 605|Wszystko tutaj jest prawdziwe
 606|Czy leczenie boli?
 607|Leczenie odbywa się w znieczuleniu miejscowym: czujesz nacisk, ale nie ból. Dentysta wyjaśnia każdy etap przed rozpoczęciem, a w każdej chwili możesz poprosić o przerwę.
 608|Czy mój plan leczenia zostanie przygotowany indywidualnie dla mnie?
-609|Tak. Nie sprzedajemy gotowych pakietów: dentysta analizuje Twoje zdjęcia lub RTG, najpierw ratuje zdrowe zęby i planuje tylko to, czego naprawdę potrzebujesz.
+609|Tak. Dentysta analizuje Twoje zdjęcia lub RTG, najpierw ratuje zdrowe zęby i planuje tylko to, czego naprawdę potrzebujesz.
 610|Czy opinie i zdjęcia na tej stronie są prawdziwe?
 611|Tak. Nasze opinie są w Google wraz ze źródłem, a zdjęcia przedstawiają naszą klinikę, zespół i pacjentów (za ich zgodą).
 612|Czy mogę umówić prywatną, dyskretną wizytę?
@@ -616,16 +616,16 @@
 616|Przed i po — nasi pacjenci
 617|Każde zdjęcie przedstawia prawdziwego pacjenta naszej kliniki, udostępnione za jego zgodą. Przeciągnij, aby porównać.
 618|Przeciągnij, aby porównać przed i po
-619|Osobista ocena, skan 3D i badanie w Stambule, samo leczenie oraz opieka przez WhatsApp po powrocie do domu. Zamiast doliczać dodatki, inwestujemy Twój budżet w plan leczenia — dostępne są też tańsze opcje.
+619|Osobista ocena, skan 3D i badanie w Stambule, samo leczenie oraz opieka przez WhatsApp po powrocie do domu. Twój budżet idzie na plan leczenia — dostępne są też tańsze opcje.
 620|Dlaczego indywidualny pakiet bardziej się opłaca?
-621|Bo płacisz za leczenie, a nie za dodatki. Twój budżet idzie na czas dentysty, dobre materiały i trwały efekt — dostępne są też tańsze opcje. Zapytaj nas na WhatsApp.
+621|Bo Twój budżet idzie na czas dentysty, dobre materiały i trwały efekt. Dostępne są też tańsze opcje — zapytaj nas na WhatsApp.
 622|Pakiety leczenia zębów w Turcji oparte na prawdziwej diagnozie: ocena, leczenie i opieka po leczeniu. Twój budżet idzie na leczenie, a nie na dodatki. Otrzymaj indywidualny plan na WhatsApp.
-623|Leczenie zębów to coś więcej niż hollywoodzki uśmiech. Twój pakiet opiera się na prawdziwej diagnozie — a budżet idzie na leczenie, nie na dodatki.
+623|Twój pakiet opiera się na prawdziwej diagnozie, a budżet idzie na leczenie.
 624|Pakiet %(treatment)s w Stambule oparty na Twojej diagnozie: ocena, leczenie i opieka po leczeniu. Twój budżet idzie na leczenie, a nie na dodatki. Otrzymaj indywidualny plan na WhatsApp.
 625|Skupiamy się na Twoim leczeniu i współpracujemy z naszą agencją partnerską. Decyzje medyczne zawsze należą do dentysty.
 626|Planujemy wizyty pod Twoje terminy podróży.
 627|Twój budżet idzie na leczenie
-628|Bez dodatków w pakiecie — zamiast tego inwestujemy w Twój plan leczenia, a dostępne są też tańsze opcje.
+628|Twój budżet idzie na plan leczenia, a dostępne są też tańsze opcje.
 629|Twój budżet idzie na leczenie, nie na dodatki
 630|Twój budżet idzie tam, gdzie ma znaczenie — na leczenie. Dostępne są też tańsze opcje; wystarczy zapytać.
 631|Dzień dobry, chciałbym/chciałabym porozmawiać przez połączenie WhatsApp.
@@ -677,7 +677,7 @@
 677|O nas — Dr Devrim i Dt. Ekin Sipahi, Rodzinni Dentyści
 678|Rodzinny gabinet stomatologiczny w Şişli w Stambule: 35+ lat doświadczenia, najpierw diagnoza, tylko potrzebne leczenie. Poznaj dentystów, którzy będą Cię leczyć.
 679|Ocena Stomatologiczna na WhatsApp — Odpowiada Dentysta
-680|Wyślij zdjęcie lub RTG i otrzymaj osobisty plan ze stałą pisemną wyceną — odpowiada dentysta, nie call center. Otwarte 7 dni w tygodniu.
+680|Wyślij zdjęcie lub RTG i otrzymaj osobisty plan ze stałą pisemną wyceną — odpowiada osobiście dentysta. Otwarte 7 dni w tygodniu.
 681|Dentysta w pobliżu: %(area)s ★%(rating)s — Gabinet Rodzinny, 7 Dni
 682|Dentysta w pobliżu dzielnicy %(area)s: nasz rodzinny gabinet w Şişli jest %(km)s km dalej, otwarty 7 dni. 35+ lat doświadczenia, ★ %(rating)s w Google.
 683|Dentysta %(area)s ★%(rating)s — Gabinet Rodzinny, Otwarte 7 Dni
@@ -687,13 +687,13 @@
 687|Poradniki Turystyki Dentystycznej 2026 — Turcja i Stambuł
 688|Wybór kliniki, opinie, bezpieczeństwo, podróż, gwarancja i opieka po leczeniu — szczere poradniki o leczeniu zębów w Turcji, napisane przez dentystów ze Stambułu.
 689|Wakacje Dentystyczne Stambuł 2026 — Plan na Podstawie RTG
-690|Bez pakietów dla wszystkich: leczenie w Stambule planujemy na podstawie zdjęć lub RTG, ze stałą pisemną wyceną i opieką po powrocie do domu.
+690|Leczenie w Stambule planujemy na podstawie zdjęć lub RTG, ze stałą pisemną wyceną i opieką po powrocie do domu.
 691|Pakiet %(treatment)s Stambuł — Plan na Podstawie Twojego RTG
 692|Pakiet %(treatment)s w Stambule: badanie, leczenie i opieka zaplanowane pod Twój przypadek i daty podróży. Stała pisemna wycena, ocena na WhatsApp.
 693|Leczenie Zębów w Stambule z kraju: %(country)s — Poradnik 2026
 694|Przylatujesz na leczenie zębów z kraju: %(country)s? Czas lotu, ile podróży potrzeba, co zawiera uczciwy pakiet i jak działa opieka po powrocie do domu.
 695|Ceny Dentysty w Turcji 2026 — Co Naprawdę Decyduje o Koszcie
-696|Dlaczego jeden cennik nie pasuje do każdego, co zawiera uczciwa wycena i jak dostać stałą pisemną cenę od dentysty na WhatsApp.
+696|Co zawiera wycena dentystyczna, dlaczego zależy od Twoich zębów i jak dostać stałą pisemną cenę od dentysty na WhatsApp.
 697|%(treatment)s Cena Turcja 2026 — Stała Pisemna Wycena
 698|%(treatment)s w Stambule: co decyduje o cenie, co zawiera uczciwa wycena i jak dostać stałą pisemną wycenę od dentysty na WhatsApp.
 699|Leczenie Zębów w Stambule 2026 — Implanty, Licówki, Korony
@@ -704,13 +704,13 @@
 704|Jak leczenie kanałowe ratuje ząb
 705|Przystępne leczenie zębów w Stambule —
 706|najpierw ratujemy Twoje własne zęby.
-707|Uratowanie zęba zwykle kosztuje dużo mniej niż jego zastąpienie. Materiały z certyfikatem CE, stała pisemna wycena i żadnych ukrytych kosztów — podana cena to cena, którą płacisz.
+707|Uratowanie zęba zwykle kosztuje dużo mniej niż jego zastąpienie. Materiały z certyfikatem CE i stała pisemna wycena: podana cena to cena, którą płacisz.
 708|najpierw ratujemy Twoje naturalne zęby.
 709|Zdrowy ząb raz stracony nigdy nie odrośnie. Dlatego najpierw leczymy i naprawiamy Twoje własne zęby — leczenie kanałowe przed ekstrakcją, wypełnienie przed koroną, kompozyt przed licówkami — a implant zalecamy tylko, gdy zęba naprawdę nie da się uratować.
 710|Najpierw ratujemy naturalne zęby
 711|Najpierw ratować, zastępować tylko w razie potrzeby
-712|Nasz etyczny protokół: staramy się zachować Twoje naturalne zęby. Leczenie kanałowe, wypełnienia i kompozyt są przed implantami, koronami i licówkami — bez wciskania usług i zbędnych zabiegów.
+712|Nasz etyczny protokół: staramy się zachować Twoje naturalne zęby. Leczenie kanałowe, wypełnienia i kompozyt są przed implantami, koronami i licówkami, a polecamy tylko leczenie, którego potrzebujesz.
 713|Posłuchaj naszych pacjentów na Instagramie
-714|Naturalny kolor i kształt, dopasowane do twarzy. Nie śnieżnobiałe zęby.
-715|Materiały, opieka po leczeniu, co się dzieje, gdy coś pójdzie nie tak: uczciwe odpowiedzi otrzymujesz bezpośrednio od dentysty, a nie z call center.
+714|Naturalny kolor i kształt, dopasowane do twarzy.
+715|Materiały, opieka po leczeniu, co się dzieje, gdy coś pójdzie nie tak: na Twoje pytania odpowiada osobiście dentysta.
 716|Wybór kliniki, opinie, bezpieczeństwo, podróż i opieka po leczeniu: rzetelne poradniki o leczeniu stomatologicznym w Turcji, pisane przez dentystów ze Stambułu.

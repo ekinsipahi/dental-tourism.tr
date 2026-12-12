@@ -220,7 +220,7 @@
 220|%(n)s+ pacientes
 221|Turismo dental en Estambul —
 222|miles de pacientes confían en nosotros.
-223|No confíes en nosotros a ciegas — mira primero las historias reales de nuestros pacientes. Pregunta lo que quieras. Sin presión, sin prisas.
+223|Mira primero las historias de nuestros pacientes y luego pregúntanos lo que quieras.
 224|Ver opiniones de pacientes
 225|Hacer una pregunta
 226|Sin compromiso. Solo respuestas.
@@ -269,12 +269,12 @@
 269|Viaja a Estambul
 270|Organizamos las citas según tus vuelos y te ayudamos con la logística.
 271|Tratamiento y seguimiento
-272|Cuando vuelves a casa, el seguimiento por WhatsApp continúa: nunca estás solo.
+272|Cuando vuelves a casa, el seguimiento continúa por WhatsApp.
 273|Primera valoración
 274|Te llamamos
-275|Estés donde estés, rellena el formulario para una breve consulta. Sin compromiso ni presión.
+275|Estés donde estés, rellena el formulario para una breve consulta. Sin compromiso.
 276|Sin ninguna obligación
-277|Precio fijo — sin costes ocultos
+277|Precio fijo por escrito
 278|Para una respuesta más rápida, escribe directamente a la dentista:
 279|Este sitio web está gestionado por %(name)s. Tratamos los datos personales que nos envías (nombre, teléfono, correo, mensaje e imágenes) únicamente para responder a tu solicitud y planificar tu tratamiento.
 280|Qué datos recogemos
@@ -385,16 +385,16 @@
 385|Paciente verificado
 386|Respuesta de la clínica
 387|¿Cuánto cuesta un tratamiento dental en Estambul?
-388|Muy asequible en comparación con Europa occidental, con los mismos materiales y técnicas. No publicamos precios iguales para todos: llámanos o envía fotos por WhatsApp y recibirás un presupuesto cerrado por escrito antes de empezar.
+388|El tratamiento en Estambul suele costar menos que en Europa occidental, con los mismos materiales y técnicas. El coste exacto depende de tus dientes: llámanos o envía fotos por WhatsApp y recibirás un presupuesto cerrado por escrito antes de empezar.
 389|Tratamiento dental ético en Estambul con un dentista experimentado. Implantes, carillas, coronas de zirconio: muy asequible, presupuesto cerrado por escrito. Consulta por WhatsApp.
 390|Opiniones de Google
 391|Tranquilo, sin dolor y explicado paso a paso
-392|Anestesia local, un dentista que primero lo explica todo y ninguna decisión bajo presión.
+392|Anestesia local, un dentista que primero lo explica todo y tiempo para decidir.
 393|Compruébalo todo antes de confiar en nosotros
 394|Opiniones reales con su fuente, materiales identificados y un plan por escrito antes de viajar.
-395|Muy asequible, con un precio cerrado por escrito
-396|Sin costes ocultos. Llámanos o escríbenos y recibe tu presupuesto personal.
-397|Tiempo con tu dentista, no con un equipo comercial
+395|Un precio cerrado por escrito
+396|Llámanos o escríbenos y recibe tu presupuesto personal por escrito.
+397|Tiempo con tu dentista
 398|Un dentista experimentado responsable de todo tu tratamiento, materiales de primera y atención discreta.
 399|Sin juicios, solo soluciones
 400|Sea cual sea el estado de tus dientes, ya lo hemos visto. Empezamos por lo que se puede salvar.
@@ -404,28 +404,28 @@
 404|Dinos tus fechas de viaje; organizamos las citas según tus vuelos.
 405|Planifica tu visita con un solo mensaje
 406|Envía tus fotos y fechas por WhatsApp y te respondemos con tu plan personal.
-407|La odontología es más que una sonrisa de Hollywood
+407|Primero, un resultado sano y duradero
 408|Primero conservamos los dientes sanos y planificamos un tratamiento real, solo para ti.
 409|Guías de turismo dental – Turquía y Estambul
 410|Guías honestas sobre el tratamiento dental en Turquía: elegir clínica, opiniones, viaje, garantía y seguimiento, escritas por un dentista de Estambul.
 411|Guías
 412|Guías de turismo dental: Turquía y Estambul
-413|Todo lo que necesitas para decidir con confianza, escrito por un dentista y sin discurso comercial.
+413|Todo lo que necesitas para decidir con confianza — escrito por un dentista.
 414|Guía
 415|¿Qué es el turismo dental?
 416|El turismo dental consiste en viajar a otro país para recibir tratamiento dental, normalmente para combinar dentistas con experiencia, clínicas modernas y costes mucho más bajos con un viaje corto.
 417|¿Qué incluye un paquete de turismo dental?
 418|Una valoración personal, escáner 3D y exploración en Estambul, el tratamiento, la coordinación de traslados y hotel, y seguimiento por WhatsApp cuando vuelves a casa.
 419|¿Cuánto cuesta un paquete dental?
-420|No vendemos paquetes a precio fijo, porque no hay dos bocas iguales. Envía fotos o una radiografía por WhatsApp y recibirás un plan de tratamiento personal con presupuesto cerrado por escrito.
+420|No hay dos bocas iguales, así que primero va el plan. Envía fotos o una radiografía por WhatsApp y recibirás un plan de tratamiento personal con presupuesto cerrado por escrito.
 421|¿Es buena idea un paquete todo incluido de sonrisa de Hollywood?
-422|Solo si de verdad lo necesitas. Los paquetes que venden 20 carillas antes de que nadie examine tus dientes suelen eliminar estructura dental sana. Un plan real empieza con un diagnóstico.
+422|Solo si de verdad lo necesitas. Cuántas carillas o coronas se hacen se decide después del examen, para conservar la estructura dental sana. Un plan empieza con un diagnóstico.
 423|¿Cuánto dura un viaje dental a Turquía?
 424|La mayoría de los tratamientos duran 3–7 días en Estambul. Los implantes suelen necesitar dos estancias cortas separadas unos meses; organizamos ambas según tus vuelos.
 425|Paquetes de turismo dental en Estambul – personalizados, no estándar
 426|Vacaciones dentales en Turquía basadas en un diagnóstico real: exploración, tratamiento, traslados, hotel y seguimiento. Sin paquetes cerrados: tu plan personal por WhatsApp.
 427|Paquetes dentales
-428|Paquetes de turismo dental en Estambul: personalizados, no estándar
+428|Paquetes de turismo dental en Estambul — planificados para cada paciente
 429|La odontología es más que una sonrisa de Hollywood. Tu paquete se basa en un diagnóstico real: exploración, tratamiento, traslados, hotel y seguimiento.
 430|Paquete de %(treatment)s en Estambul
 431|Paquete %(treatment)s Turquía – plan personal, no una oferta cerrada
@@ -440,23 +440,23 @@
 440|Unas %(hours)s horas, según tu aeropuerto de salida y la conexión.
 441|¿Cuántos viajes necesitaré desde %(country)s?
 442|¿Qué pasa cuando vuelva a %(country)s?
-443|El seguimiento continúa por WhatsApp y correo electrónico. Si hace falta, nos coordinamos con un dentista local y te acompañamos por videollamada: nunca estarás solo.
+443|El seguimiento continúa por WhatsApp y correo electrónico. Si hace falta, nos coordinamos con un dentista local y te acompañamos por videollamada.
 444|¿Cómo obtengo un precio para mi paquete dental?
-445|Envía tus fotos o radiografía por WhatsApp. Cuando el dentista haya revisado tu caso, recibirás un plan personal con presupuesto cerrado por escrito: nunca publicamos precios iguales para todos.
+445|Envía tus fotos o radiografía por WhatsApp. Cuando el dentista haya revisado tu caso, recibirás un plan personal con presupuesto cerrado por escrito.
 446|%(treatment)s en %(city)s – plan personal
 447|Compara %(treatment)s en %(city)s: presupuestos personales asequibles, duración de la estancia, experiencia del dentista y opiniones. Consulta por WhatsApp.
 448|¿Cuánto cuesta el tratamiento dental en Turquía?
 449|El tratamiento dental en Turquía es muy asequible en comparación con Europa occidental. El coste exacto depende de tus dientes, así que recibes un presupuesto personal y cerrado cuando el dentista ve tus fotos o radiografía: llámanos o envíalas por WhatsApp.
 450|¿Por qué no publicáis una lista de precios?
-451|Porque una lista de precios vende el mismo tratamiento a todos. Dos pacientes que piden «implantes» pueden necesitar planes totalmente distintos. Preferimos decirte tu precio real.
-452|¿Son un riesgo las clínicas dentales baratas en Turquía?
-453|Un precio muy bajo suele significar materiales más baratos, ningún diagnóstico o tratamientos innecesarios. Pide las marcas de los materiales, el nombre del dentista y un plan por escrito: calidad y precio asequible pueden ir juntos.
+451|Porque dos pacientes que piden «implantes» pueden necesitar planes totalmente distintos. Cuando el dentista haya visto tu caso, te diremos tu propio precio por escrito.
+452|¿Cómo puedo comparar presupuestos dentales de Turquía?
+453|Pregunta qué marcas de materiales se usan, quién es el dentista que te trata y pide un plan por escrito basado en tu radiografía. Con estas respuestas puedes comparar presupuestos en igualdad de condiciones.
 454|¿El presupuesto es cerrado?
-455|Sí. Lo que acordamos por escrito antes del tratamiento es lo que pagas: sin costes ocultos.
+455|Sí. Lo que acordamos por escrito antes del tratamiento es lo que pagas.
 456|Precios dentista Turquía 2026 – asequible, presupuesto personal
 457|¿Cuánto cuestan los dientes en Turquía? Tratamiento dental muy asequible en Estambul con presupuesto cerrado por escrito. Llama o escribe por WhatsApp.
 458|Precios dentales en Turquía: asequibles y personales
-459|¿Cuánto cuestan los dientes en Turquía? Muy asequibles comparados con tu país, pero la respuesta honesta es un presupuesto personal, no una lista de precios.
+459|¿Cuánto cuestan los dientes en Turquía? Normalmente menos que en tu país. La cifra exacta llega como presupuesto personal por escrito, cuando el dentista haya visto tu caso.
 460|Precio de %(treatment)s en Turquía – asequible y con presupuesto cerrado
 461|%(treatment)s precio Turquía 2026 – presupuesto personal
 462|¿Cuánto cuesta %(treatment)s en Turquía? Muy asequible en Estambul, con presupuesto cerrado por escrito tras ver tu caso. Llama o escribe por WhatsApp.
@@ -465,7 +465,7 @@
 465|paquetes/
 466|vacaciones-dentales-desde/
 467|guia/
-468|Muy asequible, con presupuesto cerrado por escrito y sin costes ocultos.
+468|Un plan personal con presupuesto fijo por escrito.
 469|Ver paquetes dentales personalizados
 470|Filtra por tratamiento, ciudad e idioma y compara clínicas verificadas una junto a otra.
 471|Llámanos
@@ -476,12 +476,12 @@
 476|Descubre los paquetes dentales personalizados
 477|Qué incluye un paquete dental personalizado
 478|Primero el diagnóstico
-479|Exploración, radiografía y escáner 3D por el dentista: el plan sigue al diagnóstico, no a una lista de precios.
+479|Exploración, radiografía y escáner 3D por el dentista — el plan sigue al diagnóstico.
 480|Solo el tratamiento que necesitas
-481|Primero conservamos los dientes naturales. Sin coronas innecesarias ni esmalte sano tallado.
+481|Primero conservamos los dientes naturales y dejamos el esmalte sano intacto siempre que es posible.
 482|Viajar es fácil
 483|Citas según tus vuelos, ayuda con los traslados y un hotel cerca de la clínica.
-484|Muy asequible, y lo que acordamos por escrito es lo que pagas.
+484|Lo que acordamos por escrito es lo que pagas.
 485|Seguimiento en casa
 486|Seguimiento por WhatsApp y videollamada cuando vuelvas a casa.
 487|Abierto 7 días a la semana
@@ -500,7 +500,7 @@
 500|Ciudades de salida
 501|Los pacientes de %(c)s suelen volar desde %(list)s a Estambul.
 502|Para pacientes que vienen de lejos planificamos el tratamiento con el menor número de viajes posible y nos tomamos el tiempo necesario en la primera visita.
-503|Muchas vacaciones dentales venden las mismas carillas a todos. Nosotros empezamos con un diagnóstico, conservamos primero los dientes sanos y recomendamos solo el tratamiento que de verdad necesitas.
+503|También hay opciones más económicas; solo pregunta.
 504|Duración del vuelo
 505|Abierto
 506|7 días a la semana
@@ -513,18 +513,18 @@
 513|Seguimiento por WhatsApp cuando vuelvas a casa
 514|Estancia habitual en Estambul: %(d)s días.
 515|Cómo elegir la mejor clínica de %(name)s en Estambul
-516|La mejor clínica de %(name)s en Estambul y Turquía no es la de la oferta más barata ni la de más publicidad, sino aquella donde un dentista con experiencia te examina, te explica las alternativas y recomienda %(name)s solo si de verdad lo necesitas.
+516|Una buena clínica de %(name)s en Estambul y Turquía es aquella donde un dentista con experiencia te examina, te explica las alternativas y recomienda %(name)s solo si de verdad lo necesitas.
 517|Pregunta quién te va a tratar y por la titulación del dentista
 518|Pregunta la marca y el origen de cada material
 519|Lee opiniones en Google y Trustpilot, y cómo responde la clínica
-520|Nunca aceptes un plan antes de que alguien haya examinado tus dientes
+520|Pide un examen antes de aceptar un plan
 521|Todo sobre %(name)s
 522|Precio de %(name)s en Turquía
 523|Viajas desde
 524|%(n)s opinión de Google‖%(n)s opiniones de Google
 525|léelas en Google
 526|Envía una foto para una valoración
-527|Sin compromiso · responde el dentista, no un call center · abierto 7 días a la semana
+527|Sin compromiso · responde el dentista personalmente · abierto 7 días a la semana
 528|Foto real de nuestra clínica en Şişli, Estambul
 529|Más sobre nosotros
 530|Transparentes por principio: compruébalo tú mismo
@@ -534,7 +534,7 @@
 534|Después del tratamiento
 535|Dentro de nuestra clínica
 536|¿Cuánto cuesta?
-537|Nuestros precios son muy asequibles, pero nunca publicamos precios iguales para todos, porque no hay dos bocas iguales. Cuando el dentista ve tus fotos o radiografía, recibes un presupuesto cerrado por escrito. Lo que acordamos es lo que pagas.
+537|No hay dos bocas iguales, así que el precio sigue al plan de tratamiento. Cuando el dentista ve tus fotos o radiografía, recibes un presupuesto cerrado por escrito. Lo que acordamos es lo que pagas.
 538|Pedir mi precio por WhatsApp
 539|Quién te va a tratar
 540|Licenciado en la Facultad de Odontología de la Universidad de Ankara
@@ -547,7 +547,7 @@
 547|con presupuesto cerrado por escrito, sin compromiso.
 548|Ven a Estambul
 549|organizamos las citas según tus vuelos.
-550|El esmalte sano nunca vuelve a crecer. Antes de que alguien talle tus dientes para una sonrisa de plantilla, pide una segunda opinión a un dentista que primero conserva los dientes.
+550|El esmalte sano no vuelve a crecer, por eso planificamos para conservarlo. Si ya tienes un plan de tratamiento, puedes enviárnoslo para una segunda opinión.
 551|Lo que dicen nuestros pacientes
 552|Más guías
 553|Qué determina el precio de tu tratamiento
@@ -557,7 +557,7 @@
 557|Sistema de implantes, zirconio o E.max: indicamos cada marca en tu plan.
 558|Número de visitas
 559|Algunos tratamientos necesitan un viaje; los implantes, normalmente dos.
-560|La oferta más barata suele ser la más cara: coronas innecesarias, dientes sanos tallados y reparaciones en casa. Calidad y precio asequible pueden ir juntos.
+560|Planificamos solo el tratamiento que necesitas y nombramos los materiales por escrito. Calidad y precio asequible pueden ir juntos.
 561|Pregunta el coste de un tratamiento concreto
 562|Precio de %(name)s
 563|Qué influye en el precio de %(name)s
@@ -570,7 +570,7 @@
 570|Tratamiento realizado personalmente por el dentista
 571|Información de garantía por escrito
 572|Seguimiento por WhatsApp
-573|La odontología es más que una sonrisa de Hollywood. Recomendamos solo lo que de verdad necesitas, que también es el plan más asequible.
+573|Recomendamos solo lo que de verdad necesitas — que también es el plan más asequible.
 574|Malo
 575|Regular
 576|Bueno
@@ -587,7 +587,7 @@
 587|Para la organización del viaje, los traslados y el alojamiento trabajamos con nuestra agencia colaboradora. Las decisiones médicas siempre las toma el dentista.
 588|Turismo dental con Sterr Agency
 589|Me gustaría un plan de tratamiento personalizado.
-590|Un tratamiento planificado para usted — no una plantilla
+590|Un tratamiento planificado para usted
 591|Diseño digital de sonrisa, preparación mínima y un dentista experimentado en cada paso. Primero se conserva el tejido dental sano.
 592|Reciba un plan de tratamiento hecho para sus dientes
 593|Envíe una foto o una radiografía. El dentista examina su caso personalmente y le explica qué opción dura más — y por qué.
@@ -601,12 +601,12 @@
 601|Recibir mi plan de tratamiento personal
 602|Conozca a su dentista
 603|Tratamientos planificados para usted
-604|Sin paquetes estándar: su plan se hace solo para usted, después de que el dentista haya examinado su caso.
+604|Su plan se hace para usted, después de que el dentista haya examinado su caso.
 605|Aquí todo es real
 606|¿Duele el tratamiento?
 607|El tratamiento se realiza con anestesia local: sentirá presión, pero no dolor. El dentista explica cada paso antes de empezar y puede pedir una pausa en cualquier momento.
 608|¿Mi plan de tratamiento se hará para mí personalmente?
-609|Sí. No vendemos paquetes cerrados: el dentista examina sus fotos o radiografía, conserva primero los dientes sanos y planifica solo lo que realmente necesita.
+609|Sí. El dentista examina sus fotos o radiografía, conserva primero los dientes sanos y planifica solo lo que realmente necesita.
 610|¿Son reales las reseñas y fotos de este sitio?
 611|Sí. Nuestras reseñas están en Google con su fuente, y las fotos muestran nuestra propia clínica, equipo y pacientes (con su consentimiento).
 612|¿Puedo tener una cita privada y discreta?
@@ -616,16 +616,16 @@
 616|Antes y después — nuestros propios pacientes
 617|Cada foto es de un paciente real de nuestra clínica, compartida con su consentimiento. Arrastre para comparar.
 618|Arrastre para comparar antes y después
-619|Una valoración personal, escáner 3D y examen en Estambul, el tratamiento en sí y seguimiento por WhatsApp cuando ya estés en casa. En lugar de sumar extras, invertimos tu presupuesto en tu plan de tratamiento, y también hay opciones más económicas.
+619|Una valoración personal, escáner 3D y examen en Estambul, el tratamiento en sí y seguimiento por WhatsApp cuando ya estés en casa. Tu presupuesto va a tu plan de tratamiento, y también hay opciones más económicas.
 620|¿Por qué un paquete personalizado sale más a cuenta?
-621|Porque pagas tu tratamiento, no extras. Tu presupuesto va al tiempo del dentista, a materiales de calidad y a un resultado duradero, y también hay opciones más económicas. Pregúntanos por WhatsApp.
+621|Porque tu presupuesto va al tiempo del dentista, a materiales de calidad y a un resultado duradero. También hay opciones más económicas — pregúntanos por WhatsApp.
 622|Paquetes de vacaciones dentales en Turquía basados en un diagnóstico real: valoración, tratamiento y seguimiento. Tu presupuesto va a tu tratamiento, no a extras. Recibe tu plan personal por WhatsApp.
-623|La odontología es más que una sonrisa de Hollywood. Tu paquete se basa en un diagnóstico real, y tu presupuesto va a tu tratamiento, no a extras.
+623|Tu paquete se basa en un diagnóstico real, y tu presupuesto va a tu tratamiento.
 624|Paquete de %(treatment)s en Estambul basado en tu diagnóstico: valoración, tratamiento y seguimiento. Tu presupuesto va a tu tratamiento, no a extras. Recibe tu plan personal por WhatsApp.
 625|Nos centramos en tu tratamiento y trabajamos junto a nuestra agencia colaboradora. Las decisiones médicas siempre quedan en manos del dentista.
 626|Planificamos tus citas según tus fechas de viaje.
 627|Tu presupuesto va a tu tratamiento
-628|Sin extras de paquete: invertimos en tu plan de tratamiento, y también hay opciones más económicas.
+628|Tu presupuesto va a tu plan de tratamiento, y también hay opciones más económicas.
 629|Tu presupuesto va a tu tratamiento, no a extras
 630|Tu presupuesto va a lo que importa: tu tratamiento. También hay opciones más económicas; solo pregunta.
 631|Hola, me gustaría hablar con ustedes por una llamada de WhatsApp.
@@ -677,7 +677,7 @@
 677|Quiénes somos — Dra. Devrim y Dt. Ekin Sipahi, Dentistas
 678|Clínica dental familiar en Şişli, Estambul: 35+ años de experiencia, primero el diagnóstico, solo el tratamiento necesario. Conozca a los dentistas que le tratarán.
 679|Valoración Dental por WhatsApp — Responde el Dentista
-680|Envíe una foto o radiografía y reciba un plan personal con presupuesto fijo por escrito — responde el dentista, no un call center. Abierta los 7 días.
+680|Envíe una foto o radiografía y reciba un plan personal con presupuesto fijo por escrito — le responde personalmente el dentista. Abierta los 7 días.
 681|Dentista cerca de %(area)s ★%(rating)s — Clínica Familiar, 7 Días
 682|Dentista cerca de %(area)s: nuestra clínica familiar en Şişli está a %(km)s km, abierta 7 días. 35+ años de experiencia, ★ %(rating)s en Google. Valoración por WhatsApp.
 683|Dentista en %(area)s ★%(rating)s — Clínica Familiar, Abierta 7 Días
@@ -687,13 +687,13 @@
 687|Guías de Turismo Dental 2026 — Turquía y Estambul
 688|Elegir clínica, reseñas, seguridad, viaje, garantía y seguimiento — guías honestas sobre tratamiento dental en Turquía, escritas por dentistas en Estambul.
 689|Viaje Dental a Estambul 2026 — Planificado con su Radiografía
-690|Sin paquetes iguales para todos: su tratamiento en Estambul se planifica con sus fotos o radiografía, con presupuesto fijo por escrito y seguimiento en casa.
+690|Su tratamiento en Estambul se planifica con sus fotos o radiografía, con presupuesto fijo por escrito y seguimiento en casa.
 691|Paquete %(treatment)s Estambul — Según su Radiografía
 692|Paquete de %(treatment)s en Estambul: revisión, tratamiento y seguimiento planificados según su caso y sus fechas de viaje. Presupuesto fijo.
 693|Tratamiento Dental en Estambul desde %(country)s — Guía 2026
 694|¿Viaja desde %(country)s para tratarse los dientes? Tiempo de vuelo, cuántos viajes necesita, qué incluye un paquete justo y cómo funciona el seguimiento en casa.
 695|Precios Dentista Turquía 2026 — Qué Decide Realmente el Coste
-696|Por qué una lista de precios no sirve para todas las bocas, qué incluye un presupuesto justo y cómo obtener un precio fijo por escrito del dentista.
+696|Qué incluye un presupuesto dental, por qué depende de tus propios dientes y cómo obtener un precio fijo por escrito del dentista por WhatsApp.
 697|Precio %(treatment)s Turquía 2026 — Presupuesto Fijo
 698|%(treatment)s en Estambul: qué decide el precio, qué incluye un presupuesto justo y cómo obtener un presupuesto fijo por escrito del dentista.
 699|Tratamientos Dentales Estambul 2026 — Implantes, Carillas, Coronas
@@ -704,13 +704,13 @@
 704|Cómo una endodoncia salva un diente
 705|Tratamiento dental asequible en Estambul —
 706|primero salvamos sus propios dientes.
-707|Salvar un diente suele costar mucho menos que sustituirlo. Materiales con certificado CE, presupuesto fijo por escrito y sin costes ocultos — el precio que le damos es el que paga.
+707|Salvar un diente suele costar mucho menos que sustituirlo. Materiales con certificado CE y presupuesto fijo por escrito: el precio que le damos es el que paga.
 708|primero salvamos sus dientes naturales.
 709|Un diente sano perdido nunca vuelve a crecer. Por eso primero tratamos y reparamos sus propios dientes — endodoncia antes que extracción, empaste antes que corona, composite antes que carillas — y solo recomendamos un implante si un diente de verdad no se puede salvar.
 710|Dientes naturales salvados primero
 711|Primero salvar, sustituir solo si hace falta
-712|Nuestro protocolo ético: intentamos conservar sus dientes naturales. Endodoncia, empastes y composite van antes que implantes, coronas y carillas — sin ventas forzadas ni tratamientos innecesarios.
+712|Nuestro protocolo ético: intentamos conservar sus dientes naturales. Endodoncia, empastes y composite van antes que implantes, coronas y carillas, y recomendamos solo el tratamiento que necesita.
 713|Escuche a nuestros pacientes en Instagram
-714|Color y forma naturales, adaptados a cada rostro. No dientes blanquísimos.
-715|Materiales, seguimiento, qué ocurre si algo sale mal: recibe respuestas honestas directamente del dentista, no de un centro de llamadas.
+714|Color y forma naturales, adaptados a cada rostro.
+715|Materiales, seguimiento, qué ocurre si algo sale mal: el dentista responde personalmente a tus preguntas.
 716|Elegir una clínica, opiniones, seguridad, viaje y seguimiento: guías honestas sobre el tratamiento dental en Turquía, escritas por dentistas de Estambul.

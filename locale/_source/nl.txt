@@ -220,7 +220,7 @@
 220|%(n)s+ patiënten
 221|Tandheelkundig toerisme in Istanbul —
 222|door duizenden vertrouwd.
-223|Vertrouw ons niet blind — bekijk eerst de echte verhalen van onze patiënten. Vraag alles. Geen druk, geen haast.
+223|Bekijk eerst de verhalen van onze patiënten en vraag ons daarna alles wat u wilt.
 224|Bekijk patiëntbeoordelingen
 225|Stel een vraag
 226|Vrijblijvend. Gewoon antwoorden.
@@ -269,12 +269,12 @@
 269|Reis naar Istanbul
 270|We plannen de afspraken rond uw vluchten en helpen met de logistiek.
 271|Behandeling & nazorg
-272|Na uw terugkeer gaat de begeleiding via WhatsApp door — u staat er nooit alleen voor.
+272|Na uw terugkeer gaat de begeleiding via WhatsApp door.
 273|Eerste beoordeling
 274|Wij bellen u
-275|Waar u ook bent, vul het formulier in voor een kort consult. Vrijblijvend, zonder druk.
+275|Waar u ook bent, vul het formulier in voor een kort consult. Vrijblijvend.
 276|Geen enkele verplichting
-277|Vaste prijs — geen verborgen kosten
+277|Vaste prijs op papier
 278|Voor een sneller antwoord kunt u de tandarts direct berichten:
 279|Deze website wordt beheerd door %(name)s. Wij verwerken de persoonsgegevens die u ons stuurt (naam, telefoonnummer, e-mail, bericht en afbeeldingen) uitsluitend om uw aanvraag te beantwoorden en uw behandeling te plannen.
 280|Welke gegevens we verzamelen
@@ -385,16 +385,16 @@
 385|Geverifieerde patiënt
 386|Reactie van de kliniek
 387|Wat kost een tandheelkundige behandeling in Istanbul?
-388|Zeer betaalbaar vergeleken met West-Europa – met dezelfde materialen en technieken. We publiceren geen standaardprijzen: bel ons of stuur foto’s via WhatsApp en u ontvangt vóór de behandeling een schriftelijke vaste prijs.
+388|Behandeling in Istanbul kost meestal minder dan in West-Europa, met dezelfde materialen en technieken. De exacte kosten hangen af van uw tanden: bel ons of stuur foto’s via WhatsApp en u ontvangt vóór de behandeling een schriftelijke vaste prijs.
 389|Ethische tandheelkundige zorg in Istanbul bij een ervaren tandarts. Implantaten, facings, zirkonia kronen – zeer betaalbaar, schriftelijke vaste prijs. Advies via WhatsApp.
 390|Google-reviews
 391|Rustig, pijnloos en stap voor stap uitgelegd
-392|Plaatselijke verdoving, een tandarts die eerst alles uitlegt, en geen beslissing onder druk.
+392|Plaatselijke verdoving, een tandarts die eerst alles uitlegt, en tijd om te beslissen.
 393|Controleer alles voordat u ons vertrouwt
 394|Echte reviews met bron, genoemde materialen en een schriftelijk plan vóór uw reis.
-395|Zeer betaalbaar – en een vaste prijs op papier
-396|Geen verborgen kosten. Bel of stuur een bericht en ontvang uw persoonlijke prijs.
-397|Tijd met uw tandarts, niet met een verkoopteam
+395|Een vaste prijs op papier
+396|Bel of stuur een bericht en ontvang uw persoonlijke prijs schriftelijk.
+397|Tijd met uw tandarts
 398|Eén ervaren tandarts verantwoordelijk voor uw hele behandeling, hoogwaardige materialen, discrete zorg.
 399|Geen oordeel – alleen oplossingen
 400|Hoe uw tanden er ook aan toe zijn, we hebben het eerder gezien. We beginnen met wat te redden is.
@@ -404,28 +404,28 @@
 404|Geef uw reisdata door; wij plannen de afspraken rond uw vluchten.
 405|Plan uw bezoek in één bericht
 406|Stuur uw foto’s en reisdata via WhatsApp – wij antwoorden met uw persoonlijke plan.
-407|Tandheelkunde is meer dan een Hollywood smile
+407|Een gezond, duurzaam resultaat komt eerst
 408|We behouden eerst gezonde tanden en plannen een echte behandeling alleen voor u.
 409|Gidsen tandheelkundig toerisme – Turkije & Istanbul
 410|Eerlijke gidsen over tandheelkundige behandeling in Turkije: een kliniek kiezen, reviews, reizen, garantie en nazorg – van een tandarts in Istanbul.
 411|Gidsen
 412|Gidsen tandheelkundig toerisme: Turkije en Istanbul
-413|Alles wat u nodig heeft om met vertrouwen te beslissen – geschreven door een tandarts, zonder verkooppraat.
+413|Alles wat u nodig heeft om met vertrouwen te beslissen — geschreven door een tandarts.
 414|Gids
 415|Wat is tandheelkundig toerisme?
 416|Tandheelkundig toerisme betekent naar een ander land reizen voor een tandheelkundige behandeling – meestal om ervaren tandartsen, moderne klinieken en aanzienlijk lagere kosten te combineren met een korte reis.
 417|Wat zit er in een pakket voor tandheelkundig toerisme?
 418|Een persoonlijke beoordeling, 3D-scan en onderzoek in Istanbul, de behandeling zelf, coördinatie van transfers en hotel, en nazorg via WhatsApp als u weer thuis bent.
 419|Wat kost een tandartspakket?
-420|We verkopen geen pakketten met vaste prijzen, want geen twee monden zijn hetzelfde. Stuur foto’s of een röntgenfoto via WhatsApp en u ontvangt een persoonlijk behandelplan met een schriftelijke vaste prijs.
+420|Geen twee monden zijn hetzelfde, dus het plan komt eerst. Stuur foto’s of een röntgenfoto via WhatsApp en u ontvangt een persoonlijk behandelplan met een schriftelijke vaste prijs.
 421|Is een all-inclusive Hollywood smile-pakket een goed idee?
-422|Alleen als u het echt nodig heeft. Pakketten die 20 facings verkopen voordat iemand uw tanden heeft onderzocht, verwijderen vaak gezond tandweefsel. Een echt plan begint met een diagnose.
+422|Alleen als u het echt nodig heeft. Hoeveel facings of kronen worden gemaakt, wordt na het onderzoek beslist, zodat gezond tandweefsel behouden blijft. Een plan begint met een diagnose.
 423|Hoe lang duurt een tandartsreis naar Turkije?
 424|De meeste behandelingen duren 3–7 dagen in Istanbul. Implantaten vragen meestal twee korte bezoeken met enkele maanden ertussen; we plannen beide rond uw vluchten.
 425|Tandartsvakantie Istanbul – persoonlijk, geen standaardpakket
 426|Tandartsvakantie in Turkije op basis van een echte diagnose: onderzoek, behandeling, transfers, hotel en nazorg. Geen vaste pakketten – uw persoonlijke plan via WhatsApp.
 427|Tandartspakketten
-428|Tandartspakketten in Istanbul – persoonlijk, geen standaardpakket
+428|Tandartspakketten in Istanbul — voor elke patiënt gepland
 429|Tandheelkunde is meer dan een Hollywood smile. Uw pakket is gebaseerd op een echte diagnose: onderzoek, behandeling, transfers, hotel en nazorg.
 430|%(treatment)s-pakket in Istanbul
 431|%(treatment)s pakket Turkije – persoonlijk plan, geen standaarddeal
@@ -440,23 +440,23 @@
 440|Ongeveer %(hours)s uur, afhankelijk van uw vertrekluchthaven en verbinding.
 441|Hoeveel reizen heb ik nodig vanuit %(country)s?
 442|Wat gebeurt er als ik terug ben in %(country)s?
-443|De opvolging gaat door via WhatsApp en e-mail. Indien nodig overleggen we met een tandarts ter plaatse en begeleiden we u via videobellen – u staat er nooit alleen voor.
+443|De opvolging gaat door via WhatsApp en e-mail. Indien nodig overleggen we met een tandarts ter plaatse en begeleiden we u via videobellen.
 444|Hoe krijg ik een prijs voor mijn tandartspakket?
-445|Stuur uw foto’s of röntgenfoto via WhatsApp. Nadat de tandarts uw situatie heeft bekeken, ontvangt u een persoonlijk plan met een schriftelijke vaste prijs – standaardprijzen publiceren we nooit.
+445|Stuur uw foto’s of röntgenfoto via WhatsApp. Nadat de tandarts uw situatie heeft bekeken, ontvangt u een persoonlijk plan met een schriftelijke vaste prijs.
 446|%(treatment)s in %(city)s – persoonlijk plan
 447|Vergelijk %(treatment)s in %(city)s: betaalbare persoonlijke prijzen, verblijfsduur, ervaring van de tandarts en patiëntreviews. Advies via WhatsApp.
 448|Wat kost een tandheelkundige behandeling in Turkije?
 449|Tandheelkundige behandeling in Turkije is zeer betaalbaar vergeleken met West-Europa. De exacte kosten hangen af van uw tanden, dus u krijgt een persoonlijke vaste prijs nadat de tandarts uw foto’s of röntgenfoto heeft gezien – bel ons of stuur ze via WhatsApp.
 450|Waarom publiceert u geen prijslijst?
-451|Omdat een prijslijst iedereen dezelfde behandeling verkoopt. Twee patiënten die naar ‘implantaten’ vragen, hebben vaak totaal verschillende plannen nodig. We noemen u liever uw echte prijs.
-452|Zijn goedkope tandartsklinieken in Turkije een risico?
-453|Een heel lage prijs betekent vaak goedkopere materialen, geen diagnose of onnodige behandeling. Vraag naar materiaalmerken, de naam van de tandarts en een schriftelijk plan – kwaliteit en betaalbaarheid kunnen samengaan.
+451|Omdat twee patiënten die naar ‘implantaten’ vragen, totaal verschillende plannen nodig kunnen hebben. Nadat de tandarts uw situatie heeft gezien, noemen we u uw eigen prijs schriftelijk.
+452|Hoe kan ik tandartsoffertes uit Turkije vergelijken?
+453|Vraag welke materiaalmerken worden gebruikt, wie de behandelend tandarts is, en vraag om een schriftelijk plan op basis van uw röntgenfoto. Met deze antwoorden kunt u offertes op dezelfde basis vergelijken.
 454|Staat de prijs vast?
-455|Ja. Wat we vóór de behandeling schriftelijk afspreken, betaalt u – geen verborgen kosten.
+455|Ja. Wat we vóór de behandeling schriftelijk afspreken, betaalt u.
 456|Tandarts Turkije prijzen 2026 – betaalbaar, persoonlijke prijs
 457|Wat kosten tanden in Turkije? Zeer betaalbare tandheelkundige behandeling in Istanbul met een schriftelijke vaste prijs. Bel of WhatsApp voor uw persoonlijke prijs.
 458|Tandarts Turkije prijzen: betaalbaar – en persoonlijk
-459|Wat kosten tanden in Turkije? Zeer betaalbaar vergeleken met thuis – maar het eerlijke antwoord is een persoonlijke prijs, geen prijslijst.
+459|Wat kosten tanden in Turkije? Meestal minder dan thuis. Het exacte bedrag komt als persoonlijke schriftelijke offerte, nadat de tandarts uw situatie heeft gezien.
 460|%(treatment)s kosten in Turkije – betaalbaar, met vaste prijs
 461|%(treatment)s prijs Turkije 2026 – persoonlijke prijs
 462|Wat kost %(treatment)s in Turkije? Zeer betaalbaar in Istanbul, met een schriftelijke vaste prijs nadat de tandarts uw situatie heeft gezien. Bel of WhatsApp.
@@ -465,7 +465,7 @@
 465|pakketten/
 466|tandartsvakantie-vanuit/
 467|gids/
-468|Zeer betaalbaar – met een schriftelijke vaste prijs en geen verborgen kosten.
+468|Een persoonlijk plan met een schriftelijke vaste prijs.
 469|Bekijk persoonlijke tandartspakketten
 470|Filter op behandeling, stad en taal – en vergelijk geverifieerde klinieken naast elkaar.
 471|Bel ons
@@ -476,12 +476,12 @@
 476|Ontdek persoonlijke tandartspakketten
 477|Wat een persoonlijk tandartspakket bevat
 478|Eerst de diagnose
-479|Onderzoek, röntgenfoto en 3D-scan door de tandarts – het plan volgt de diagnose, geen prijslijst.
+479|Onderzoek, röntgenfoto en 3D-scan door de tandarts — het plan volgt de diagnose.
 480|Alleen de behandeling die u nodig heeft
-481|We behouden eerst de eigen tanden. Geen onnodige kronen, geen gezond glazuur weggeslepen.
+481|We behouden eerst de eigen tanden en laten gezond glazuur waar mogelijk intact.
 482|Makkelijk reizen
 483|Afspraken rond uw vluchten, hulp met transfers en een hotel bij de kliniek.
-484|Zeer betaalbaar – en wat we schriftelijk afspreken, betaalt u.
+484|Wat we schriftelijk afspreken, betaalt u.
 485|Nazorg thuis
 486|Opvolging via WhatsApp en videobellen als u weer thuis bent.
 487|7 dagen per week open
@@ -500,7 +500,7 @@
 500|Vertrekplaatsen
 501|Patiënten uit %(c)s vliegen meestal vanaf %(list)s naar Istanbul.
 502|Voor patiënten van ver plannen we de behandeling met zo min mogelijk reizen, en we nemen bij het eerste bezoek voldoende tijd.
-503|Veel tandartsvakanties verkopen iedereen dezelfde facings. Wij beginnen met een diagnose, behouden eerst gezonde tanden en adviseren alleen de behandeling die u echt nodig heeft.
+503|Er zijn ook voordeligere opties; vraag het gerust.
 504|Vliegtijd
 505|Open
 506|7 dagen per week
@@ -513,18 +513,18 @@
 513|Nazorg via WhatsApp als u weer thuis bent
 514|Gemiddeld verblijf in Istanbul: %(d)s dagen.
 515|Zo kiest u de beste kliniek voor %(name)s in Istanbul
-516|De beste kliniek voor %(name)s in Istanbul en Turkije is niet die met het goedkoopste aanbod of de meeste reclame – maar die waar een ervaren tandarts u onderzoekt, de alternatieven uitlegt en %(name)s alleen adviseert als u het echt nodig heeft.
+516|Een goede kliniek voor %(name)s in Istanbul en Turkije is er een waar een ervaren tandarts u onderzoekt, de alternatieven uitlegt en %(name)s alleen adviseert als u het echt nodig heeft.
 517|Vraag wie u behandelt en naar de kwalificaties van de tandarts
 518|Vraag naar merk en herkomst van elk materiaal
 519|Lees reviews op Google en Trustpilot – en hoe de kliniek reageert
-520|Accepteer nooit een plan voordat iemand uw tanden heeft onderzocht
+520|Vraag om een onderzoek voordat u met een plan akkoord gaat
 521|Alles over %(name)s
 522|%(name)s kosten in Turkije
 523|Reist u vanuit
 524|%(n)s Google-review‖%(n)s Google-reviews
 525|lees ze op Google
 526|Stuur een foto voor een beoordeling
-527|Vrijblijvend · antwoord van de tandarts, geen callcenter · 7 dagen per week open
+527|Vrijblijvend · de tandarts antwoordt persoonlijk · 7 dagen per week open
 528|Echte foto uit onze kliniek in Şişli, Istanbul
 529|Meer over ons
 530|Transparant uit principe – controleer ons zelf
@@ -534,7 +534,7 @@
 534|Na de behandeling
 535|In onze kliniek
 536|Wat kost het?
-537|Onze prijzen zijn zeer betaalbaar – maar we publiceren nooit standaardprijzen, want geen twee monden zijn hetzelfde. Nadat de tandarts uw foto’s of röntgenfoto heeft gezien, ontvangt u een schriftelijke vaste prijs. Wat we afspreken, betaalt u.
+537|Geen twee monden zijn hetzelfde, dus de prijs volgt het behandelplan. Nadat de tandarts uw foto’s of röntgenfoto heeft gezien, ontvangt u een schriftelijke vaste prijs. Wat we afspreken, betaalt u.
 538|Vraag mijn prijs via WhatsApp
 539|Wie u behandelt
 540|Afgestudeerd aan de Faculteit Tandheelkunde van de Universiteit Ankara
@@ -547,7 +547,7 @@
 547|met een schriftelijke vaste prijs, vrijblijvend.
 548|Kom naar Istanbul
 549|we plannen de afspraken rond uw vluchten.
-550|Gezond glazuur groeit nooit terug. Voordat iemand uw tanden wegslijpt voor een standaardglimlach, vraag een second opinion aan een tandarts die eerst tanden behoudt.
+550|Gezond glazuur groeit niet terug, dus we plannen zo dat het behouden blijft. Heeft u al een behandelplan, dan kunt u het ons sturen voor een second opinion.
 551|Wat onze patiënten zeggen
 552|Meer gidsen
 553|Wat de prijs van uw behandeling bepaalt
@@ -557,7 +557,7 @@
 557|Implantaatsysteem, zirkonia of E.max – we noemen elk merk in uw plan.
 558|Aantal bezoeken
 559|Sommige behandelingen vragen één reis, implantaten meestal twee.
-560|Het goedkoopste aanbod is vaak het duurste: onnodige kronen, weggeslepen gezonde tanden en reparaties thuis. Kwaliteit en betaalbaarheid kunnen samengaan.
+560|We plannen alleen de behandeling die u nodig heeft en noemen de materialen schriftelijk. Kwaliteit en betaalbaarheid kunnen samengaan.
 561|Vraag naar de kosten van een specifieke behandeling
 562|%(name)s kosten
 563|Wat de prijs van %(name)s bepaalt
@@ -570,7 +570,7 @@
 570|Behandeling persoonlijk door de tandarts
 571|Schriftelijke garantie-informatie
 572|Nazorg via WhatsApp
-573|Tandheelkunde is meer dan een Hollywood smile. We adviseren alleen wat u echt nodig heeft – dat is ook het meest betaalbare plan.
+573|We adviseren alleen wat u echt nodig heeft — dat is ook het meest betaalbare plan.
 574|Slecht
 575|Matig
 576|Goed
@@ -587,7 +587,7 @@
 587|Voor reisplanning, transfers en accommodatie werken we samen met ons partnerbureau. Medische beslissingen blijven altijd bij de tandarts.
 588|Tandheelkundig toerisme met Sterr Agency
 589|Ik wil graag een persoonlijk behandelplan.
-590|Een behandeling voor u gepland — geen sjabloon
+590|Een behandeling voor u gepland
 591|Digitaal smile design, minimale preparatie en één ervaren tandarts voor elke stap. Gezond tandweefsel wordt eerst behouden.
 592|Ontvang een behandelplan voor uw tanden
 593|Stuur een foto of röntgenfoto. De tandarts bekijkt uw situatie persoonlijk en legt uit welke optie het langst meegaat — en waarom.
@@ -601,12 +601,12 @@
 601|Mijn persoonlijke behandelplan ontvangen
 602|Maak kennis met uw tandarts
 603|Behandelingen rond u gepland
-604|Geen standaardpakketten: uw plan wordt alleen voor u gemaakt, nadat de tandarts uw situatie heeft bekeken.
+604|Uw plan wordt voor u gemaakt, nadat de tandarts uw situatie heeft bekeken.
 605|Alles hier is echt
 606|Doet de behandeling pijn?
 607|De behandeling gebeurt onder plaatselijke verdoving: u voelt druk, maar geen pijn. De tandarts legt elke stap vooraf uit en u kunt altijd om een pauze vragen.
 608|Wordt mijn behandelplan persoonlijk voor mij gemaakt?
-609|Ja. We verkopen geen standaardpakketten: de tandarts bekijkt uw foto's of röntgenfoto, behoudt eerst gezonde tanden en plant alleen wat u echt nodig heeft.
+609|Ja. De tandarts bekijkt uw foto's of röntgenfoto, behoudt eerst gezonde tanden en plant alleen wat u echt nodig heeft.
 610|Zijn de reviews en foto's op deze site echt?
 611|Ja. Onze reviews staan met bron op Google, en de foto's tonen onze eigen kliniek, ons team en onze patiënten (met hun toestemming).
 612|Kan ik een privé, discrete afspraak krijgen?
@@ -616,16 +616,16 @@
 616|Voor & na — onze eigen patiënten
 617|Elke foto toont een echte patiënt van onze kliniek, gedeeld met toestemming. Sleep om te vergelijken.
 618|Sleep om voor en na te vergelijken
-619|Een persoonlijke beoordeling, 3D-scan en onderzoek in Istanbul, de behandeling zelf en nazorg via WhatsApp als u weer thuis bent. In plaats van extra's te bundelen, steken we uw budget in uw behandelplan — en er zijn ook voordeligere opties.
+619|Een persoonlijke beoordeling, 3D-scan en onderzoek in Istanbul, de behandeling zelf en nazorg via WhatsApp als u weer thuis bent. Uw budget gaat naar uw behandelplan — en er zijn ook voordeligere opties.
 620|Waarom is een persoonlijk pakket voordeliger?
-621|Omdat u betaalt voor uw behandeling, niet voor extra's. Uw budget gaat naar de tijd van de tandarts, kwaliteitsmaterialen en een resultaat dat lang meegaat — en er zijn ook voordeligere opties. Vraag het ons via WhatsApp.
+621|Omdat uw budget naar de tijd van de tandarts, kwaliteitsmaterialen en een resultaat dat lang meegaat gaat. Er zijn ook voordeligere opties — vraag het ons via WhatsApp.
 622|Tandartsvakantie-pakketten in Turkije op basis van een echte diagnose: beoordeling, behandeling en nazorg. Uw budget gaat naar uw behandeling, niet naar extra's. Vraag uw persoonlijke plan aan via WhatsApp.
-623|Tandheelkunde is meer dan een Hollywood-glimlach. Uw pakket is gebaseerd op een echte diagnose — en uw budget gaat naar uw behandeling, niet naar extra's.
+623|Uw pakket is gebaseerd op een echte diagnose, en uw budget gaat naar uw behandeling.
 624|%(treatment)s-pakket in Istanbul op basis van uw diagnose: beoordeling, behandeling en nazorg. Uw budget gaat naar uw behandeling, niet naar extra's. Vraag uw persoonlijke plan aan via WhatsApp.
 625|Wij richten ons op uw behandeling en werken samen met ons partnerbureau. Medische beslissingen blijven altijd bij de tandarts.
 626|We plannen uw afspraken rond uw reisdata.
 627|Uw budget gaat naar uw behandeling
-628|Geen pakket-extra's — in plaats daarvan investeren we in uw behandelplan, en er zijn ook voordeligere opties.
+628|Uw budget gaat naar uw behandelplan, en er zijn ook voordeligere opties.
 629|Uw budget gaat naar uw behandeling, niet naar extra's
 630|Uw budget gaat naar wat telt — uw behandeling. Er zijn ook voordeligere opties; vraag het gerust.
 631|Hallo, ik wil u graag spreken via een WhatsApp-gesprek.
@@ -677,7 +677,7 @@
 677|Over ons — Dr. Devrim & Dt. Ekin Sipahi, Familietandartsen
 678|Tandheelkundige familiepraktijk in Şişli, Istanbul: 35+ jaar ervaring, eerst de diagnose, alleen de behandeling die u nodig hebt. Maak kennis met uw tandartsen.
 679|Tandartsbeoordeling via WhatsApp — Antwoord van de Tandarts
-680|Stuur een foto of röntgenfoto en ontvang een persoonlijk plan met een vaste schriftelijke offerte — antwoord van de tandarts, geen callcenter. 7 dagen open.
+680|Stuur een foto of röntgenfoto en ontvang een persoonlijk plan met een vaste schriftelijke offerte — de tandarts antwoordt persoonlijk. 7 dagen open.
 681|Tandarts bij %(area)s ★%(rating)s — Familiepraktijk, 7 Dagen Open
 682|Tandarts bij %(area)s: onze familiepraktijk in Şişli ligt op %(km)s km, 7 dagen open. 35+ jaar ervaring, ★ %(rating)s op Google. Beoordeling via WhatsApp.
 683|Tandarts in %(area)s ★%(rating)s — Familiepraktijk, 7 Dagen Open
@@ -687,13 +687,13 @@
 687|Gidsen Tandheelkundig Toerisme 2026 — Turkije & Istanbul
 688|Een kliniek kiezen, reviews, veiligheid, reis, garantie en nazorg — eerlijke gidsen over tandheelkundige behandeling in Turkije, geschreven door tandartsen in Istanbul.
 689|Tandartsvakantie Istanbul 2026 — Gepland op Uw Röntgenfoto
-690|Geen standaardpakket: uw tandheelkundig pakket in Istanbul wordt gepland op basis van foto's of röntgenfoto, met vaste schriftelijke offerte en nazorg thuis.
+690|Uw tandheelkundig pakket in Istanbul wordt gepland op basis van foto's of röntgenfoto, met vaste schriftelijke offerte en nazorg thuis.
 691|%(treatment)s Pakket Istanbul — Gepland op Uw Röntgenfoto
 692|%(treatment)s-pakket in Istanbul: onderzoek, behandeling en nazorg gepland rond uw situatie en reisdata. Vaste offerte.
 693|Vanuit %(country)s naar Istanbul voor de Tandarts — Gids 2026
 694|Vanuit %(country)s naar Istanbul voor tandheelkundige zorg? Vluchttijd, hoeveel reizen nodig zijn, wat een eerlijk pakket bevat en hoe nazorg thuis werkt.
 695|Tandarts Prijzen Turkije 2026 — Wat de Kosten Echt Bepaalt
-696|Waarom één prijslijst niet voor elke mond past, wat een eerlijke offerte bevat en hoe u via WhatsApp een vaste schriftelijke prijs van de tandarts krijgt.
+696|Wat een tandartsofferte bevat, waarom die afhangt van uw eigen tanden en hoe u via WhatsApp een vaste schriftelijke prijs van de tandarts krijgt.
 697|%(treatment)s Kosten Turkije 2026 — Vaste Offerte
 698|%(treatment)s in Istanbul: wat de kosten bepaalt, wat een eerlijke offerte bevat en hoe u een vaste schriftelijke offerte van de tandarts krijgt.
 699|Tandheelkundige Behandelingen Istanbul 2026 — Implantaten, Facings
@@ -704,13 +704,13 @@
 704|Hoe een wortelkanaalbehandeling een tand redt
 705|Betaalbare tandheelkundige behandeling in Istanbul —
 706|uw eigen tanden eerst gered.
-707|Een tand redden kost meestal veel minder dan hem vervangen. CE-gecertificeerde materialen, een vaste schriftelijke offerte en geen verborgen kosten — de prijs die wij noemen is de prijs die u betaalt.
+707|Een tand redden kost meestal veel minder dan hem vervangen. CE-gecertificeerde materialen en een vaste schriftelijke offerte: de prijs die wij noemen is de prijs die u betaalt.
 708|wij redden eerst uw natuurlijke tanden.
 709|Een gezonde tand groeit nooit terug. Daarom behandelen en herstellen we eerst uw eigen tanden — wortelkanaal vóór trekken, vulling vóór kroon, composiet vóór facings — en adviseren we een implantaat alleen als een tand echt niet te redden is.
 710|Natuurlijke tanden eerst gered
 711|Eerst redden, alleen vervangen als het moet
-712|Ons ethisch protocol: we proberen uw natuurlijke tanden te behouden. Wortelkanaalbehandeling, vullingen en composiet komen vóór implantaten, kronen en facings — geen upselling, geen onnodige ingrepen.
+712|Ons ethisch protocol: we proberen uw natuurlijke tanden te behouden. Wortelkanaalbehandeling, vullingen en composiet komen vóór implantaten, kronen en facings, en we adviseren alleen de behandeling die u nodig heeft.
 713|Hoor onze patiënten op Instagram
-714|Natuurlijke kleur en vorm, passend bij elk gezicht. Geen spierwitte tanden.
-715|Materialen, nazorg, wat er gebeurt als er iets misgaat: u krijgt eerlijke antwoorden rechtstreeks van de tandarts, niet van een callcenter.
+714|Natuurlijke kleur en vorm, passend bij elk gezicht.
+715|Materialen, nazorg, wat er gebeurt als er iets misgaat: de tandarts beantwoordt uw vragen persoonlijk.
 716|Een kliniek kiezen, beoordelingen, veiligheid, reizen en nazorg: eerlijke gidsen over tandheelkundige behandeling in Turkije, geschreven door tandartsen in Istanbul.

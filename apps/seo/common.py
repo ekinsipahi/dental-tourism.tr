@@ -96,14 +96,14 @@ def persona_hook(persona):
     p = (persona or {}).get("persona", "")
     hooks = {
         "fear": (_("Calm, pain-free and explained step by step"),
-                 _("Local anaesthesia, a dentist who explains everything first, and no decision under pressure.")),
+                 _("Local anaesthesia, a dentist who explains everything first, and time to decide.")),
         "skeptic": (_("Check everything before you trust us"),
                     _("Real reviews with their source, named materials and a written plan before you travel.")),
-        "price": (_("Very affordable — and a fixed price in writing"),
-                  _("No hidden costs. Call or message us and receive your personal quote.")),
-        "premium": (_("Time with your dentist, not with a sales team"),
+        "price": (_("A fixed price in writing"),
+                  _("Call or message us and receive your personal quote in writing.")),
+        "premium": (_("Time with your dentist"),
                     _("One experienced dentist responsible for your whole treatment, premium materials, discreet care.")),
-        "quality": (_("A treatment planned for you — not a template"),
+        "quality": (_("A treatment planned for you"),
                     _("Digital smile design, minimal preparation and one experienced dentist for every step. Healthy tooth tissue is saved first.")),
         "shame": (_("No judgement — only solutions"),
                   _("Whatever the state of your teeth, we have seen it before. We start with what can be saved.")),
@@ -114,7 +114,7 @@ def persona_hook(persona):
         "ready": (_("Plan your visit in one message"),
                   _("Send your photos and travel dates on WhatsApp — we reply with your personal plan.")),
     }
-    return hooks.get(p, (_("Dental work is more than a Hollywood smile"),
+    return hooks.get(p, (_("A healthy, lasting result comes first"),
                          _("We save healthy teeth first and plan a real treatment made only for you.")))
 
 

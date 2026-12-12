@@ -16,8 +16,8 @@
     {% if cities %}<h2>{% trans "Departure cities" %}</h2>
     <p>{% blocktrans with list=cities|join:", " c=country %}Patients from {{ c }} usually fly from {{ list }} to Istanbul.{% endblocktrans %}</p>{% endif %}
     {% if info.long_haul %}<p>{% trans "For long-haul patients we plan treatment so that the number of trips stays as small as possible, and we take enough time on the first visit." %}</p>{% endif %}
-    <h2>{% trans "Dental work is more than a Hollywood smile" %}</h2>
-    <p>{% trans "Many dental holiday packages sell the same set of veneers to everyone. We start with a diagnosis, save healthy teeth first, and recommend only the treatment you really need." %}</p>
+    <h2>{% trans "A healthy, lasting result comes first" %}</h2>
+    <p>{% trans "We start with a diagnosis, save healthy teeth first, and recommend only the treatment you really need." %}</p>
     {% include "pseo/_price_note.html" %}
   </article>
   <aside class="sticky-side">

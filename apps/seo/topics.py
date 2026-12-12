@@ -102,10 +102,10 @@ Turkey — and Istanbul in particular — offers all three, which is why it is o
                   "tr": "turkiye-dis-klinigi"},
         "en": {
             "h1": "Dental care in Turkey — a dental clinic chosen for quality",
-            "lead": "Dental tourism in Turkey is more than a cheap smile. At our dental clinic in Istanbul you get an "
-                    "experienced dentist, a real diagnosis and a treatment plan made only for you.",
+            "lead": "At our dental clinic in Istanbul you get an experienced dentist, a real diagnosis and a "
+                    "treatment plan made only for you.",
             "meta_title": "Dental Care in Turkey 2026 — Dentist-Led Clinic, ★{rating}",
-            "meta_description": "Dental treatment in Turkey without the sales team: examination by the dentist, a written plan and fixed quote, open 7 days in Istanbul. WhatsApp assessment.",
+            "meta_description": "Dental treatment in Turkey: examination by the dentist, a written plan and fixed quote, open 7 days in Istanbul. WhatsApp assessment.",
             "body": """## Why patients choose a dental clinic in Turkey
 
 Turkey combines experienced dentists, modern clinics and very affordable treatment. Many of our patients come from the UK, Germany and the Netherlands and fly home after about a week.
@@ -159,13 +159,13 @@ Standard travel insurance usually does not cover planned dental treatment; ask y
                   "tr": "istanbul-en-iyi-dis-klinigi"},
         "en": {
             "h1": "Best dental clinic in Istanbul? Reviews, questions to ask and our approach",
-            "lead": "Searching for the best dental clinic in Istanbul, Turkey? Read the reviews — and ask the questions "
-                    "that separate a good dentist from a sales team.",
+            "lead": "Searching for the best dental clinic in Istanbul, Turkey? Read the reviews, and ask the "
+                    "questions that help you choose a dentist.",
             "meta_title": "Best Dental Clinic in Istanbul 2026 — Reviews & Red Flags",
             "meta_description": "How to choose the best dental clinic in Istanbul: questions to ask, red flags to avoid and real Google reviews (★ {rating}) — from a family clinic in Şişli.",
             "body": """## What "best" should mean
 
-The best dentist clinic in Istanbul is not the one with the biggest advertising budget. It is the one where an experienced dentist examines you, explains your options and keeps healthy teeth healthy.
+The best dentist clinic in Istanbul for you is one where an experienced dentist examines you, explains your options and keeps healthy teeth healthy.
 
 ## Questions to ask any clinic in Istanbul
 
@@ -299,7 +299,7 @@ The nearest metro station is Şişli-Mecidiyeköy (M2 and M7), about 900 metres 
 
 Istanbul has direct flights to more destinations than almost any other city. Patients combine treatment with a few days in the city — appointments are planned around your flights.
 
-## A dentist, not a factory
+## Treated by the dentist personally
 
 We are a dentist-led clinic: Dr. Devrim examines and treats you personally. Prices are very affordable and always fixed in writing before treatment — ask by phone or on WhatsApp.""",
             "faq": [
@@ -623,8 +623,8 @@ We accept cash or bank transfer. We do not accept credit cards. You receive an i
                   "ro": "inainte-si-dupa-dinti", "bg": "predi-i-sled-zabi", "az": "evvel-ve-sonra-disler", "tr": "once-sonra-gulus-galerisi"},
         "en": {
             "h1": "Before and after — smile gallery and teeth shade guide",
-            "lead": "Real results from our clinic, published with patient consent — and how we choose a natural tooth shade "
-                    "instead of a one-size-fits-all bright white.",
+            "lead": "Real results from our clinic, published with patient consent — and how we choose a natural tooth"
+                    " shade for each patient.",
             "meta_title": "Before & After Teeth — Real Patients in Istanbul (Gallery)",
             "meta_description": "Real before-and-after results from our clinic in Şişli, shared with patient consent — plus how to choose a natural tooth shade with the VITA guide.",
             "body": """## Teeth shades: choosing a natural colour
@@ -985,7 +985,7 @@ Shade and shape are matched to your face: natural, not bright white. Sanem's tee
 
 ### 3. Dentist-led care
 
-You are examined and treated by the dentist personally, and your questions are answered by the dentist, not a call centre.
+You are examined and treated by the dentist personally, and your questions are answered by the dentist.
 
 ### 4. Treatment based on clinical need
 

@@ -316,16 +316,12 @@ msgid "per smile"
 msgstr "per leende"
 
 #: apps/core/templatetags/site_tags.py:165 apps/seo/common.py:99
-msgid "A treatment planned for you — not a template"
-msgstr "En behandling planerad för dig — ingen mall"
+msgid "A treatment planned for you"
+msgstr "En behandling planerad för dig"
 
 #: apps/core/templatetags/site_tags.py:166
-msgid ""
-"No one-size-fits-all packages: your plan is made only for you, after the "
-"dentist has examined your case."
-msgstr ""
-"Inga standardpaket: din plan görs bara för dig, efter att tandläkaren har "
-"granskat ditt fall."
+msgid "Your plan is made for you, after the dentist has examined your case."
+msgstr "Din plan görs för dig, efter att tandläkaren har granskat ditt fall."
 
 #: apps/core/templatetags/site_tags.py:167
 #: templates/home/sections/hero.html:140
@@ -392,14 +388,15 @@ msgstr "Vad kostar tandvård i Istanbul?"
 
 #: apps/core/templatetags/site_tags.py:200 apps/core/views.py:26
 msgid ""
-"Very affordable compared with Western Europe — with the same materials and "
-"techniques. We do not publish one-size-fits-all prices: call us or send "
-"photos on WhatsApp and you receive a fixed written quote before treatment "
-"starts."
+"Treatment in Istanbul usually costs less than in Western Europe, with the "
+"same materials and techniques. The exact cost depends on your teeth: call us"
+" or send photos on WhatsApp and you receive a fixed written quote before "
+"treatment starts."
 msgstr ""
-"Mycket prisvärt jämfört med Västeuropa – med samma material och tekniker. Vi"
-" publicerar inga standardpriser: ring oss eller skicka bilder på WhatsApp så"
-" får du ett skriftligt fast pris innan behandlingen börjar."
+"Behandling i Istanbul kostar oftast mindre än i Västeuropa, med samma "
+"material och tekniker. Den exakta kostnaden beror på dina tänder: ring oss "
+"eller skicka bilder på WhatsApp så får du ett skriftligt fast pris innan "
+"behandlingen börjar."
 
 #: apps/core/templatetags/site_tags.py:203
 msgid "Does the treatment hurt?"
@@ -420,12 +417,11 @@ msgstr "Görs min behandlingsplan personligen för mig?"
 
 #: apps/core/templatetags/site_tags.py:207
 msgid ""
-"Yes. We do not sell ready-made packages: the dentist examines your photos or"
-" X-ray, saves healthy teeth first and plans only what you actually need."
+"Yes. The dentist examines your photos or X-ray, saves healthy teeth first "
+"and plans only what you actually need."
 msgstr ""
-"Ja. Vi säljer inga färdiga paket: tandläkaren granskar dina foton eller din "
-"röntgenbild, bevarar friska tänder först och planerar bara det du verkligen "
-"behöver."
+"Ja. Tandläkaren granskar dina foton eller din röntgenbild, bevarar friska "
+"tänder först och planerar bara det du verkligen behöver."
 
 #: apps/core/templatetags/site_tags.py:209
 msgid "Are the reviews and photos on this site real?"
@@ -560,12 +556,11 @@ msgstr "Tandbedömning via WhatsApp — Tandläkaren Svarar"
 
 #: apps/core/views.py:179
 msgid ""
-"Send a photo or X-ray and receive a personal plan with a fixed written quote"
-" — answered by the dentist, not a call centre. Open 7 days a week."
+"Send a photo or X-ray and receive a personal plan with a fixed written "
+"quote, answered by the dentist personally. Open 7 days a week."
 msgstr ""
 "Skicka ett foto eller en röntgenbild och få en personlig plan med fast "
-"skriftlig offert — tandläkaren svarar, inte ett callcenter. Öppet 7 dagar i "
-"veckan."
+"skriftlig offert — tandläkaren svarar personligen. Öppet 7 dagar i veckan."
 
 #: apps/core/views.py:191
 msgid "Thank you — we will contact you shortly"
@@ -644,12 +639,10 @@ msgstr "Vad kostar behandlingen?"
 #: apps/seo/area_views.py:72 apps/seo/package_views.py:198
 msgid ""
 "Send your photos or X-ray on WhatsApp. After the dentist has reviewed your "
-"case you receive a personal plan with a fixed written quote — we never "
-"publish one-size-fits-all prices."
+"case you receive a personal plan with a fixed written quote."
 msgstr ""
 "Skicka bilder eller röntgen på WhatsApp. När tandläkaren har gått igenom "
-"ditt fall får du en personlig plan med skriftligt fast pris – vi publicerar "
-"aldrig standardpriser."
+"ditt fall får du en personlig plan med skriftligt fast pris."
 
 #: apps/seo/area_views.py:89
 #, python-format
@@ -772,28 +765,27 @@ msgstr "Lugnt, smärtfritt och förklarat steg för steg"
 
 #: apps/seo/common.py:92
 msgid ""
-"Local anaesthesia, a dentist who explains everything first, and no decision "
-"under pressure."
+"Local anaesthesia, a dentist who explains everything first, and time to "
+"decide."
 msgstr ""
-"Lokalbedövning, en tandläkare som förklarar allt först och inga beslut under"
-" press."
+"Lokalbedövning, en tandläkare som förklarar allt först och tid att bestämma "
+"dig."
 
 #: apps/seo/common.py:93
 msgid "Check everything before you trust us"
 msgstr "Kontrollera allt innan du litar på oss"
 
 #: apps/seo/common.py:95
-msgid "Very affordable — and a fixed price in writing"
-msgstr "Mycket prisvärt – och ett fast pris skriftligt"
+msgid "A fixed price in writing"
+msgstr "Ett fast pris skriftligt"
 
 #: apps/seo/common.py:96
-msgid "No hidden costs. Call or message us and receive your personal quote."
-msgstr ""
-"Inga dolda kostnader. Ring eller skriv till oss och få ditt personliga pris."
+msgid "Call or message us and receive your personal quote in writing."
+msgstr "Ring eller skriv till oss och få ditt personliga pris skriftligt."
 
 #: apps/seo/common.py:97
-msgid "Time with your dentist, not with a sales team"
-msgstr "Tid med din tandläkare, inte med ett säljteam"
+msgid "Time with your dentist"
+msgstr "Tid med din tandläkare"
 
 #: apps/seo/common.py:98
 msgid ""
@@ -853,8 +845,8 @@ msgstr ""
 
 #: apps/seo/common.py:110 templates/components/footer.html:6
 #: templates/packages/origin.html:19
-msgid "Dental work is more than a Hollywood smile"
-msgstr "Tandvård är mer än ett Hollywood-leende"
+msgid "A healthy, lasting result comes first"
+msgstr "Ett friskt och hållbart resultat kommer först"
 
 #: apps/seo/common.py:111
 msgid ""
@@ -886,12 +878,9 @@ msgid "Dental tourism guides: Turkey and Istanbul"
 msgstr "Guider om tandturism: Turkiet och Istanbul"
 
 #: apps/seo/guide_views.py:45
-msgid ""
-"Everything you need to decide with confidence — written by a dentist, "
-"without sales talk."
+msgid "Everything you need to decide with confidence — written by a dentist."
 msgstr ""
-"Allt du behöver för att bestämma dig tryggt – skrivet av en tandläkare, utan"
-" säljsnack."
+"Allt du behöver för att bestämma dig tryggt — skrivet av en tandläkare."
 
 #: apps/seo/guide_views.py:108
 msgid "Guide"
@@ -918,14 +907,12 @@ msgstr "Vad ingår i ett tandturismpaket?"
 #: apps/seo/package_views.py:26
 msgid ""
 "A personal assessment, 3D scan and examination in Istanbul, the treatment "
-"itself and aftercare via WhatsApp when you are back home. Instead of "
-"bundling extras, we put your budget into your treatment plan — and more "
-"affordable options are available too."
+"itself and aftercare via WhatsApp when you are back home. Your budget goes "
+"into your treatment plan, and more affordable options are available too."
 msgstr ""
 "En personlig bedömning, 3D-skanning och undersökning i Istanbul, själva "
-"behandlingen och eftervård via WhatsApp när du är hemma igen. I stället för "
-"att lägga till extras satsar vi din budget på din behandlingsplan — och det "
-"finns även mer prisvärda alternativ."
+"behandlingen och eftervård via WhatsApp när du är hemma igen. Din budget går"
+" till din behandlingsplan — och det finns även mer prisvärda alternativ."
 
 #: apps/seo/package_views.py:29
 msgid "Why is a personalised package better value?"
@@ -933,13 +920,13 @@ msgstr "Varför är ett personligt paket mer prisvärt?"
 
 #: apps/seo/package_views.py:30
 msgid ""
-"Because you pay for your treatment, not for extras. Your budget goes into "
-"the dentist's time, quality materials and a result that lasts — and more "
-"affordable options are available too. Ask us on WhatsApp."
+"Because your budget goes into the dentist's time, quality materials and a "
+"result that lasts. More affordable options are available too — ask us on "
+"WhatsApp."
 msgstr ""
-"För att du betalar för din behandling, inte för extras. Din budget går till "
-"tandläkarens tid, kvalitetsmaterial och ett hållbart resultat — och det "
-"finns även mer prisvärda alternativ. Fråga oss på WhatsApp."
+"För att din budget går till tandläkarens tid, kvalitetsmaterial och ett "
+"hållbart resultat. Det finns även mer prisvärda alternativ — fråga oss på "
+"WhatsApp."
 
 #: apps/seo/package_views.py:33
 msgid "How much does a dental package cost?"
@@ -947,13 +934,13 @@ msgstr "Vad kostar ett tandpaket?"
 
 #: apps/seo/package_views.py:34
 msgid ""
-"We do not sell fixed-price packages, because no two mouths are the same. "
-"Send photos or an X-ray on WhatsApp and you receive a personal treatment "
-"plan with a fixed written quote."
+"No two mouths are the same, so the plan comes first. Send photos or an X-ray"
+" on WhatsApp and you receive a personal treatment plan with a fixed written "
+"quote."
 msgstr ""
-"Vi säljer inga paket till fast pris, eftersom ingen mun är den andra lik. "
-"Skicka bilder eller röntgen på WhatsApp så får du en personlig "
-"behandlingsplan med skriftligt fast pris."
+"Ingen mun är den andra lik, så planen kommer först. Skicka bilder eller "
+"röntgen på WhatsApp så får du en personlig behandlingsplan med skriftligt "
+"fast pris."
 
 #: apps/seo/package_views.py:36
 msgid "Is an all-inclusive Hollywood smile package a good idea?"
@@ -961,13 +948,13 @@ msgstr "Är ett all inclusive-paket med Hollywood-leende en bra idé?"
 
 #: apps/seo/package_views.py:37
 msgid ""
-"Only if you actually need it. Packages that sell 20 veneers before anyone "
-"has examined your teeth often remove healthy tooth structure. A real plan "
+"Only if you actually need it. How many veneers or crowns are made is decided"
+" after the examination, so that healthy tooth structure is kept. A plan "
 "starts with a diagnosis."
 msgstr ""
-"Bara om du verkligen behöver det. Paket som säljer 20 skalfasader innan "
-"någon har undersökt dina tänder tar ofta bort frisk tandsubstans. En riktig "
-"plan börjar med en diagnos."
+"Bara om du verkligen behöver det. Hur många skalfasader eller kronor som "
+"görs avgörs efter undersökningen, så att frisk tandsubstans bevaras. En plan"
+" börjar med en diagnos."
 
 #: apps/seo/package_views.py:39
 msgid "How long does a dental trip to Turkey take?"
@@ -987,11 +974,11 @@ msgstr "Tandvårdsresa Istanbul 2026 — Planerad efter Din Röntgen"
 
 #: apps/seo/package_views.py:68
 msgid ""
-"No one-size-fits-all deal: your dental package in Istanbul is planned from "
-"your photos or X-ray, with a fixed written quote and aftercare at home."
+"Your dental package in Istanbul is planned from your photos or X-ray, with a"
+" fixed written quote and aftercare at home."
 msgstr ""
-"Inget standardpaket: din tandvård i Istanbul planeras efter dina foton eller"
-" röntgen, med fast skriftlig offert och eftervård hemma."
+"Din tandvård i Istanbul planeras efter dina foton eller röntgen, med fast "
+"skriftlig offert och eftervård hemma."
 
 #: apps/seo/package_views.py:72 apps/seo/package_views.py:84
 #: apps/seo/package_views.py:120 apps/seo/package_views.py:128
@@ -1002,17 +989,16 @@ msgid "Dental packages"
 msgstr "Tandresor"
 
 #: apps/seo/package_views.py:81
-msgid ""
-"Dental tourism packages in Istanbul — personalised, not one-size-fits-all"
-msgstr "Tandresor till Istanbul – personliga, inte standardpaket"
+msgid "Dental tourism packages in Istanbul — planned for each patient"
+msgstr "Tandresor till Istanbul — planerade för varje patient"
 
 #: apps/seo/package_views.py:82
 msgid ""
-"Dental work is more than a Hollywood smile. Your package is built around a "
-"real diagnosis — and your budget goes into your treatment, not into extras."
+"Your package is built around a real diagnosis, and your budget goes into "
+"your treatment."
 msgstr ""
-"Tandvård är mer än ett Hollywoodleende. Ditt paket bygger på en riktig "
-"diagnos — och din budget går till din behandling, inte till extras."
+"Ditt paket bygger på en riktig diagnos, och din budget går till din "
+"behandling."
 
 #: apps/seo/package_views.py:108
 #, python-format
@@ -1108,11 +1094,10 @@ msgstr "Vad händer när jag är tillbaka i %(country)s?"
 #: apps/seo/package_views.py:195
 msgid ""
 "Follow-up continues on WhatsApp and email. If needed we coordinate with a "
-"local dentist and guide you by video call — you are never left alone."
+"local dentist and guide you by video call."
 msgstr ""
 "Uppföljningen fortsätter på WhatsApp och e-post. Vid behov samordnar vi med "
-"en lokal tandläkare och vägleder dig via videosamtal – du lämnas aldrig "
-"ensam."
+"en lokal tandläkare och vägleder dig via videosamtal."
 
 #: apps/seo/package_views.py:197
 msgid "How do I get a price for my dental package?"
@@ -1169,39 +1154,36 @@ msgstr "Varför publicerar ni ingen prislista?"
 
 #: apps/seo/views.py:92
 msgid ""
-"Because a price list sells the same treatment to everyone. Two patients "
-"asking for 'implants' may need completely different plans. We prefer to tell"
-" you your real price."
+"Because two patients asking for 'implants' may need completely different "
+"plans. After the dentist has seen your case, we tell you your own price in "
+"writing."
 msgstr ""
-"Eftersom en prislista säljer samma behandling till alla. Två patienter som "
-"frågar efter ”implantat” kan behöva helt olika planer. Vi berättar hellre "
-"ditt verkliga pris."
+"Eftersom två patienter som frågar efter ”implantat” kan behöva helt olika "
+"planer. När tandläkaren har sett ditt fall berättar vi ditt eget pris "
+"skriftligt."
 
 #: apps/seo/views.py:94
-msgid "Are cheap dental clinics in Turkey a risk?"
-msgstr "Är billiga tandkliniker i Turkiet en risk?"
+msgid "How can I compare dental quotes from Turkey?"
+msgstr "Hur kan jag jämföra tandläkaroffer från Turkiet?"
 
 #: apps/seo/views.py:95
 msgid ""
-"A very low price often means cheaper materials, no diagnosis or unnecessary "
-"treatment. Ask for material brands, the dentist's name and a written plan — "
-"quality and affordability can go together."
+"Ask which material brands are used, who the treating dentist is, and for a "
+"written plan based on your X-ray. With these answers you can compare quotes "
+"on the same basis."
 msgstr ""
-"Ett mycket lågt pris betyder ofta billigare material, ingen diagnos eller "
-"onödig behandling. Fråga efter materialmärken, tandläkarens namn och en "
-"skriftlig plan – kvalitet och prisvärdhet kan gå ihop."
+"Fråga vilka materialmärken som används, vem som är behandlande tandläkare "
+"och be om en skriftlig plan baserad på din röntgenbild. Med de svaren kan du"
+" jämföra offerter på samma grunder."
 
 #: apps/seo/views.py:98
 msgid "Is the quote fixed?"
 msgstr "Är priset fast?"
 
 #: apps/seo/views.py:99
-msgid ""
-"Yes. What we agree in writing before treatment is what you pay — no hidden "
-"costs."
+msgid "Yes. What we agree in writing before treatment is what you pay."
 msgstr ""
-"Ja. Det vi kommer överens om skriftligt före behandlingen är det du betalar "
-"– inga dolda kostnader."
+"Ja. Det vi kommer överens om skriftligt före behandlingen är det du betalar."
 
 #: apps/seo/views.py:112
 msgid "Dental Prices in Turkey 2026 — What Really Decides the Cost"
@@ -1212,12 +1194,11 @@ msgstr "Tandläkarpriser Turkiet 2026 — Vad som Verkligen Styr Kostnaden"
 #| "Why one price list can't fit every mouth, what a fair quote includes and how"
 #| " to get a fixed written price from the dentist — free on WhatsApp."
 msgid ""
-"Why one price list can't fit every mouth, what a fair quote includes and how"
-" to get a fixed written price from the dentist on WhatsApp."
+"What a dental quote includes, why it depends on your own teeth and how to "
+"get a fixed written price from the dentist on WhatsApp."
 msgstr ""
-"Varför en prislista inte passar alla munnar, vad en rättvis offert "
-"innehåller och hur du får ett fast skriftligt pris av tandläkaren via "
-"WhatsApp."
+"Vad en tandläkaroffert innehåller, varför den beror på dina egna tänder och "
+"hur du får ett fast skriftligt pris av tandläkaren via WhatsApp."
 
 #: apps/seo/views.py:117 apps/seo/views.py:120 apps/seo/views.py:149
 #: apps/seo/views.py:158 templates/components/footer.html:31
@@ -1231,11 +1212,13 @@ msgstr "Tandvård i Turkiet – priser: prisvärt och personligt"
 
 #: apps/seo/views.py:122
 msgid ""
-"How much do teeth cost in Turkey? Very affordable compared with home — but "
-"the honest answer is a personal quote, not a price list."
+"How much do teeth cost in Turkey? Usually less than at home. The exact "
+"figure comes as a personal written quote, after the dentist has seen your "
+"case."
 msgstr ""
-"Vad kostar tänder i Turkiet? Mycket prisvärt jämfört med hemma – men det "
-"ärliga svaret är ett personligt pris, ingen prislista."
+"Vad kostar tänder i Turkiet? Oftast mindre än hemma. Det exakta beloppet "
+"kommer som en personlig skriftlig offert, när tandläkaren har sett ditt "
+"fall."
 
 #: apps/seo/views.py:140
 #, python-format
@@ -1377,22 +1360,20 @@ msgstr "Diagnos först"
 #: templates/about.html:28 templates/packages/index.html:9
 msgid ""
 "Examination, X-ray and 3D scan by the dentist — the plan follows the "
-"diagnosis, not a price list."
+"diagnosis."
 msgstr ""
-"Undersökning, röntgen och 3D-skanning av tandläkaren – planen följer "
-"diagnosen, inte en prislista."
+"Undersökning, röntgen och 3D-skanning av tandläkaren — planen följer "
+"diagnosen."
 
 #: templates/about.html:29 templates/packages/index.html:10
 msgid "Only the treatment you need"
 msgstr "Bara den behandling du behöver"
 
 #: templates/about.html:29 templates/packages/index.html:10
-msgid ""
-"We save natural teeth first. No unnecessary crowns, no healthy enamel ground"
-" away."
+msgid "We save natural teeth first and keep healthy enamel wherever possible."
 msgstr ""
-"Vi bevarar egna tänder först. Inga onödiga kronor, ingen frisk emalj som "
-"slipas bort."
+"Vi bevarar egna tänder först och låter frisk emalj vara kvar där det är "
+"möjligt."
 
 #: templates/about.html:30 templates/home/sections/hero.html:12
 #: templates/home/sections/hero.html:33 templates/home/sections/hero.html:200
@@ -1401,9 +1382,8 @@ msgid "Fixed written quote"
 msgstr "Fast skriftlig offert"
 
 #: templates/about.html:30 templates/packages/index.html:12
-msgid "Very affordable, and what we agree in writing is what you pay."
-msgstr ""
-"Mycket prisvärt – och det vi kommer överens om skriftligt är det du betalar."
+msgid "What we agree in writing is what you pay."
+msgstr "Det vi kommer överens om skriftligt är det du betalar."
 
 #: templates/about.html:45
 msgid "Your dentist"
@@ -1523,8 +1503,8 @@ msgid "Close"
 msgstr "Stäng"
 
 #: templates/base.html:48
-msgid "Very affordable — with a fixed written quote and no hidden costs."
-msgstr "Mycket prisvärt – med skriftligt fast pris och inga dolda kostnader."
+msgid "A personal plan with a fixed written quote."
+msgstr "En personlig plan med skriftligt fast pris."
 
 #: templates/base.html:48
 msgid "See personalised dental packages"
@@ -1939,11 +1919,11 @@ msgstr "Fråga tandläkaren om allt — innan du bestämmer dig"
 
 #: templates/components/cta.html:8
 msgid ""
-"Materials, follow-up, what happens if something goes wrong: you get honest "
-"answers directly from the dentist, not a call centre."
+"Materials, follow-up, what happens if something goes wrong: the dentist "
+"answers your questions personally."
 msgstr ""
-"Material, uppföljning, vad som händer om något går fel: du får ärliga svar "
-"direkt från tandläkaren, inte från ett callcenter."
+"Material, uppföljning, vad som händer om något går fel: tandläkaren svarar "
+"personligen på dina frågor."
 
 #: templates/components/cta.html:10
 msgid "Request a private consultation"
@@ -2004,12 +1984,9 @@ msgid "Frequently asked questions"
 msgstr "Vanliga frågor"
 
 #: templates/components/footer.html:7 templates/pseo/_hero.html:15
-msgid ""
-"No obligation · reply from the dentist, not a call centre · open 7 days a "
-"week"
+msgid "No obligation · the dentist replies personally · open 7 days a week"
 msgstr ""
-"Utan förpliktelser · svar från tandläkaren, inte ett callcenter · öppet 7 "
-"dagar i veckan"
+"Utan förpliktelser · tandläkaren svarar personligen · öppet 7 dagar i veckan"
 
 #: templates/components/footer.html:18
 msgid ""
@@ -2130,10 +2107,8 @@ msgstr ""
 "Dra för att jämföra."
 
 #: templates/components/results.html:9
-msgid ""
-"Natural shades and shapes, matched to each face. Not bright-white teeth."
-msgstr ""
-"Naturlig färg och form, anpassad efter ansiktet. Inte kritvita tänder."
+msgid "Natural shades and shapes, matched to each face."
+msgstr "Naturlig färg och form, anpassad efter ansiktet."
 
 #: templates/components/results.html:15 templates/home/sections/hero.html:63
 #: templates/home/sections/hero.html:66
@@ -2294,19 +2269,18 @@ msgstr "Vi ringer upp dig"
 
 #: templates/home/sections/contact.html:9
 msgid ""
-"Wherever you are, fill in the form for a short consultation. No commitment, "
-"no pressure."
+"Wherever you are, fill in the form for a short consultation. No commitment."
 msgstr ""
 "Var du än befinner dig, fyll i formuläret för en kort konsultation. Utan "
-"förpliktelser, utan press."
+"förpliktelser."
 
 #: templates/home/sections/contact.html:12
 msgid "No obligation whatsoever"
 msgstr "Inga förpliktelser alls"
 
 #: templates/home/sections/contact.html:13
-msgid "Fixed price — no hidden fees"
-msgstr "Fast pris — inga dolda avgifter"
+msgid "Fixed price in writing"
+msgstr "Fast pris skriftligt"
 
 #: templates/home/sections/contact.html:15
 msgid "For a faster reply, message the dentist directly:"
@@ -2334,12 +2308,11 @@ msgstr "dina egna tänder räddas först."
 #: templates/home/sections/hero.html:11
 msgid ""
 "Saving a tooth usually costs far less than replacing it. CE-certified "
-"materials, a fixed written quote and no hidden costs — the price we quote is"
-" the price you pay."
+"materials and a fixed written quote: the price we quote is the price you "
+"pay."
 msgstr ""
 "Att rädda en tand kostar oftast mycket mindre än att ersätta den. CE-märkta "
-"material, fast skriftlig offert och inga dolda kostnader — priset vi anger "
-"är priset du betalar."
+"material och fast skriftlig offert: priset vi anger är priset du betalar."
 
 #: templates/home/sections/hero.html:12 templates/home/sections/hero.html:205
 #| msgid "Free assessment — WhatsApp"
@@ -2496,12 +2469,10 @@ msgid "trusted by thousands."
 msgstr "tusentals litar på oss."
 
 #: templates/home/sections/hero.html:100
-msgid ""
-"Don't trust us blindly — watch our patients' real stories first. Ask "
-"anything. No pressure, no rush."
+msgid "Watch our patients' own stories first, then ask us anything."
 msgstr ""
-"Lita inte blint på oss — titta först på våra patienters verkliga "
-"berättelser. Fråga om allt. Ingen press, ingen brådska."
+"Titta först på våra patienters egna berättelser och fråga oss sedan om allt "
+"du vill."
 
 #: templates/home/sections/hero.html:102
 msgid "See patient reviews"
@@ -2689,11 +2660,8 @@ msgid "Treatment & aftercare"
 msgstr "Behandling och eftervård"
 
 #: templates/home/sections/how.html:11
-msgid ""
-"After you fly home, WhatsApp follow-up continues — you are never alone."
-msgstr ""
-"När du har rest hem fortsätter uppföljningen via WhatsApp — du är aldrig "
-"ensam."
+msgid "After you fly home, follow-up continues on WhatsApp."
+msgstr "När du har rest hem fortsätter uppföljningen via WhatsApp."
 
 #: templates/home/sections/reviews.html:6
 msgid "Patient experiences"
@@ -2738,28 +2706,28 @@ msgstr "Rädda först, ersätt bara vid behov"
 #: templates/home/sections/treatments.html:8
 msgid ""
 "Our ethical protocol: we try to keep your natural teeth. Root canal "
-"treatment, fillings and composite come before implants, crowns and veneers —"
-" no upselling, no unnecessary procedures."
+"treatment, fillings and composite come before implants, crowns and veneers, "
+"and we recommend only the treatment you need."
 msgstr ""
 "Vårt etiska protokoll: vi försöker behålla dina egna tänder. Rotfyllning, "
-"lagningar och komposit kommer före implantat, kronor och skalfasader — ingen"
-" merförsäljning, inga onödiga ingrepp."
+"lagningar och komposit kommer före implantat, kronor och skalfasader, och vi"
+" rekommenderar bara den behandling du behöver."
 
 #: templates/packages/index.html:7
 msgid "What a personalised dental package includes"
 msgstr "Vad ett personligt tandpaket innehåller"
 
-#: templates/packages/index.html:11
+#: templates/packages/index.html:11 templates/packages/treatment.html:15
 msgid "Your budget goes into your treatment"
 msgstr "Din budget går till din behandling"
 
 #: templates/packages/index.html:11
 msgid ""
-"No package extras — we invest in your treatment plan instead, and more "
-"affordable options are available too."
+"Your budget goes into your treatment plan, and more affordable options are "
+"available too."
 msgstr ""
-"Inga paketextras — i stället satsar vi på din behandlingsplan, och det finns"
-" även mer prisvärda alternativ."
+"Din budget går till din behandlingsplan, och det finns även mer prisvärda "
+"alternativ."
 
 #: templates/packages/index.html:13
 msgid "Aftercare at home"
@@ -2832,14 +2800,8 @@ msgstr ""
 "möjligt och tar oss tid vid första besöket."
 
 #: templates/packages/origin.html:20
-msgid ""
-"Many dental holiday packages sell the same set of veneers to everyone. We "
-"start with a diagnosis, save healthy teeth first, and recommend only the "
-"treatment you really need."
-msgstr ""
-"Många tandresor säljer samma skalfasader till alla. Vi börjar med en "
-"diagnos, bevarar friska tänder först och rekommenderar bara den behandling "
-"du verkligen behöver."
+msgid "More affordable options are available too — just ask."
+msgstr "Det finns även mer prisvärda alternativ; fråga bara."
 
 #: templates/packages/origin.html:25
 msgid "Flight time"
@@ -2867,10 +2829,6 @@ msgstr "En skriftlig behandlingsplan med märken på alla material"
 msgid "Appointments planned around your flights"
 msgstr "Tider efter dina flyg"
 
-#: templates/packages/treatment.html:15
-msgid "Your budget goes into your treatment, not into extras"
-msgstr "Din budget går till din behandling, inte till extras"
-
 #: templates/packages/treatment.html:16
 msgid "Aftercare on WhatsApp when you are back home"
 msgstr "Eftervård på WhatsApp när du är hemma"
@@ -2893,15 +2851,13 @@ msgstr "Så väljer du bästa kliniken för %(name)s i Istanbul"
 #: templates/packages/treatment.html:25
 #, python-format
 msgid ""
-"The best clinic for %(name)s in Istanbul and Turkey is not the one with the "
-"cheapest offer or the biggest advertising — it is the one where an "
+"A good clinic for %(name)s in Istanbul and Turkey is one where an "
 "experienced dentist examines you, explains the alternatives and recommends "
 "%(name)s only if you really need it."
 msgstr ""
-"Den bästa kliniken för %(name)s i Istanbul och Turkiet är inte den med "
-"billigast erbjudande eller mest reklam – utan den där en erfaren tandläkare "
-"undersöker dig, förklarar alternativen och rekommenderar %(name)s bara om du"
-" verkligen behöver det."
+"En bra klinik för %(name)s i Istanbul och Turkiet är en där en erfaren "
+"tandläkare undersöker dig, förklarar alternativen och rekommenderar %(name)s"
+" bara om du verkligen behöver det."
 
 #: templates/packages/treatment.html:27
 msgid "Ask who will treat you, and for the dentist's qualifications"
@@ -2916,8 +2872,8 @@ msgid "Read reviews on Google and Trustpilot — and how the clinic replies"
 msgstr "Läs omdömen på Google och Trustpilot – och hur kliniken svarar"
 
 #: templates/packages/treatment.html:30
-msgid "Never accept a plan before anyone has examined your teeth"
-msgstr "Acceptera aldrig en plan innan någon har undersökt dina tänder"
+msgid "Ask for an examination before you agree to a plan"
+msgstr "Be om en undersökning innan du godkänner en plan"
 
 #: templates/packages/treatment.html:36 templates/seo/treatment_price.html:25
 #, python-format
@@ -2998,15 +2954,13 @@ msgstr "Våra patienter på video"
 
 #: templates/pseo/_price_note.html:4
 msgid ""
-"Our prices are very affordable — but we never publish one-size-fits-all "
-"prices, because no two mouths are the same. After the dentist has seen your "
-"photos or X-ray, you receive a fixed written quote. What we agree is what "
-"you pay."
+"No two mouths are the same, so the price follows the treatment plan. After "
+"the dentist has seen your photos or X-ray, you receive a fixed written "
+"quote. What we agree is what you pay."
 msgstr ""
-"Våra priser är mycket prisvärda – men vi publicerar aldrig standardpriser, "
-"eftersom ingen mun är den andra lik. När tandläkaren har sett dina bilder "
-"eller din röntgen får du ett skriftligt fast pris. Det vi kommer överens om "
-"är det du betalar."
+"Ingen mun är den andra lik, så priset följer behandlingsplanen. När "
+"tandläkaren har sett dina bilder eller din röntgen får du ett skriftligt "
+"fast pris. Det vi kommer överens om är det du betalar."
 
 #: templates/pseo/_price_note.html:5
 msgid ""
@@ -3068,12 +3022,11 @@ msgstr "vi planerar tiderna efter dina flyg."
 
 #: templates/pseo/_proof.html:26
 msgid ""
-"Healthy enamel never grows back. Before anyone grinds your teeth for a "
-"template smile, get a second opinion from a dentist who saves teeth first."
+"Healthy enamel does not grow back, so we plan around keeping it. If you "
+"already have a treatment plan, you can send it to us for a second opinion."
 msgstr ""
-"Frisk emalj växer aldrig tillbaka. Innan någon slipar ner dina tänder för "
-"ett mallleende, få ett andra utlåtande från en tandläkare som bevarar tänder"
-" först."
+"Frisk emalj växer inte tillbaka, så vi planerar för att bevara den. Har du "
+"redan en behandlingsplan kan du skicka den till oss för ett andra utlåtande."
 
 #: templates/pseo/_proof.html:29
 msgid "What our patients say"
@@ -3114,12 +3067,11 @@ msgstr "Vissa behandlingar kräver en resa, implantat oftast två."
 
 #: templates/seo/price_index.html:13
 msgid ""
-"The cheapest offer is often the most expensive one: unnecessary crowns, "
-"ground-down healthy teeth and repairs at home. Quality and affordability can"
-" go together."
+"We plan only the treatment you need and name the materials in writing. "
+"Quality and affordability can go together."
 msgstr ""
-"Det billigaste erbjudandet blir ofta det dyraste: onödiga kronor, nedslipade"
-" friska tänder och reparationer hemma. Kvalitet och prisvärdhet kan gå ihop."
+"Vi planerar bara den behandling du behöver och anger materialen skriftligt. "
+"Kvalitet och prisvärdhet kan gå ihop."
 
 #: templates/seo/price_index.html:16
 msgid "Ask about the cost of a specific treatment"
@@ -3190,11 +3142,11 @@ msgstr "Eftervård på WhatsApp"
 
 #: templates/seo/treatment_price.html:24
 msgid ""
-"Dental work is more than a Hollywood smile. We recommend only what you "
-"really need — that is also the most affordable plan."
+"We recommend only what you really need — that is also the most affordable "
+"plan."
 msgstr ""
-"Tandvård är mer än ett Hollywood-leende. Vi rekommenderar bara det du "
-"verkligen behöver – det är också den mest prisvärda planen."
+"Vi rekommenderar bara det du verkligen behöver — det är också den mest "
+"prisvärda planen."
 
 #: templates/thanks.html:6
 msgid "Thank you — your request has been received"

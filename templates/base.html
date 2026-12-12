@@ -45,7 +45,7 @@
   {% include "components/navbar.html" %}
 
   {% if persona.persona == "price" %}
-  <div class="persona-bar">💶 {% trans "Very affordable — with a fixed written quote and no hidden costs." %} <a href="{% url 'packages:index' %}">{% trans "See personalised dental packages" %} →</a></div>
+  <div class="persona-bar">💶 {% trans "A personal plan with a fixed written quote." %} <a href="{% url 'packages:index' %}">{% trans "See personalised dental packages" %} →</a></div>
   {% elif persona.persona == "urgency" %}
   <div class="persona-bar">⚡ {% trans "Short on time? Many treatments are completed within one week in Istanbul." %}</div>
   {% elif persona.stage == "consideration" and clinic.google_rating %}

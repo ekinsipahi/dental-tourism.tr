@@ -42,7 +42,7 @@ def guide_index(request):
                                            for i, g in enumerate(guides, 1)]}])
     ctx = pseo_context(request, offset=0)
     ctx.update({"seo": seo, "guides": guides, "h1": _("Dental tourism guides: Turkey and Istanbul"),
-                "lead": _("Everything you need to decide with confidence — written by a dentist, without sales talk."),
+                "lead": _("Everything you need to decide with confidence — written by a dentist."),
                 "page_type": "guides"})
     return render(request, "guides/index.html", ctx)
 

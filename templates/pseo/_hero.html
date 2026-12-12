@@ -12,7 +12,7 @@
       {% if clinic.phone %}<a class="btn btn-outline" href="{{ tel_url }}" data-track="phone">📞 {% trans "Call us" %} {{ clinic.phone }}</a>{% endif %}
       {% include "components/wa_call.html" with note=1 %}
     </div>
-    <p class="faint pseo-micro">{% trans "No obligation · reply from the dentist, not a call centre · open 7 days a week" %}</p>
+    <p class="faint pseo-micro">{% trans "No obligation · the dentist replies personally · open 7 days a week" %}</p>
   </div>
   {% if hero_photo %}<figure class="pseo-hero-photo"><img src="{{ hero_photo.src }}" alt="{{ hero_photo.alt }}" width="720" height="560" fetchpriority="high"><figcaption>{% trans "Real photo from our clinic in Şişli, Istanbul" %}</figcaption></figure>{% endif %}
 </div></header>
