@@ -1,5 +1,5 @@
 """
-Üç sitenin farklı URL'lerini ortak "sayfa anlamına" eşler — birleşik yolculuk tek dille okunur:
+Sitelerin farklı URL'lerini ortak "sayfa anlamına" eşler — birleşik yolculuk tek dille okunur:
 home · pseo-area · treatment · price · package · guide · origin · doctor · clinic · contact · qa · blog · reviews ·
 redirect (tıkla-ara yönlendirme sayfaları) · booking · thanks · page
 """
@@ -49,6 +49,19 @@ _RULES = {
         (r"^/(?:[a-z]{2}/)?[a-z0-9-]+/?$", "treatment"),  # kategori sayfaları (8 tedavi slug'ı)
         # pSEO (pseo uygulaması, 26.11.2026): /<aile>/<ilçe>/[<semt>/] — bölge ya da tedavi+bölge; ayrımı pseo_kind yapar
         (r"^/[a-z0-9-]{3,}/[a-z0-9-]+/(?:[a-z0-9-]+/)?$", "pseo-area"),
+    ],
+    "eks": [  # ekinsipahi.com.tr (Nuxt, statik): İngilizce kökte, diğer diller /tr /ru /de /fr. İstemci türü kendisi de
+              # bildirir (data-page); bu tablo ipucu gelmediğinde kullanılan yedektir.
+        (r"^/(?:(?:tr|ru|de|fr)/)?$", "home"),
+        (r"/(?:treatments|tedaviler|lechenie|behandlungen|soins)(?:/|$)", "treatment"),
+        (r"/(?:dentist|dis-hekimi|stomatolog|zahnarzt|dentiste|hafta-sonu-acik-disci)/[^/]+/?$", "pseo-area"),
+        (r"/(?:dentists|hekimler|vrachi|zahnaerzte|dentistes)/?$", "doctor"),
+        (r"/(?:contact|iletisim|kontakty|kontakt)/?$", "contact"),
+        (r"/(?:emergency-dentist|acil-dis-hekimi|srochnyj-stomatolog|zahnschmerzen-zahnarzt|urgence-dentaire)", "emergency"),
+        (r"/(?:dental-treatment-in-istanbul|yurt-disindan-gelenler|lechenie-zubov-v-stambule|zahnbehandlung-in-istanbul|"
+         r"soins-dentaires-a-istanbul)", "dental-tourism"),
+        # kalan tek parçalı adresler = niyet sayfaları (akşam / hafta sonu / pazar açık, İngilizce konuşan hekim)
+        (r"^/(?:(?:tr|ru|de|fr)/)?[a-z0-9-]+/?$", "pseo-area"),
     ],
 }
 _COMPILED = {site: [(re.compile(p), t) for p, t in rules] for site, rules in _RULES.items()}

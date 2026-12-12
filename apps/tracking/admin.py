@@ -34,7 +34,7 @@ def site_url(code, path):
 
 
 def site_badge_html(code):
-    colors = {"dt": "#0f766e", "drd": "#1d4ed8", "dbs": "#7c3aed"}
+    colors = {"dt": "#0f766e", "drd": "#1d4ed8", "dbs": "#7c3aed", "eks": "#0b74b8"}
     return format_html('<span style="background:{};color:#fff;padding:1px 6px;border-radius:3px;font-size:.65rem;'
                        'white-space:nowrap">{}</span>', colors.get(code, "#64748b"), site_name(code))
 

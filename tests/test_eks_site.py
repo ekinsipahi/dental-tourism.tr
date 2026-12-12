@@ -1,0 +1,125 @@
+"""ekinsipahi.com.tr (site kodu: eks) merkezi takibe bağlı: köken, dil, sayfa türü ve persona sinyali.
+Adresler yeni sitenin rota tablosundan (app/data/rota.json) alınmış gerçek adreslerdir."""
+import json
+
+from django.test import Client
+
+from apps.persona.models import PERSONA_READY, PERSONA_TRUST, PERSONA_URGENCY
+from apps.persona.pages import page_signal
+from apps.tracking.pagetypes import page_type_for
+
+from .base import BROWSER_UA, SeededTestCase
+
+VID = "a" * 32
+SID = "c" * 24
+ORIGIN = "https://ekinsipahi.com.tr"
+
+
+def _post(client, path, body, origin=ORIGIN):
+    return client.post(path, data=json.dumps(body), content_type="text/plain", HTTP_USER_AGENT=BROWSER_UA, HTTP_ORIGIN=origin)
+
+
+class EksPageTypeTests(SeededTestCase):
+    def test_paths_resolve_without_a_hint_in_all_five_languages(self):
+        cases = {
+            "/": "home", "/tr/": "home", "/ru/": "home", "/de/": "home", "/fr/": "home",
+            "/treatments/": "treatment", "/treatments/dental-implants/": "treatment",
+            "/tr/tedaviler/kanal-tedavisi/": "treatment", "/ru/lechenie/implantaciya-zubov/": "treatment",
+            "/de/behandlungen/zirkonkronen/": "treatment", "/fr/soins/blanchiment-des-dents/": "treatment",
+            "/dentist/fatih/": "pseo-area", "/tr/dis-hekimi/bakirkoy/": "pseo-area", "/ru/stomatolog/taksim/": "pseo-area",
+            "/de/zahnarzt/bayrampasa/": "pseo-area", "/fr/dentiste/nisantasi/": "pseo-area",
+            "/tr/hafta-sonu-acik-disci/fatih/": "pseo-area",
+            "/dentists/": "doctor", "/tr/hekimler/": "doctor", "/ru/vrachi/": "doctor", "/de/zahnaerzte/": "doctor", "/fr/dentistes/": "doctor",
+            "/contact/": "contact", "/tr/iletisim/": "contact", "/ru/kontakty/": "contact", "/de/kontakt/": "contact",
+            "/emergency-dentist-istanbul/": "emergency", "/tr/acil-dis-hekimi-istanbul/": "emergency",
+            "/ru/srochnyj-stomatolog-stambul/": "emergency", "/de/zahnschmerzen-zahnarzt-istanbul/": "emergency",
+            "/fr/urgence-dentaire-istanbul/": "emergency",
+            "/dental-treatment-in-istanbul/": "dental-tourism", "/ru/lechenie-zubov-v-stambule/": "dental-tourism",
+            "/fr/soins-dentaires-a-istanbul/": "dental-tourism", "/tr/yurt-disindan-gelenler/": "dental-tourism",
+            "/weekend-dentist-istanbul/": "pseo-area", "/de/zahnarzt-sonntag-istanbul/": "pseo-area",
+            "/ru/stomatolog-vecherom-stambul/": "pseo-area", "/fr/dentiste-istanbul-anglais/": "pseo-area",
+        }
+        for path, kind in cases.items():
+            self.assertEqual(page_type_for("eks", path), kind, path)
+
+    def test_client_hint_wins_and_area_pages_are_never_read_as_treatment_city(self):
+        self.assertEqual(page_type_for("eks", "/dentist-open-sunday-istanbul/", "pseo-area"), "pseo-area")
+        self.assertEqual(page_type_for("eks", "/de/zahnarzt/bakirkoy/", "pseo-area"), "pseo-area")
+        self.assertEqual(page_type_for("eks", "/emergency-dentist-istanbul/", "emergency"), "emergency")
+        self.assertEqual(page_type_for("eks", "/something-new/", "other"), "pseo-area")   # anlamsız ipucu → yol kuralı
+
+    def test_treatment_pages_map_to_canonical_treatments(self):
+        cases = {
+            "/treatments/dental-implants/": "dental-implants", "/treatments/wisdom-tooth-removal/": "oral-surgery",
+            "/ru/lechenie/cirkonievye-koronki/": "zirconia-crowns", "/ru/lechenie/otbelivanie-zubov/": "teeth-whitening",
+            "/ru/lechenie/udalenie-zuba-mudrosti/": "oral-surgery", "/de/behandlungen/wurzelbehandlung/": "root-canal-treatment",
+            "/de/behandlungen/zahnaufhellung/": "teeth-whitening", "/de/behandlungen/weisheitszahn-entfernen/": "oral-surgery",
+            "/fr/soins/traitement-de-canal/": "root-canal-treatment", "/fr/soins/blanchiment-des-dents/": "teeth-whitening",
+            "/tr/tedaviler/implant-tedavisi/": "dental-implants",
+        }
+        from apps.persona.pages import TREATMENT_SIGNALS, ext_treatment
+
+        for path, key in cases.items():
+            self.assertEqual(ext_treatment(path), key, path)
+            self.assertEqual(page_signal(path, "eks", "treatment")[1], TREATMENT_SIGNALS[key], path)
+
+    def test_intent_pages_carry_their_search_intent(self):
+        self.assertGreaterEqual(page_signal("/weekend-dentist-istanbul/", "eks", "pseo-area")[1][PERSONA_URGENCY], 1.0)
+        self.assertGreaterEqual(page_signal("/tr/gece-acik-disci-istanbul/", "eks", "pseo-area")[1][PERSONA_URGENCY], 1.0)
+        self.assertGreaterEqual(page_signal("/tr/hafta-sonu-acik-disci/fatih/", "eks", "pseo-area")[1][PERSONA_URGENCY], 1.0)
+        self.assertIn(PERSONA_TRUST, page_signal("/ru/stomatolog-dlya-inostrancev-stambul/", "eks", "pseo-area")[1])
+        self.assertIn(PERSONA_READY, page_signal("/de/zahnarzt/bakirkoy/", "eks", "pseo-area")[1])
+        self.assertGreaterEqual(page_signal("/fr/urgence-dentaire-istanbul/", "eks", "emergency")[1][PERSONA_URGENCY], 1.0)
+
+    def test_older_sites_keep_their_page_types(self):
+        self.assertEqual(page_type_for("drd", "/en/dentist/sisli/nisantasi"), "pseo-area")
+        self.assertEqual(page_type_for("drd", "/hizmetler/implant"), "treatment")
+        self.assertEqual(page_type_for("dbs", "/implant-tedavisi/fatih/", "pseo"), "treatment-city")
+        self.assertEqual(page_type_for("dbs", "/hafta-sonu-acik-disci/"), "pseo-area")
+
+
+class EksBeaconTests(SeededTestCase):
+    def test_pageview_opens_an_eks_session_with_language_and_page_type(self):
+        from apps.persona.models import VisitorSession as PersonaSession
+        from apps.tracking.models import PageView, VisitorSession
+
+        c = Client()
+        r = _post(c, "/api/t/pageview/", {"site": "eks", "vid": VID, "sid": SID, "url": "https://ekinsipahi.com.tr/ru/stomatolog/taksim/",
+                                           "title": "Стоматолог рядом с районом Таксим", "page_type": "pseo-area",
+                                           "referrer": "https://www.google.com/"})
+        self.assertEqual(r.status_code, 200)
+        self.assertEqual(r["Access-Control-Allow-Origin"], ORIGIN)
+        s = VisitorSession.objects.get(session_key=f"eks:{SID}")
+        self.assertEqual((s.site, s.visitor_id, s.landing_page, s.language_code), ("eks", VID, "/ru/stomatolog/taksim/", "ru"))
+        self.assertEqual(PageView.objects.get(session=s).page_type, "pseo-area")
+        self.assertEqual(PersonaSession.objects.get(session_key=f"eks:{SID}").site, "eks")
+        self.assertNotIn("sessionid", r.cookies)
+
+    def test_root_is_english_www_origin_is_allowed_and_other_origins_are_not(self):
+        from apps.tracking.models import VisitorSession
+
+        c = Client()
+        r = _post(c, "/api/t/pageview/", {"site": "eks", "vid": VID, "sid": SID, "url": "https://www.ekinsipahi.com.tr/dentist/fatih/"},
+                  origin="https://www.ekinsipahi.com.tr")
+        self.assertEqual(r.status_code, 200)
+        self.assertEqual(VisitorSession.objects.get(session_key=f"eks:{SID}").language_code, "en")
+        bad = _post(c, "/api/t/pageview/", {"site": "eks", "vid": VID, "sid": "d" * 24, "url": "https://x.example/"}, origin="https://x.example")
+        self.assertEqual(bad.status_code, 403)
+
+    def test_whatsapp_click_is_counted_for_the_site(self):
+        from apps.tracking.models import VisitorSession
+
+        c = Client()
+        _post(c, "/api/t/pageview/", {"site": "eks", "vid": VID, "sid": SID, "url": "https://ekinsipahi.com.tr/tr/dis-hekimi/bakirkoy/"})
+        r = _post(c, "/api/t/event/", {"site": "eks", "vid": VID, "sid": SID, "events": [
+            {"event_type": "whatsapp_click", "data": {"element": "whatsapp", "position": "hero"}, "page_url": "/tr/dis-hekimi/bakirkoy/"}]})
+        self.assertEqual(r.status_code, 200)
+        s = VisitorSession.objects.get(session_key=f"eks:{SID}")
+        self.assertEqual((s.site, s.language_code, s.whatsapp_clicks), ("eks", "tr", 1))
+
+    def test_admin_lists_the_site(self):
+        from django.contrib.auth import get_user_model
+
+        admin = get_user_model().objects.create_superuser("adm", "a@a.com", "pw")
+        self.client.force_login(admin)
+        self.assertEqual(self.client.get("/admin/tracking/visitorsession/?site=eks").status_code, 200)

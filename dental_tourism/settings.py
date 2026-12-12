@@ -195,6 +195,8 @@ TRACKING_SITES = {
             "origins": ["https://drdevrim.com", "https://www.drdevrim.com"]},
     "dbs": {"name": "devrimbirikensipahi.com.tr", "domain": "devrimbirikensipahi.com.tr", "default_language": "tr",  # kök Türkçe, /<kod>/
             "origins": ["https://devrimbirikensipahi.com.tr", "https://www.devrimbirikensipahi.com.tr"]},
+    "eks": {"name": "ekinsipahi.com.tr", "domain": "ekinsipahi.com.tr", "default_language": "en",   # kök İngilizce, /<kod>/
+            "origins": ["https://ekinsipahi.com.tr", "https://www.ekinsipahi.com.tr"]},
 }
 # Sunucudan sunucuya lead aktarımı (/api/t/lead/, X-DT-Key başlığı): kardeş sitenin arka ucu (devrimbirikensipahi
 # Django) kendi form kayıtlarını buraya iletir. Boşsa kapalı; köken kontrolünü ve hız limitini atlar.

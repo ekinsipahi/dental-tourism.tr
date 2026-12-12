@@ -88,6 +88,24 @@ PSEO_FAMILY_SIGNALS = {
     "bayramda-acik-disci": {PERSONA_URGENCY: 1.0, PERSONA_READY: 0.4},
     "gece-acik-disci": {PERSONA_URGENCY: 1.1, PERSONA_READY: 0.4, PERSONA_FEAR: 0.2},
 }
+# 13.12.2026 — ekinsipahi.com.tr (eks) niyet sayfaları: kökte tek parçalı adresler, beş dilde. Aile parçası adresin
+# kendisidir (/weekend-dentist-istanbul/); bölge aileleri (/dentist/<semt>/, /tr/dis-hekimi/<semt>/) sayfa türü sinyalini alır.
+_EKS_INTENTS = (
+    ({PERSONA_URGENCY: 1.1, PERSONA_READY: 0.4, PERSONA_FEAR: 0.2},       # akşam / gece açık
+     ("dentist-open-late-istanbul", "gece-acik-disci-istanbul", "stomatolog-vecherom-stambul",
+      "zahnarzt-abends-geoeffnet-istanbul", "dentiste-ouvert-le-soir-istanbul")),
+    ({PERSONA_URGENCY: 1.0, PERSONA_READY: 0.4},                           # hafta sonu / pazar açık
+     ("weekend-dentist-istanbul", "hafta-sonu-acik-disci-istanbul", "stomatolog-v-vyhodnye-stambul",
+      "zahnarzt-wochenende-istanbul", "dentiste-week-end-istanbul",
+      "dentist-open-sunday-istanbul", "pazar-gunu-acik-disci-istanbul", "stomatolog-v-voskresene-stambul",
+      "zahnarzt-sonntag-istanbul", "dentiste-ouvert-dimanche-istanbul")),
+    ({PERSONA_READY: 0.5, PERSONA_TRUST: 0.4},                             # İngilizce konuşan hekim: yabancı, burada, güven arıyor
+     ("english-speaking-dentist-istanbul", "stomatolog-dlya-inostrancev-stambul", "zahnarzt-istanbul-englisch",
+      "dentiste-istanbul-anglais")),
+)
+for _signal, _slugs in _EKS_INTENTS:
+    for _slug in _slugs:
+        PSEO_FAMILY_SIGNALS[_slug] = _signal
 TREATMENT_CITY_EXTRA = {PERSONA_READY: 0.3}     # "implant tedavisi Fatih": tedaviyi araştırıyor + yakınında arıyor
 
 
@@ -144,6 +162,11 @@ EXT_TREATMENT_WORDS = (
     ("invisalign", "orthodontics"), ("tel-tedavi", "orthodontics"),
     ("diseti", "gum-treatment"), ("periodont", "gum-treatment"), ("gum", "gum-treatment"), ("zahnfleisch", "gum-treatment"),
     ("cocuk", "pediatric-dentistry"), ("pedodonti", "pediatric-dentistry"), ("pediatric", "pediatric-dentistry"), ("kinder", "pediatric-dentistry"),
+    # 13.12.2026 — ekinsipahi.com.tr tedavi adresleri (en / ru çevriyazı / de / fr); sonda durur, eski eşleşmeleri değiştirmez
+    ("wisdom", "oral-surgery"), ("weisheitszahn", "oral-surgery"), ("mudrosti", "oral-surgery"), ("dent-de-sagesse", "oral-surgery"),
+    ("cirkon", "zirconia-crowns"), ("koronk", "zirconia-crowns"),
+    ("otbeliv", "teeth-whitening"), ("aufhellung", "teeth-whitening"), ("blanchiment", "teeth-whitening"),
+    ("wurzel", "root-canal-treatment"), ("de-canal", "root-canal-treatment"),
 )
 
 TOPIC_SIGNALS = {
