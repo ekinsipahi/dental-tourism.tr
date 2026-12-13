@@ -214,6 +214,28 @@
     else if (/galeri|gallery|foto|photo|lightbox|swiper|kareler|figure/.test(n + " " + cls) || img.closest("figure")) track("gallery_view", data);
     else { data.element = "image"; track("ui_click", data); }   // hero / arka plan görseli: kayıt var, persona ağırlığı yok
   }
+  // Reklamdan gelen ziyaretçi WhatsApp'a basınca hazır mesajın sonuna kısa bir başvuru numarası eklenir ("(Web 4K7Q)").
+  // Aynı numara tıklama olayına (data.ref) yazılır: gelen WhatsApp mesajı panelde tıklamayla, tıklama da kampanya /
+  // kelimeyle eşleşir. Yalnızca reklam ziyaretçisinde ve yalnızca doğrudan wa.me / api.whatsapp.com bağlantılarında.
+  function waReference(el, href) {
+    try {
+      if (!(ATTR.gclid || /cpc|ppc/i.test(ATTR.utm_medium || ""))) return "";
+      if (!/^https:\/\/(wa\.me\/|api\.whatsapp\.com\/)/.test(href)) return "";
+      var ref = sessionStorage.getItem("dt_ref");
+      if (!ref) {
+        var abc = "ABCDEFGHJKMNPQRSTUVWXYZ23456789"; ref = "";
+        for (var i = 0; i < 4; i++) ref += abc.charAt(Math.floor(Math.random() * abc.length));
+        sessionStorage.setItem("dt_ref", ref);
+      }
+      var u = new URL(href), text = u.searchParams.get("text") || "";
+      if (text.indexOf("(Web " + ref + ")") < 0) {
+        if (!text) text = CUR_LANG === "tr" ? "Merhaba, randevu almak istiyorum." : "Hello, I would like to book an appointment.";
+        u.searchParams.set("text", text + " (Web " + ref + ")");
+        el.setAttribute("href", u.toString());
+      }
+      return ref;
+    } catch (err) { return ""; }
+  }
   document.addEventListener("click", function (e) {
     var t = e.target; if (!t || !t.closest) return;
     var now = Date.now();
@@ -228,6 +250,7 @@
     // Kardeş siteye giden link: kimliği taşı (aynı kişi, tek yolculuk)
     if (href.indexOf("http") === 0) { try { var u = new URL(href); if (SISTERS.test(u.hostname) && u.hostname !== location.hostname && !u.searchParams.get("dtv")) { u.searchParams.set("dtv", VID); el.setAttribute("href", u.toString()); if (!type) type = "nav"; } } catch (err) {} }
     if (type === "faq") return;
+    var waRef = type === "whatsapp" ? waReference(el, href) : "";
     if (!type) {
       if (t.tagName === "IMG" && el.tagName !== "A" && !el.closest("button")) { galleryClick(t); return; }
       var c = classifyLink(el, href); type = c.type; to = c.to || "";
@@ -242,6 +265,7 @@
     lastClick = { k: key, t: now };
     var data = { element: type, label: label, text: label.slice(0, 60), href: href.slice(0, 200), position: positionOf(el), screen: screen.width + "x" + screen.height };
     if (to) data.to = to;
+    if (waRef) data.ref = waRef;
     track(name, data);
     if (CONTACT_KINDS[type]) lastContact = { kind: CONTACT_KINDS[type], label: label.slice(0, 60), position: positionOf(el), t: now };
   }, true);

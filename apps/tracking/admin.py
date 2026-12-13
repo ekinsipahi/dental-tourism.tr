@@ -531,7 +531,7 @@ class ContactClickAdmin(admin.ModelAdmin):
                    "session__traffic_source", "persona", "stage", "language", "position"]
     search_fields = ["session__visitor_id", "session__session_key", "session__ip_city", "session__ip_region",
                      "session__ip_org", "session__google_keyword", "session__utm_term", "session__utm_campaign",
-                     "session__gclid", "page_url", "label"]
+                     "session__gclid", "page_url", "label", "data__ref"]
     date_hierarchy = "timestamp"
     list_per_page = 100
     actions = ["open_lead", "export_csv"]
@@ -555,8 +555,10 @@ class ContactClickAdmin(admin.ModelAdmin):
         label, color = _TYPE.get(o.event_type, (o.event_type, "#666"))
         if o.event_type == "whatsapp_click" and (o.data or {}).get("element") == "whatsapp_call":
             label, color = "📞 WhatsApp arama", "#15803d"
+        ref = str((o.data or {}).get("ref") or "")[:8]   # reklam ziyaretçisinin WhatsApp mesajındaki "(Web XXXX)"
         return format_html('<span style="background:{};color:#fff;padding:2px 8px;border-radius:10px;'
-                           'white-space:nowrap">{}</span>', color, label)
+                           'white-space:nowrap">{}</span>{}', color, label,
+                           format_html('<br><code title="WhatsApp mesajındaki başvuru numarası">Web {}</code>', ref) if ref else "")
 
     @admin.display(description="🧠 Aklındaki", ordering="mind")
     def mind_col(self, o):

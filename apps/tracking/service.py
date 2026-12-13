@@ -748,7 +748,8 @@ def lead_from_click(event):
     if old:
         return old, False
     when = timezone.localtime(event.timestamp).strftime("%d.%m.%Y %H:%M")
-    parts = [f"Tıklama: {when}", f"buton: {event.label}" if event.label else "",
+    ref = str((event.data or {}).get("ref") or "")[:8]
+    parts = [f"Tıklama: {when}", f"WhatsApp başvuru no: Web {ref}" if ref else "", f"buton: {event.label}" if event.label else "",
              f"reklam grubu: {s.google_adgroup or s.utm_content}" if (s.google_adgroup or s.utm_content) else "",
              f"kelime: {s.google_keyword or s.utm_term}" if (s.google_keyword or s.utm_term) else "",
              f"eşleme: {s.google_matchtype}" if s.google_matchtype else ""]

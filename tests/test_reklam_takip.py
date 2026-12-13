@@ -79,3 +79,30 @@ class ReklamTakipTests(SeededTestCase):
         self.assertIn("k2-tedavi › dis-cekimi › diş çekimi", text)
         row = next(l for l in text.splitlines() if l.rstrip().endswith("k2-tedavi › dis-cekimi › diş çekimi") and "phone_click" not in l)
         self.assertEqual(row.split()[:7], ["1", "1", "0", "0", "1", "1", "100"])
+
+    def test_whatsapp_reference_is_stored_shown_searchable_and_copied_to_the_lead(self):
+        from apps.tracking.models import ContactClick, Lead
+        from apps.tracking.service import lead_from_click
+
+        c = Client()
+        url = _visit(c, "8" * 24, EK + "&gclid=Cj0wa")
+        _post(c, "/api/t/event/", {"site": "dbs", "vid": VID, "sid": "8" * 24, "url": url, "events": [
+            {"event_type": "whatsapp_click", "data": {"element": "whatsapp", "label": "WhatsApp", "ref": "4K7Q"}, "page_url": "/dis-cekimi/"}]})
+        click = ContactClick.objects.get(event_type="whatsapp_click")
+        self.assertEqual(click.data.get("ref"), "4K7Q")
+        admin = get_user_model().objects.create_superuser("reklam-admin2", "r2@example.com", "x")
+        ac = Client()
+        ac.force_login(admin)
+        r = ac.get(reverse("admin:tracking_contactclick_changelist"), {"q": "4K7Q"})
+        self.assertContains(r, "Web 4K7Q")
+        self.assertNotContains(ac.get(reverse("admin:tracking_contactclick_changelist"), {"q": "ZZZZ"}), "Web 4K7Q")
+        lead, _ = lead_from_click(click)
+        self.assertEqual(lead.source, Lead.SOURCE_WHATSAPP)
+        self.assertIn("WhatsApp başvuru no: Web 4K7Q", lead.notes)
+
+    def test_tracker_adds_the_reference_only_for_ad_visitors_on_direct_whatsapp_links(self):
+        js = open("static/js/dt-track.js", encoding="utf-8").read()
+        self.assertIn('if (!(ATTR.gclid || /cpc|ppc/i.test(ATTR.utm_medium || ""))) return "";', js)
+        self.assertIn('"(Web " + ref + ")"', js)
+        self.assertIn("if (waRef) data.ref = waRef;", js)
+        self.assertNotIn("\u200b", js.lower())                     # görünmez karakterle gizli kod yok: hasta ne gönderdiğini görür
