@@ -93,15 +93,25 @@ PSEO_FAMILY_SIGNALS = {
 _EKS_INTENTS = (
     ({PERSONA_URGENCY: 1.1, PERSONA_READY: 0.4, PERSONA_FEAR: 0.2},       # akşam / gece açık
      ("dentist-open-late-istanbul", "gece-acik-disci-istanbul", "stomatolog-vecherom-stambul",
-      "zahnarzt-abends-geoeffnet-istanbul", "dentiste-ouvert-le-soir-istanbul")),
+      "zahnarzt-abends-geoeffnet-istanbul", "dentiste-ouvert-le-soir-istanbul",
+      # 13.12.2026 — it / ro / da / nl / sv / pl / bg (Arapça adresler İngilizce ile aynı)
+      "dentista-aperto-sera-istanbul", "dentist-seara-istanbul", "tandlaege-aben-sent-istanbul", "tandarts-avond-open-istanbul",
+      "tandlakare-oppet-kvallstid-istanbul", "dentysta-wieczorem-stambul", "vecheren-zabolekar-istanbul")),
     ({PERSONA_URGENCY: 1.0, PERSONA_READY: 0.4},                           # hafta sonu / pazar açık
      ("weekend-dentist-istanbul", "hafta-sonu-acik-disci-istanbul", "stomatolog-v-vyhodnye-stambul",
       "zahnarzt-wochenende-istanbul", "dentiste-week-end-istanbul",
       "dentist-open-sunday-istanbul", "pazar-gunu-acik-disci-istanbul", "stomatolog-v-voskresene-stambul",
-      "zahnarzt-sonntag-istanbul", "dentiste-ouvert-dimanche-istanbul")),
+      "zahnarzt-sonntag-istanbul", "dentiste-ouvert-dimanche-istanbul",
+      "dentista-weekend-istanbul", "dentist-weekend-istanbul", "weekend-tandlaege-istanbul", "tandarts-weekend-istanbul",
+      "tandlakare-helg-istanbul", "dentysta-weekend-stambul", "zabolekar-v-pochivni-dni-istanbul",
+      "dentista-domenica-istanbul", "dentist-duminica-istanbul", "sondag-tandlaege-istanbul", "tandarts-zondag-open-istanbul",
+      "tandlakare-sondag-istanbul", "dentysta-niedziela-stambul", "zabolekar-v-nedelya-istanbul")),
     ({PERSONA_READY: 0.5, PERSONA_TRUST: 0.4},                             # İngilizce konuşan hekim: yabancı, burada, güven arıyor
      ("english-speaking-dentist-istanbul", "stomatolog-dlya-inostrancev-stambul", "zahnarzt-istanbul-englisch",
-      "dentiste-istanbul-anglais")),
+      "dentiste-istanbul-anglais",
+      "dentista-inglese-istanbul", "dentist-vorbitor-engleza-istanbul", "engelsktalende-tandlaege-istanbul",
+      "tandarts-istanbul-engels", "engelsktalande-tandlakare-istanbul", "dentysta-angielski-stambul",
+      "zabolekar-s-angliyski-istanbul")),
 )
 for _signal, _slugs in _EKS_INTENTS:
     for _slug in _slugs:
@@ -167,6 +177,17 @@ EXT_TREATMENT_WORDS = (
     ("cirkon", "zirconia-crowns"), ("koronk", "zirconia-crowns"),
     ("otbeliv", "teeth-whitening"), ("aufhellung", "teeth-whitening"), ("blanchiment", "teeth-whitening"),
     ("wurzel", "root-canal-treatment"), ("de-canal", "root-canal-treatment"),
+    # 13.12.2026 — ekinsipahi.com.tr yeni diller (it / ro / da / nl / sv / pl / bg çevriyazı); yine sonda
+    ("impiant", "dental-implants"),
+    ("composit", "composite-veneers"), ("compozit", "composite-veneers"), ("komposit", "composite-veneers"),
+    ("kompozyt", "composite-veneers"),
+    ("devitalizz", "root-canal-treatment"), ("rodbehandling", "root-canal-treatment"), ("wortelkanaal", "root-canal-treatment"),
+    ("rotfyllning", "root-canal-treatment"),
+    ("giudizio", "oral-surgery"), ("masea-de-minte", "oral-surgery"), ("visdomst", "oral-surgery"),
+    ("verstandskies", "oral-surgery"), ("madrosci", "oral-surgery"), ("mudrets", "oral-surgery"),
+    ("sbianc", "teeth-whitening"), ("albire", "teeth-whitening"), ("blegning", "teeth-whitening"), ("bleken", "teeth-whitening"),
+    ("blekning", "teeth-whitening"), ("wybielan", "teeth-whitening"), ("izbelvane", "teeth-whitening"),
+    ("cyrkon", "zirconia-crowns"), ("tsirkon", "zirconia-crowns"),
 )
 
 TOPIC_SIGNALS = {

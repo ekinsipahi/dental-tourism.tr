@@ -50,19 +50,27 @@ _RULES = {
         # pSEO (pseo uygulaması, 26.11.2026): /<aile>/<ilçe>/[<semt>/] — bölge ya da tedavi+bölge; ayrımı pseo_kind yapar
         (r"^/[a-z0-9-]{3,}/[a-z0-9-]+/(?:[a-z0-9-]+/)?$", "pseo-area"),
     ],
-    "eks": [  # ekinsipahi.com.tr (Nuxt, statik): İngilizce kökte, diğer diller /tr /ru /de /fr. İstemci türü kendisi de
-              # bildirir (data-page); bu tablo ipucu gelmediğinde kullanılan yedektir.
-        (r"^/(?:(?:tr|ru|de|fr)/)?$", "home"),
-        (r"/(?:treatments|tedaviler|lechenie|behandlungen|soins)(?:/|$)", "treatment"),
-        (r"/(?:dentist|dis-hekimi|stomatolog|zahnarzt|dentiste|hafta-sonu-acik-disci)/[^/]+/?$", "pseo-area"),
-        (r"/(?:dentists|hekimler|vrachi|zahnaerzte|dentistes)/?$", "doctor"),
-        (r"/(?:contact|iletisim|kontakty|kontakt)/?$", "contact"),
-        (r"/(?:emergency-dentist|acil-dis-hekimi|srochnyj-stomatolog|zahnschmerzen-zahnarzt|urgence-dentaire)", "emergency"),
+    "eks": [  # ekinsipahi.com.tr (Nuxt, statik): İngilizce kökte, diğer diller /tr /ru /de /fr ve 13.12.2026'dan beri
+              # /it /ro /ar /da /nl /sv /pl /bg (Arapçada adresler İngilizce). İstemci türü kendisi de bildirir (data-page);
+              # bu tablo ipucu gelmediğinde kullanılan yedektir.
+        (r"^/(?:(?:tr|ru|de|fr|it|ro|ar|da|nl|sv|pl|bg)/)?$", "home"),
+        (r"/(?:treatments|tedaviler|lechenie|behandlungen|soins|trattamenti|tratamente|behandlinger|behandelingen|"
+         r"behandlingar|leczenie)(?:/|$)", "treatment"),
+        (r"/(?:dentist|dis-hekimi|stomatolog|zahnarzt|dentiste|hafta-sonu-acik-disci|dentista|tandlaege|tandarts|"
+         r"tandlakare|dentysta|zabolekar)/[^/]+/?$", "pseo-area"),
+        (r"/(?:dentists|hekimler|vrachi|zahnaerzte|dentistes|dentisti|medici|tandlaeger|tandartsen|tandlakarna|dentysci|"
+         r"zabolekari)/?$", "doctor"),
+        (r"/(?:contact|iletisim|kontakty|kontakt|contatti|kontakti)/?$", "contact"),
+        (r"/(?:emergency-dentist|acil-dis-hekimi|srochnyj-stomatolog|zahnschmerzen-zahnarzt|urgence-dentaire|"
+         r"dentista-urgenze|dentist-urgente|akut-tandlaege|spoed-tandarts|akut-tandlakare|dentysta-pilnie|"
+         r"speshen-zabolekar)", "emergency"),
         (r"/(?:dental-treatment-in-istanbul|yurt-disindan-gelenler|lechenie-zubov-v-stambule|zahnbehandlung-in-istanbul|"
-         r"soins-dentaires-a-istanbul)", "dental-tourism"),
-        (r"/(?:privacy|kvkk|konfidencialnost|datenschutz|confidentialite)/?$", "page"),   # aydınlatma metni: sinyal yok
+         r"soins-dentaires-a-istanbul|cure-dentali-istanbul|tratament-dentar-istanbul|tandbehandling-i-istanbul|"
+         r"tandbehandeling-in-istanbul|leczenie-zebow-stambul|lechenie-na-zabi-v-istanbul)", "dental-tourism"),
+        (r"/(?:privacy|kvkk|konfidencialnost|datenschutz|confidentialite|confidentialitate|privatliv|integritet|"
+         r"prywatnosc|poveritelnost)/?$", "page"),   # aydınlatma metni: sinyal yok
         # kalan tek parçalı adresler = niyet sayfaları (akşam / hafta sonu / pazar açık, İngilizce konuşan hekim)
-        (r"^/(?:(?:tr|ru|de|fr)/)?[a-z0-9-]+/?$", "pseo-area"),
+        (r"^/(?:(?:tr|ru|de|fr|it|ro|ar|da|nl|sv|pl|bg)/)?[a-z0-9-]+/?$", "pseo-area"),
     ],
 }
 _COMPILED = {site: [(re.compile(p), t) for p, t in rules] for site, rules in _RULES.items()}

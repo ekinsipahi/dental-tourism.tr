@@ -75,6 +75,60 @@ class EksPageTypeTests(SeededTestCase):
         self.assertIn(PERSONA_READY, page_signal("/de/zahnarzt/bakirkoy/", "eks", "pseo-area")[1])
         self.assertGreaterEqual(page_signal("/fr/urgence-dentaire-istanbul/", "eks", "emergency")[1][PERSONA_URGENCY], 1.0)
 
+    def test_eight_narrow_languages_resolve_page_types_treatments_and_intents(self):
+        """13.12.2026: it / ro / ar / da / nl / sv / pl / bg — dil başına 20 sayfa; adresler yeni sitenin rota tablosundan."""
+        from apps.persona.pages import ext_treatment
+
+        types = {
+            "/it/": "home", "/ro/": "home", "/ar/": "home", "/da/": "home", "/nl/": "home", "/sv/": "home", "/pl/": "home", "/bg/": "home",
+            "/it/trattamenti/": "treatment", "/ro/tratamente/implanturi-dentare/": "treatment", "/ar/treatments/dental-implants/": "treatment",
+            "/da/behandlinger/rodbehandling/": "treatment", "/nl/behandelingen/tanden-bleken/": "treatment",
+            "/sv/behandlingar/rotfyllning/": "treatment", "/pl/leczenie/korony-cyrkonowe/": "treatment", "/bg/lechenie/zabni-implanti/": "treatment",
+            "/it/dentista/sisli/": "pseo-area", "/ro/dentist/taksim/": "pseo-area", "/ar/dentist/sultanahmet/": "pseo-area",
+            "/da/tandlaege/sisli/": "pseo-area", "/nl/tandarts/taksim/": "pseo-area", "/sv/tandlakare/sultanahmet/": "pseo-area",
+            "/pl/dentysta/sisli/": "pseo-area", "/bg/zabolekar/taksim/": "pseo-area",
+            "/it/dentisti/": "doctor", "/ro/medici/": "doctor", "/ar/dentists/": "doctor", "/da/tandlaeger/": "doctor",
+            "/nl/tandartsen/": "doctor", "/sv/tandlakarna/": "doctor", "/pl/dentysci/": "doctor", "/bg/zabolekari/": "doctor",
+            "/it/contatti/": "contact", "/ro/contact/": "contact", "/da/kontakt/": "contact", "/bg/kontakti/": "contact",
+            "/it/dentista-urgenze-istanbul/": "emergency", "/ro/dentist-urgente-istanbul/": "emergency",
+            "/ar/emergency-dentist-istanbul/": "emergency", "/da/akut-tandlaege-istanbul/": "emergency",
+            "/nl/spoed-tandarts-istanbul/": "emergency", "/sv/akut-tandlakare-istanbul/": "emergency",
+            "/pl/dentysta-pilnie-stambul/": "emergency", "/bg/speshen-zabolekar-istanbul/": "emergency",
+            "/it/cure-dentali-istanbul/": "dental-tourism", "/ro/tratament-dentar-istanbul/": "dental-tourism",
+            "/da/tandbehandling-i-istanbul/": "dental-tourism", "/nl/tandbehandeling-in-istanbul/": "dental-tourism",
+            "/sv/tandbehandling-i-istanbul/": "dental-tourism", "/pl/leczenie-zebow-stambul/": "dental-tourism",
+            "/bg/lechenie-na-zabi-v-istanbul/": "dental-tourism",
+            "/it/privacy/": "page", "/ro/confidentialitate/": "page", "/da/privatliv/": "page", "/sv/integritet/": "page",
+            "/pl/prywatnosc/": "page", "/bg/poveritelnost/": "page",
+            "/it/dentista-domenica-istanbul/": "pseo-area", "/pl/dentysta-angielski-stambul/": "pseo-area",
+        }
+        for path, kind in types.items():
+            self.assertEqual(page_type_for("eks", path), kind, path)
+        treatments = {
+            "/it/trattamenti/impianti-dentali/": "dental-implants", "/it/trattamenti/devitalizzazione/": "root-canal-treatment",
+            "/it/trattamenti/estrazione-dente-del-giudizio/": "oral-surgery", "/it/trattamenti/sbiancamento-dentale/": "teeth-whitening",
+            "/it/trattamenti/faccette-in-composito/": "composite-veneers", "/ro/tratamente/fatete-compozit/": "composite-veneers",
+            "/ro/tratamente/extractie-masea-de-minte/": "oral-surgery", "/ro/tratamente/albire-dentara/": "teeth-whitening",
+            "/da/behandlinger/kompositfacader/": "composite-veneers", "/da/behandlinger/rodbehandling/": "root-canal-treatment",
+            "/da/behandlinger/fjernelse-af-visdomstand/": "oral-surgery", "/da/behandlinger/tandblegning/": "teeth-whitening",
+            "/nl/behandelingen/wortelkanaalbehandeling/": "root-canal-treatment", "/nl/behandelingen/verstandskies-trekken/": "oral-surgery",
+            "/nl/behandelingen/tanden-bleken/": "teeth-whitening", "/sv/behandlingar/rotfyllning/": "root-canal-treatment",
+            "/sv/behandlingar/utdragning-av-visdomstand/": "oral-surgery", "/sv/behandlingar/tandblekning/": "teeth-whitening",
+            "/pl/leczenie/korony-cyrkonowe/": "zirconia-crowns", "/pl/leczenie/licowki-kompozytowe/": "composite-veneers",
+            "/pl/leczenie/usuwanie-zebow-madrosci/": "oral-surgery", "/pl/leczenie/wybielanie-zebow/": "teeth-whitening",
+            "/bg/lechenie/tsirkonievi-koroni/": "zirconia-crowns", "/bg/lechenie/izvazhdane-na-zub-mudrets/": "oral-surgery",
+            "/bg/lechenie/izbelvane-na-zabi/": "teeth-whitening", "/bg/lechenie/kompozitni-faseti/": "composite-veneers",
+        }
+        for path, key in treatments.items():
+            self.assertEqual(ext_treatment(path), key, path)
+        for path in ("/it/dentista-aperto-sera-istanbul/", "/ro/dentist-weekend-istanbul/", "/da/sondag-tandlaege-istanbul/",
+                     "/nl/tandarts-avond-open-istanbul/", "/sv/tandlakare-helg-istanbul/", "/pl/dentysta-niedziela-stambul/",
+                     "/bg/vecheren-zabolekar-istanbul/", "/ar/dentist-open-late-istanbul/"):
+            self.assertGreaterEqual(page_signal(path, "eks", "pseo-area")[1][PERSONA_URGENCY], 1.0, path)
+        for path in ("/it/dentista-inglese-istanbul/", "/nl/tandarts-istanbul-engels/", "/bg/zabolekar-s-angliyski-istanbul/",
+                     "/ar/english-speaking-dentist-istanbul/"):
+            self.assertIn(PERSONA_TRUST, page_signal(path, "eks", "pseo-area")[1], path)
+
     def test_older_sites_keep_their_page_types(self):
         self.assertEqual(page_type_for("drd", "/en/dentist/sisli/nisantasi"), "pseo-area")
         self.assertEqual(page_type_for("drd", "/hizmetler/implant"), "treatment")
