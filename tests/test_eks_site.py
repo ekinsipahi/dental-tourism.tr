@@ -175,6 +175,38 @@ class EksBeaconTests(SeededTestCase):
         s = VisitorSession.objects.get(session_key=f"eks:{SID}")
         self.assertEqual((s.site, s.language_code, s.whatsapp_clicks), ("eks", "tr", 1))
 
+    def test_clicked_buttons_turn_into_a_persona_with_evidence(self):
+        """Acil sayfası + bölge sayfası + WhatsApp ve telefon tıklaması: merkez bu ziyaretçiye persona çıkarır ve kanıtını yazar."""
+        from apps.persona.models import VisitorSession as PersonaSession
+        from apps.tracking.models import ContactClick, VisitorSession
+
+        c = Client()
+        for url, kind in (("/tr/acil-dis-hekimi/", "emergency"), ("/tr/dis-hekimi/bakirkoy/", "pseo-area")):
+            _post(c, "/api/t/pageview/", {"site": "eks", "vid": VID, "sid": SID, "url": "https://ekinsipahi.com.tr" + url,
+                                           "page_type": kind, "referrer": "https://www.google.com/"})
+        r = _post(c, "/api/t/event/", {"site": "eks", "vid": VID, "sid": SID, "events": [
+            {"event_type": "whatsapp_click", "data": {"element": "whatsapp", "position": "hero"}, "page_url": "/tr/dis-hekimi/bakirkoy/"},
+            {"event_type": "phone_click", "data": {"element": "phone", "position": "sticky"}, "page_url": "/tr/dis-hekimi/bakirkoy/"}]})
+        self.assertEqual(r.status_code, 200)
+        p = PersonaSession.objects.get(session_key=f"eks:{SID}")
+        self.assertEqual((p.site, p.whatsapp_clicks, p.phone_clicks, p.assigned_persona), ("eks", 1, 1, PERSONA_READY))
+        self.assertGreater(p.persona_confidence, 0.5)
+        self.assertGreaterEqual(p.page_scores[PERSONA_URGENCY], 1.0)
+        labels = " | ".join(e["l"] for e in p.evidence)
+        self.assertIn("WhatsApp", labels)
+        self.assertIn("Telefonu", labels)
+        s = VisitorSession.objects.get(session_key=f"eks:{SID}")
+        self.assertEqual((s.traffic_source, s.landing_page), ("google_organic", "/tr/acil-dis-hekimi/"))
+        self.assertEqual(ContactClick.objects.filter(session=s).count(), 2)   # yönetimde "İletişim tıklamaları" listesi
+
+    def test_netlify_address_is_accepted_until_the_domain_is_connected(self):
+        from apps.tracking.models import VisitorSession
+
+        r = _post(Client(), "/api/t/pageview/", {"site": "eks", "vid": VID, "sid": SID, "url": "https://dtekinsipahi.netlify.app/tr/"},
+                  origin="https://dtekinsipahi.netlify.app")
+        self.assertEqual(r.status_code, 200)
+        self.assertEqual(VisitorSession.objects.get(session_key=f"eks:{SID}").language_code, "tr")
+
     def test_admin_lists_the_site(self):
         from django.contrib.auth import get_user_model
 
