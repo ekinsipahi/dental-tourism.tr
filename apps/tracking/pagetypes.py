@@ -60,6 +60,7 @@ _RULES = {
         (r"/(?:emergency-dentist|acil-dis-hekimi|srochnyj-stomatolog|zahnschmerzen-zahnarzt|urgence-dentaire)", "emergency"),
         (r"/(?:dental-treatment-in-istanbul|yurt-disindan-gelenler|lechenie-zubov-v-stambule|zahnbehandlung-in-istanbul|"
          r"soins-dentaires-a-istanbul)", "dental-tourism"),
+        (r"/(?:privacy|kvkk|konfidencialnost|datenschutz|confidentialite)/?$", "page"),   # aydınlatma metni: sinyal yok
         # kalan tek parçalı adresler = niyet sayfaları (akşam / hafta sonu / pazar açık, İngilizce konuşan hekim)
         (r"^/(?:(?:tr|ru|de|fr)/)?[a-z0-9-]+/?$", "pseo-area"),
     ],

@@ -36,6 +36,8 @@ class EksPageTypeTests(SeededTestCase):
             "/fr/urgence-dentaire-istanbul/": "emergency",
             "/dental-treatment-in-istanbul/": "dental-tourism", "/ru/lechenie-zubov-v-stambule/": "dental-tourism",
             "/fr/soins-dentaires-a-istanbul/": "dental-tourism", "/tr/yurt-disindan-gelenler/": "dental-tourism",
+            "/privacy/": "page", "/tr/kvkk/": "page", "/ru/konfidencialnost/": "page", "/de/datenschutz/": "page",
+            "/fr/confidentialite/": "page",
             "/weekend-dentist-istanbul/": "pseo-area", "/de/zahnarzt-sonntag-istanbul/": "pseo-area",
             "/ru/stomatolog-vecherom-stambul/": "pseo-area", "/fr/dentiste-istanbul-anglais/": "pseo-area",
         }
@@ -47,6 +49,8 @@ class EksPageTypeTests(SeededTestCase):
         self.assertEqual(page_type_for("eks", "/de/zahnarzt/bakirkoy/", "pseo-area"), "pseo-area")
         self.assertEqual(page_type_for("eks", "/emergency-dentist-istanbul/", "emergency"), "emergency")
         self.assertEqual(page_type_for("eks", "/something-new/", "other"), "pseo-area")   # anlamsız ipucu → yol kuralı
+        self.assertEqual(page_type_for("eks", "/tr/kvkk/", "page"), "page")
+        self.assertEqual(page_signal("/tr/kvkk/", "eks", "page")[1], {})
 
     def test_treatment_pages_map_to_canonical_treatments(self):
         cases = {
