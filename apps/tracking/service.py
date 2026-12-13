@@ -77,10 +77,21 @@ def _detect_traffic_source(request) -> dict:
     utm_source = params.get("utm_source", "").lower()
     utm_medium = params.get("utm_medium", "").lower()
 
+    # gclid'siz Google Ads tıklaması: iOS'ta gclid yerine gbraid / wbraid gelir, bazı tarayıcılar gclid'i siler.
+    # Reklamın son URL ekindeki utm_source=google&utm_medium=cpc kampanyayı / reklam grubunu / kelimeyi yine taşır.
+    if params.get("gbraid") or params.get("wbraid") or ("google" in utm_source and "cpc" in utm_medium):
+        return {
+            "traffic_source": TrafficSource.GOOGLE_ADS,
+            "google_campaign": params.get("utm_campaign", ""),
+            "google_adgroup":  params.get("utm_content", ""),
+            "google_keyword":  params.get("utm_term", ""),
+            "google_matchtype": params.get("matchtype", ""),
+            "google_network":   params.get("network", ""),
+            **{f"utm_{k}": params.get(f"utm_{k}", "") for k in ["source", "medium", "campaign", "content", "term"]},
+        }
+
     if utm_source:
-        if "google" in utm_source and "cpc" in utm_medium:
-            source = TrafficSource.GOOGLE_ADS
-        elif utm_source in ["facebook", "instagram", "meta"] or "fb" in utm_source:
+        if utm_source in ["facebook", "instagram", "meta"] or "fb" in utm_source:
             source = TrafficSource.META_ADS
         elif utm_medium == "email":
             source = TrafficSource.EMAIL
@@ -349,14 +360,16 @@ def _maybe_increment_session(request, session):
         session.session_count += 1
         # Yeni traffic source var mı?
         source_data = _detect_traffic_source(request)
-        if source_data.get("gclid") or source_data.get("fbclid"):
-            # Paid source gelmiş — güncelle
+        fields = {"session_count", "last_seen"}
+        if source_data.get("gclid") or source_data.get("fbclid") or source_data.get("traffic_source") == "google_ads":
+            # Paid source gelmiş — güncelle (kampanya / reklam grubu / kelime dahil)
             for key, val in source_data.items():
                 if val and hasattr(session, key):
                     setattr(session, key, val)
+                    fields.add(key)
             session.traffic_source = source_data["traffic_source"]
-        session.save(update_fields=["session_count", "last_seen", "traffic_source",
-                                     "gclid", "fbclid", "utm_source", "utm_campaign"])
+            fields.add("traffic_source")
+        session.save(update_fields=sorted(fields))
 
 
 def _create_session(request, session_key: str, site: str = "dt") -> "VisitorSession":
@@ -720,3 +733,33 @@ def create_lead(request, *, name="", phone="", email="", message="", page="", la
         except Exception:  # noqa: BLE001
             logger.exception("lead mail failed")
     return lead
+
+
+def lead_from_click(event):
+    """İletişim tıklamasından (telefon / WhatsApp / form) hasta kaydı: tıklamanın oturumundaki kaynak bilgisi
+    (gclid, kampanya, reklam grubu, kelime) Lead'e kopyalanır — "bu hasta hangi reklamdan geldi" sorusunun kaydı.
+    Aynı oturum + aynı kanal için ikinci kayıt açılmaz. Döner: (lead, yeni_mi)."""
+    from .models import Lead, TrackingEvent
+
+    s = event.session
+    source = {TrackingEvent.WHATSAPP_CLICK: Lead.SOURCE_WHATSAPP, TrackingEvent.FORM_SUBMIT: Lead.SOURCE_FORM,
+              TrackingEvent.BOOKING_STEP: Lead.SOURCE_BOOKING}.get(event.event_type, Lead.SOURCE_PHONE)
+    old = Lead.objects.filter(session=s, source=source).first()
+    if old:
+        return old, False
+    when = timezone.localtime(event.timestamp).strftime("%d.%m.%Y %H:%M")
+    parts = [f"Tıklama: {when}", f"buton: {event.label}" if event.label else "",
+             f"reklam grubu: {s.google_adgroup or s.utm_content}" if (s.google_adgroup or s.utm_content) else "",
+             f"kelime: {s.google_keyword or s.utm_term}" if (s.google_keyword or s.utm_term) else "",
+             f"eşleme: {s.google_matchtype}" if s.google_matchtype else ""]
+    lead = Lead.objects.create(
+        session=s, site=s.site, source=source, status=Lead.STATUS_CONTACTED, contacted_at=event.timestamp,
+        page=(event.page_url or s.landing_page or "")[:500], language=(event.language or "")[:10],
+        persona=event.persona or "", mind=event.mind or "", mindset=event.mindset or {},
+        traffic_source=s.traffic_source or "", gclid=s.gclid or "", fbclid=s.fbclid or "",
+        utm_campaign=(s.google_campaign or s.utm_campaign or "")[:255], utm_source=s.utm_source or "",
+        device_type=s.device_type or "", ip_country=s.ip_country or "", ip_city=s.ip_city or "",
+        currency="TRY", notes=" · ".join(x for x in parts if x),
+    )
+    s.mark_lead()
+    return lead, True

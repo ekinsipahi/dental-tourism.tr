@@ -534,7 +534,7 @@ class ContactClickAdmin(admin.ModelAdmin):
                      "session__gclid", "page_url", "label"]
     date_hierarchy = "timestamp"
     list_per_page = 100
-    actions = ["export_csv"]
+    actions = ["open_lead", "export_csv"]
 
     def has_add_permission(self, request):
         return False
@@ -591,10 +591,11 @@ class ContactClickAdmin(admin.ModelAdmin):
     def source(self, o):
         s = o.session
         label, color = _SRC.get(s.traffic_source, (s.traffic_source or "?", "#666"))
-        detail = s.google_keyword or s.utm_term or s.google_campaign or s.utm_campaign or (
-            "gclid" if s.gclid else "") or (s.referrer_url or "")[:40]
+        ad = " › ".join(x for x in (s.google_campaign or s.utm_campaign, s.google_adgroup or s.utm_content,
+                                    s.google_keyword or s.utm_term) if x)
+        detail = ad or ("gclid" if s.gclid else "") or (s.referrer_url or "")[:40]
         return format_html('<span style="color:{};font-weight:600">{}</span><br><span style="color:#888">{}</span>',
-                           color, label, detail[:50])
+                           color, label, detail[:90])
 
     @admin.display(description="Site / sayfa", ordering="session__site")
     def page(self, o):
@@ -604,6 +605,17 @@ class ContactClickAdmin(admin.ModelAdmin):
     def persona_stage(self, o):
         return format_html("{}<br><span style='color:#888'>{} · {}</span>", o.persona or "—", o.stage or "",
                            (o.language or "").upper())
+
+    @admin.action(description="🧾 Hasta kaydı aç — arayan / yazan kişi bu tıklamaydı (reklam bilgisi kayda geçer)")
+    def open_lead(self, request, queryset):
+        from .service import lead_from_click
+
+        made = had = 0
+        for o in queryset.select_related("session"):
+            _, created = lead_from_click(o)
+            made, had = made + created, had + (not created)
+        self.message_user(request, f"{made} hasta kaydı açıldı, {had} tıklamanın kaydı zaten vardı. Durumu "
+                                   f"(randevu / tedavi oldu) ve tutarı Leads listesinden işleyin.")
 
     @admin.action(description="⬇️ CSV olarak indir")
     def export_csv(self, request, queryset):
@@ -620,7 +632,8 @@ class ContactClickAdmin(admin.ModelAdmin):
         w = csv.writer(resp)
         w.writerow(["zaman", "site", "eylem", "buton", "yer", "ziyaretci_id", "ziyaret_no", "ip", "ulke", "sehir", "bolge",
                     "saglayici", "cihaz", "marka", "model", "isletim_sistemi", "tarayici", "kaynak", "anahtar_kelime",
-                    "kampanya", "gclid", "sayfa", "persona", "asama", "dil", "aklindaki", "aklindaki_detay"])
+                    "kampanya", "gclid", "sayfa", "persona", "asama", "dil", "aklindaki", "aklindaki_detay",
+                    "reklam_grubu", "esleme_turu"])
         for o in queryset.select_related("session"):
             s = o.session
             w.writerow([timezone.localtime(o.timestamp).strftime("%Y-%m-%d %H:%M:%S"), o.session.site, o.event_type, o.label, o.position,
@@ -628,7 +641,8 @@ class ContactClickAdmin(admin.ModelAdmin):
                         s.device_type, s.device_brand, s.device_model, f"{s.os_name} {s.os_version}".strip(),
                         f"{s.browser_name} {s.browser_version}".strip(), s.traffic_source,
                         s.google_keyword or s.utm_term, s.google_campaign or s.utm_campaign, s.gclid or "",
-                        site_url(o.session.site, o.page_url), o.persona, o.stage, o.language, o.mind, describe(o.mindset)])
+                        site_url(o.session.site, o.page_url), o.persona, o.stage, o.language, o.mind, describe(o.mindset),
+                        s.google_adgroup or s.utm_content, s.google_matchtype])
         return resp
 
 
@@ -636,6 +650,7 @@ class ContactClickAdmin(admin.ModelAdmin):
 class SocialClickAdmin(ContactClickAdmin):
     """Instagram / YouTube / yol tarifi / e-posta — iletişim listesinden ayrı (iletişim sayılmaz)."""
     list_filter = ["event_type", SessionSiteFilter, "session__ip_country", "session__device_type", "session__traffic_source", "position"]
+    actions = ["export_csv"]
 
 
 
