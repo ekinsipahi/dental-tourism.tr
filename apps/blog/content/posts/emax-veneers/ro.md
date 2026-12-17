@@ -1,30 +1,30 @@
 ---
 title: "Fațete e.max: când le alegem și când este mai bun zirconiul"
 slug: fatete-emax
-excerpt: "E.max este o ceramică pe bază de sticlă, cu o estetică excelentă, dar mai fragilă decât zirconiul. Îl alegem pentru pacienții care mănâncă alimente mai moi și nu împing maxilarul inferior înainte; pentru cei care își încleștează sau scrâșnesc dinții, preferăm zirconiul. Se pregătește aproximativ 0,5 mm din suprafața dintelui."
+excerpt: "E.max este o ceramică pe bază de sticlă, cu o estetică excelentă; zirconiul este mai dur. Îl alegem pentru pacienții care mănâncă alimente mai moi și nu împing maxilarul inferior înainte; pentru cei care își încleștează sau scrâșnesc dinții, preferăm zirconiul. Se pregătește aproximativ 0,5 mm din suprafața dintelui."
 meta_title: "Fațete e.max: când să le alegeți în locul zirconiului"
-meta_description: "Fațetele e.max arată excelent, dar sunt mai fragile decât zirconiul. Cui i se potrivesc, cine ar trebui să aleagă zirconiu și cât din dinte se pregătește."
+meta_description: "Fațetele e.max arată excelent; zirconiul este mai dur. Cui i se potrivesc, cine ar trebui să aleagă zirconiu și cât din dinte se pregătește."
 focus_keyword: fațete e.max
 featured_image_alt: "Dr. Dt. Devrim Biriken Sipahi lucrând, Istanbul"
 faq:
   - q: "Faceți fațete e.max?"
     a: "Da. Alegem e.max pentru pacienții care mănâncă alimente mai moi și nu au un obicei protruziv; pentru majoritatea celorlalți pacienți preferăm zirconiul monolitic."
   - q: "Care este mai rezistent, e.max sau zirconiul?"
-    a: "Zirconiul este mai dur și mai durabil. E.max este mai fragil și se poate crăpa."
+    a: "Zirconiul este mai dur și mai durabil. Ceramicile cele mai predispuse la ciobire sunt cele stratificate; e.max monolitic și zirconiul monolitic arată în studii rezultate similare la cinci ani."
   - q: "Poate o persoană care scrâșnește din dinți să aibă fațete e.max?"
     a: "Pentru pacienții care își încleștează sau scrâșnesc dinții preferăm zirconiul."
   - q: "Cât din dinte este îndepărtat pentru fațetele e.max?"
     a: "Aproximativ 0,5 mm din suprafața dintelui, mai puțin de 1 mm. Lamelele din compozit și bondingul se fac fără șlefuirea dinților."
   - q: "Ce este un obicei protruziv?"
-    a: "Glisarea maxilarului inferior înainte și încărcarea cu el a dinților din față. Împreună cu mușcatul alimentelor dure cu dinții din față, acesta solicită o ceramică pe bază de sticlă, care se rupe mai ușor."
+    a: "Glisarea maxilarului inferior înainte și încărcarea cu el a dinților din față. Împreună cu mușcatul alimentelor dure cu dinții din față, acesta solicită o ceramică pe bază de sticlă."
 ---
 ## Răspunsul scurt
 
-E.max este o ceramică pe bază de sticlă. Oferă un rezultat estetic excelent, dar este mai fragilă decât zirconiul și se poate crăpa. Facem e.max, dar pentru majoritatea pacienților preferăm zirconiul monolitic. Alegem e.max pentru pacienții care mănâncă alimente mai moi și nu au un obicei protruziv, adică nu glisează maxilarul inferior înainte încărcând dinții din față. Pentru pacienții care își încleștează sau scrâșnesc dinții, preferăm zirconiul. La fațetele e.max îndepărtăm aproximativ 0,5 mm din suprafața dintelui, mai puțin de 1 mm.
+E.max este o ceramică pe bază de sticlă. Oferă un rezultat estetic excelent; zirconiul este mai dur. Facem e.max, dar pentru majoritatea pacienților preferăm zirconiul monolitic. Alegem e.max pentru pacienții care mănâncă alimente mai moi și nu au un obicei protruziv, adică nu glisează maxilarul inferior înainte încărcând dinții din față. Pentru pacienții care își încleștează sau scrâșnesc dinții, preferăm zirconiul. La fațetele e.max îndepărtăm aproximativ 0,5 mm din suprafața dintelui, mai puțin de 1 mm.
 
 **Puncte principale**
 
-- E.max: o ceramică pe bază de sticlă, cu estetică excelentă, dar mai fragilă; se poate crăpa.
+- E.max: o ceramică pe bază de sticlă, cu estetică excelentă; nu la fel de dură ca zirconiul.
 - Zirconiu: dur și durabil.
 - E.max se potrivește pacienților care mănâncă alimente mai moi și nu au obicei protruziv.
 - Încleștare sau scrâșnit: preferăm zirconiul.
@@ -33,11 +33,11 @@ E.max este o ceramică pe bază de sticlă. Oferă un rezultat estetic excelent,
 
 ## Ce este e.max?
 
-E.max este o ceramică pe bază de sticlă folosită pentru fațete și coroane. Punctul ei forte este aspectul: dă un rezultat estetic foarte bun. Punctul ei slab este că este mai fragilă decât zirconiul și se poate crăpa. Zirconiul, prin comparație, este dur și durabil.
+E.max este o ceramică pe bază de sticlă folosită pentru fațete și coroane. Punctul ei forte este aspectul: dă un rezultat estetic foarte bun. Zirconiul, prin comparație, este dur și durabil. Ceramicile cele mai predispuse la ciobire sunt cele stratificate, cu porțelan aplicat deasupra. Într-o analiză din 2026, 98,5% dintre coroanele monolitice din ceramică pe bază de sticlă și 96,8% dintre cele monolitice din zirconiu erau încă la locul lor după cinci ani (Pjetursson et al., International Journal of Prosthodontics, 2026).
 
 ## Pentru cine sunt fațetele e.max?
 
-Alegem e.max pentru pacienții care mănâncă alimente mai moi și nu au un obicei protruziv. Un obicei protruziv înseamnă glisarea maxilarului inferior înainte și încărcarea cu el a dinților din față. Acest obicei, ca și mușcatul alimentelor dure cu dinții din față, solicită o ceramică pe bază de sticlă, care se rupe mai ușor.
+Alegem e.max pentru pacienții care mănâncă alimente mai moi și nu au un obicei protruziv. Un obicei protruziv înseamnă glisarea maxilarului inferior înainte și încărcarea cu el a dinților din față. Acest obicei, ca și mușcatul alimentelor dure cu dinții din față, solicită o ceramică pe bază de sticlă.
 
 Pentru pacienții care își încleștează sau scrâșnesc dinții preferăm zirconiul din același motiv. Cum recunoaștem și tratăm încleștarea găsiți în [gutiera pentru bruxism](/ro/blog/decizii-de-tratament/gutiera-pentru-bruxism/).
 

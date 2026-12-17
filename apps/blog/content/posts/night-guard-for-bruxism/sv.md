@@ -58,7 +58,7 @@ Det andra är vad som händer med de andra musklerna. När massetermuskeln förs
 
 ## Kronor och fasader om du gnisslar tänder
 
-Sammanbitning och tandgnissling spelar roll vid val av material. E.max, en glaskeramik, ser utmärkt ut men är sprödare än zirkonia. För patienter som biter ihop eller gnisslar tänder föredrar vi zirkonia. Vi förklarar valet i [e.max-fasader: när vi väljer dem, och när zirkonia är bättre](/sv/blog/behandlingsval/emax-fasader/). Tandgnissling kan också spela en roll vid [tandköttsrecession](/sv/blog/behandlingsval/tandkottsrecession-behandling/).
+Sammanbitning och tandgnissling spelar roll vid val av material. E.max, en glaskeramik, ser utmärkt ut, men zirkonia är hårdare. För patienter som biter ihop eller gnisslar tänder föredrar vi zirkonia. Vi förklarar valet i [e.max-fasader: när vi väljer dem, och när zirkonia är bättre](/sv/blog/behandlingsval/emax-fasader/). Tandgnissling kan också spela en roll vid [tandköttsrecession](/sv/blog/behandlingsval/tandkottsrecession-behandling/).
 
 ## Om du kommer från utlandet
 

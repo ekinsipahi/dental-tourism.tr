@@ -58,7 +58,7 @@ De tweede is wat er met de andere spieren gebeurt. Wanneer de masseter is verzwa
 
 ## Kronen en veneers als u knarst
 
-Klemmen en knarsen zijn van belang bij de keuze van het materiaal. E.max, een glaskeramiek, ziet er uitstekend uit maar is brosser dan zirkonia. Bij patiënten die klemmen of knarsen geven wij de voorkeur aan zirkonia. Wij leggen de keuze uit in [e.max veneers: wanneer wij ze kiezen, en wanneer zirkonia beter is](/nl/blog/behandelkeuzes/emax-facings-of-zirkonia/). Knarsen kan ook een rol spelen bij [terugtrekkend tandvlees](/nl/blog/behandelkeuzes/terugtrekkend-tandvlees-behandeling/).
+Klemmen en knarsen zijn van belang bij de keuze van het materiaal. E.max, een glaskeramiek, ziet er uitstekend uit, maar zirkonia is harder. Bij patiënten die klemmen of knarsen geven wij de voorkeur aan zirkonia. Wij leggen de keuze uit in [e.max veneers: wanneer wij ze kiezen, en wanneer zirkonia beter is](/nl/blog/behandelkeuzes/emax-facings-of-zirkonia/). Knarsen kan ook een rol spelen bij [terugtrekkend tandvlees](/nl/blog/behandelkeuzes/terugtrekkend-tandvlees-behandeling/).
 
 ## Als u uit het buitenland komt
 

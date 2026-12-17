@@ -58,7 +58,7 @@ Den anden er, hvad der sker med de andre muskler. Når masseteren svækkes, kan 
 
 ## Kroner og facader, hvis du skærer tænder
 
-Sammenbidning og tænderskæren har betydning for valget af materiale. E.max, en glaskeramik, ser fremragende ud, men er mere skrøbelig end zirkonia. Til patienter, der bider sammen eller skærer tænder, foretrækker vi zirkonia. Vi forklarer valget i [e.max-facader: hvornår vi vælger dem, og hvornår zirkonia er bedre](/da/blog/behandlingsvalg/emax-facader/). Tænderskæren kan også spille en rolle ved [tandkødsrecession](/da/blog/behandlingsvalg/tandkoedsrecession-behandling/).
+Sammenbidning og tænderskæren har betydning for valget af materiale. E.max, en glaskeramik, ser fremragende ud, men zirkonia er hårdere. Til patienter, der bider sammen eller skærer tænder, foretrækker vi zirkonia. Vi forklarer valget i [e.max-facader: hvornår vi vælger dem, og hvornår zirkonia er bedre](/da/blog/behandlingsvalg/emax-facader/). Tænderskæren kan også spille en rolle ved [tandkødsrecession](/da/blog/behandlingsvalg/tandkoedsrecession-behandling/).
 
 ## Hvis du kommer fra udlandet
 

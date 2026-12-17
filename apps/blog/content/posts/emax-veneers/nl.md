@@ -1,30 +1,30 @@
 ---
 title: "E.max veneers: wanneer wij ze kiezen, en wanneer zirkonia beter is"
 slug: emax-facings-of-zirkonia
-excerpt: "E.max is een glaskeramiek met uitstekende esthetiek, maar brosser dan zirkonia. Wij kiezen het voor patiënten die zachter voedsel eten en hun onderkaak niet naar voren schuiven; voor mensen die klemmen of knarsen geven wij de voorkeur aan zirkonia. Ongeveer 0,5 mm van het tandoppervlak wordt voorbereid."
+excerpt: "E.max is een glaskeramiek met uitstekende esthetiek; zirkonia is harder. Wij kiezen het voor patiënten die zachter voedsel eten en hun onderkaak niet naar voren schuiven; voor mensen die klemmen of knarsen geven wij de voorkeur aan zirkonia. Ongeveer 0,5 mm van het tandoppervlak wordt voorbereid."
 meta_title: "E.max veneers of zirkonia: wanneer welke beter is"
-meta_description: "E.max veneers zien er uitstekend uit maar zijn brosser dan zirkonia. Voor wie ze passen, wie beter zirkonia kiest en hoeveel van de tand wordt voorbereid."
+meta_description: "E.max veneers zien er uitstekend uit; zirkonia is harder. Voor wie e.max past, wie beter zirkonia kiest en hoeveel van de tand wordt voorbereid."
 focus_keyword: e.max veneers
 featured_image_alt: "Dr. Dt. Devrim Biriken Sipahi aan het werk, Istanbul"
 faq:
   - q: "Maakt u e.max veneers?"
     a: "Ja. Wij kiezen e.max voor patiënten die zachter voedsel eten en geen voorwaartse kaakgewoonte hebben; voor de meeste andere patiënten geven wij de voorkeur aan monolithische zirkonia."
   - q: "Wat is sterker, e.max of zirkonia?"
-    a: "Zirkonia is harder en duurzamer. E.max is brosser en kan barsten."
+    a: "Zirkonia is harder en duurzamer. De keramiek die het meest gevoelig is voor afbrokkelen is gelaagde keramiek; monolithisch e.max en monolithische zirkonia laten in studies vergelijkbare vijfjaarsresultaten zien."
   - q: "Kan iemand die met de tanden knarst e.max veneers krijgen?"
     a: "Bij patiënten die klemmen of knarsen geven wij de voorkeur aan zirkonia."
   - q: "Hoeveel van de tand wordt voor e.max veneers verwijderd?"
     a: "Ongeveer 0,5 mm van het tandoppervlak, minder dan 1 mm. Composiet-lamina en bonding worden gedaan zonder de tanden af te slijpen."
   - q: "Wat is een voorwaartse kaakgewoonte?"
-    a: "De onderkaak naar voren schuiven en daarmee de voortanden belasten. Samen met het bijten op harde voeding met de voortanden belast dat een glaskeramiek, die sneller breekt."
+    a: "De onderkaak naar voren schuiven en daarmee de voortanden belasten. Samen met het bijten op harde voeding met de voortanden belast dat een glaskeramiek."
 ---
 ## Het korte antwoord
 
-E.max is een glaskeramiek. Het geeft een uitstekend esthetisch resultaat, maar is brosser dan zirkonia en kan barsten. Wij maken e.max, maar geven voor de meeste patiënten de voorkeur aan monolithische zirkonia. Wij kiezen e.max voor patiënten die zachter voedsel eten en geen voorwaartse kaakgewoonte hebben, dat wil zeggen die hun onderkaak niet naar voren schuiven en daarmee de voortanden belasten. Voor patiënten die hun tanden op elkaar klemmen of knarsen, geven wij de voorkeur aan zirkonia. Bij e.max veneers verwijderen wij ongeveer 0,5 mm van het tandoppervlak, minder dan 1 mm.
+E.max is een glaskeramiek. Het geeft een uitstekend esthetisch resultaat; zirkonia is harder. Wij maken e.max, maar geven voor de meeste patiënten de voorkeur aan monolithische zirkonia. Wij kiezen e.max voor patiënten die zachter voedsel eten en geen voorwaartse kaakgewoonte hebben, dat wil zeggen die hun onderkaak niet naar voren schuiven en daarmee de voortanden belasten. Voor patiënten die hun tanden op elkaar klemmen of knarsen, geven wij de voorkeur aan zirkonia. Bij e.max veneers verwijderen wij ongeveer 0,5 mm van het tandoppervlak, minder dan 1 mm.
 
 **Kort samengevat**
 
-- E.max: een glaskeramiek met uitstekende esthetiek, maar brosser; het kan barsten.
+- E.max: een glaskeramiek met uitstekende esthetiek; niet zo hard als zirkonia.
 - Zirkonia: hard en duurzaam.
 - E.max past bij patiënten die zachter voedsel eten en geen voorwaartse kaakgewoonte hebben.
 - Klemmen of knarsen: wij geven de voorkeur aan zirkonia.
@@ -33,11 +33,11 @@ E.max is een glaskeramiek. Het geeft een uitstekend esthetisch resultaat, maar i
 
 ## Wat is e.max?
 
-E.max is een glaskeramiek dat wordt gebruikt voor veneers en kronen. De kracht ervan is het uiterlijk: het geeft een zeer goed esthetisch resultaat. De zwakte is dat het brosser is dan zirkonia en kan barsten. Zirkonia is daarentegen hard en duurzaam.
+E.max is een glaskeramiek dat wordt gebruikt voor veneers en kronen. De kracht ervan is het uiterlijk: het geeft een zeer goed esthetisch resultaat. Zirkonia is daarentegen hard en duurzaam. De keramiek die het meest gevoelig is voor afbrokkelen is gelaagde keramiek, waarbij porselein wordt opgebouwd. In een overzichtsstudie uit 2026 zaten na vijf jaar nog 98,5 % van de monolithische glaskeramische kronen en 96,8 % van de monolithische zirkoniakronen op hun plaats (Pjetursson et al., International Journal of Prosthodontics, 2026).
 
 ## Voor wie zijn e.max veneers?
 
-Wij kiezen e.max voor patiënten die zachter voedsel eten en geen voorwaartse kaakgewoonte hebben. Een voorwaartse kaakgewoonte betekent de onderkaak naar voren schuiven en daarmee de voortanden belasten. Die gewoonte, en het bijten op harde voeding met de voortanden, belasten een glaskeramiek, die sneller breekt.
+Wij kiezen e.max voor patiënten die zachter voedsel eten en geen voorwaartse kaakgewoonte hebben. Een voorwaartse kaakgewoonte betekent de onderkaak naar voren schuiven en daarmee de voortanden belasten. Die gewoonte, en het bijten op harde voeding met de voortanden, belasten een glaskeramiek.
 
 Voor patiënten die hun tanden op elkaar klemmen of knarsen geven wij om dezelfde reden de voorkeur aan zirkonia. Hoe wij klemmen herkennen en behandelen, staat in [bitje tegen tandenknarsen](/nl/blog/behandelkeuzes/bitje-tegen-tandenknarsen/).
 

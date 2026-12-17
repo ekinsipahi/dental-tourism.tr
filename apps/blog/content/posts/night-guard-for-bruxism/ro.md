@@ -58,7 +58,7 @@ Al doilea este ce se întâmplă cu ceilalți mușchi. Când maseterul este slă
 
 ## Coroane și fațete dacă scrâșniți din dinți
 
-Încleștarea și scrâșnitul contează la alegerea materialului. E.max, o ceramică pe bază de sticlă, arată excelent, dar este mai fragil decât zirconiul. Pentru pacienții care își încleștează sau scrâșnesc dinții preferăm zirconiul. Explicăm alegerea în [fațete e.max: când le alegem și când este mai bun zirconiul](/ro/blog/decizii-de-tratament/fatete-emax/). Scrâșnitul poate juca un rol și în [retracția gingivală](/ro/blog/decizii-de-tratament/tratament-retractie-gingivala/).
+Încleștarea și scrâșnitul contează la alegerea materialului. E.max, o ceramică pe bază de sticlă, arată excelent, dar zirconiul este mai dur. Pentru pacienții care își încleștează sau scrâșnesc dinții preferăm zirconiul. Explicăm alegerea în [fațete e.max: când le alegem și când este mai bun zirconiul](/ro/blog/decizii-de-tratament/fatete-emax/). Scrâșnitul poate juca un rol și în [retracția gingivală](/ro/blog/decizii-de-tratament/tratament-retractie-gingivala/).
 
 ## Dacă veniți din străinătate
 

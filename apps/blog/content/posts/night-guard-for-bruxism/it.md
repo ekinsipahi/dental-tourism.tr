@@ -58,7 +58,7 @@ Il secondo è ciò che accade agli altri muscoli. Quando il massetere è indebol
 
 ## Corone e faccette se digrignate i denti
 
-Il serramento e il digrignamento contano nella scelta del materiale. L’e.max, una ceramica vetrosa, ha un aspetto eccellente ma è più fragile della zirconia. Per i pazienti che serrano o digrignano i denti preferiamo la zirconia. Spieghiamo la scelta in [faccette e.max: quando le scegliamo e quando è meglio la zirconia](/it/blog/scelte-di-trattamento/faccette-emax/). Il digrignamento può anche avere un ruolo nella [recessione gengivale](/it/blog/scelte-di-trattamento/trattamento-recessione-gengivale/).
+Il serramento e il digrignamento contano nella scelta del materiale. L’e.max, una ceramica vetrosa, ha un aspetto eccellente, ma la zirconia è più dura. Per i pazienti che serrano o digrignano i denti preferiamo la zirconia. Spieghiamo la scelta in [faccette e.max: quando le scegliamo e quando è meglio la zirconia](/it/blog/scelte-di-trattamento/faccette-emax/). Il digrignamento può anche avere un ruolo nella [recessione gengivale](/it/blog/scelte-di-trattamento/trattamento-recessione-gengivale/).
 
 ## Se venite dall’estero
 

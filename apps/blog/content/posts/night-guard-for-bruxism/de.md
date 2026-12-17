@@ -58,7 +58,7 @@ Der zweite ist, was mit den anderen Muskeln geschieht. Wenn der Masseter geschw�
 
 ## Kronen und Veneers, wenn Sie mit den Zähnen knirschen
 
-Pressen und Knirschen spielen bei der Wahl des Materials eine Rolle. E.max, eine Glaskeramik, sieht hervorragend aus, ist aber spröder als Zirkonoxid. Bei Patienten, die pressen oder knirschen, bevorzugen wir Zirkonoxid. Die Wahl erklären wir in [e.max-Veneers: wann wir sie wählen, und wann Zirkonoxid besser ist](/de/blog/behandlungsentscheidungen/emax-veneers-oder-zirkonoxid/). Knirschen kann auch beim [Zahnfleischrückgang](/de/blog/behandlungsentscheidungen/zahnfleischrueckgang-behandlung/) eine Rolle spielen.
+Pressen und Knirschen spielen bei der Wahl des Materials eine Rolle. E.max, eine Glaskeramik, sieht hervorragend aus, aber Zirkonoxid ist härter. Bei Patienten, die pressen oder knirschen, bevorzugen wir Zirkonoxid. Die Wahl erklären wir in [e.max-Veneers: wann wir sie wählen, und wann Zirkonoxid besser ist](/de/blog/behandlungsentscheidungen/emax-veneers-oder-zirkonoxid/). Knirschen kann auch beim [Zahnfleischrückgang](/de/blog/behandlungsentscheidungen/zahnfleischrueckgang-behandlung/) eine Rolle spielen.
 
 ## Wenn Sie aus dem Ausland kommen
 

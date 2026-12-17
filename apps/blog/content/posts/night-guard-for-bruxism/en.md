@@ -67,7 +67,7 @@ The second is what happens to the other muscles. When the masseter is weakened, 
 
 ## Crowns and veneers if you grind your teeth
 
-Clenching and grinding matter when choosing a material. E.max, a glass ceramic, looks excellent but is more brittle than zirconia. For patients who clench or grind, we prefer zirconia. We explain the choice in [e.max veneers: when we choose them, and when zirconia is better](/blog/treatment-decisions/emax-veneers/). Grinding can also play a part in [receding gums](/blog/treatment-decisions/receding-gums-treatment/).
+Clenching and grinding matter when choosing a material. E.max, a glass ceramic, looks excellent, but zirconia is harder. For patients who clench or grind, we prefer zirconia. We explain the choice in [e.max veneers: when we choose them, and when zirconia is better](/blog/treatment-decisions/emax-veneers/). Grinding can also play a part in [receding gums](/blog/treatment-decisions/receding-gums-treatment/).
 
 ## If you are coming from abroad
 

@@ -58,7 +58,7 @@ El segundo es lo que ocurre con los demás músculos. Cuando se debilita el mase
 
 ## Coronas y carillas si rechina los dientes
 
-El apretamiento y el rechinar importan al elegir el material. El e.max, una cerámica de vidrio, tiene un aspecto excelente pero es más frágil que el zirconio. Para los pacientes que aprietan o rechinan los dientes preferimos el zirconio. Explicamos la elección en [carillas e.max: cuándo las elegimos y cuándo es mejor el zirconio](/es/blog/decisiones-de-tratamiento/carillas-emax/). El rechinar también puede influir en las [encías retraídas](/es/blog/decisiones-de-tratamiento/tratamiento-encias-retraidas/).
+El apretamiento y el rechinar importan al elegir el material. El e.max, una cerámica de vidrio, tiene un aspecto excelente, pero el zirconio es más duro. Para los pacientes que aprietan o rechinan los dientes preferimos el zirconio. Explicamos la elección en [carillas e.max: cuándo las elegimos y cuándo es mejor el zirconio](/es/blog/decisiones-de-tratamiento/carillas-emax/). El rechinar también puede influir en las [encías retraídas](/es/blog/decisiones-de-tratamiento/tratamiento-encias-retraidas/).
 
 ## Si viene desde el extranjero
 

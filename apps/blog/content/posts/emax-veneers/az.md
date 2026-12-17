@@ -1,30 +1,30 @@
 ---
 title: "E.max vinirlər: onları nə vaxt seçirik və nə vaxt sirkonium daha yaxşıdır"
 slug: "emax-vinirler"
-excerpt: "E.max əla estetikaya malik şüşə keramikdir, lakin sirkoniumdan daha kövrəkdir. Onu daha yumşaq qida yeyən və alt çənəsini önə itələməyən pasiyentlər üçün seçirik; dişlərini qıcayan və ya qıcıldadanlar üçün sirkoniumu üstün tuturuq. Dişin səthindən təxminən 0.5 mm hazırlanır."
+excerpt: "E.max əla estetikaya malik şüşə keramikdir; sirkonium daha sərtdir. Onu daha yumşaq qida yeyən və alt çənəsini önə itələməyən pasiyentlər üçün seçirik; dişlərini qıcayan və ya qıcıldadanlar üçün sirkoniumu üstün tuturuq. Dişin səthindən təxminən 0.5 mm hazırlanır."
 meta_title: "E.max vinirlər: sirkonium əvəzinə nə vaxt seçilir"
-meta_description: "E.max vinirlər əla görünür, lakin sirkoniumdan daha kövrəkdir. Kimə uyğundur, kim əvəzinə sirkonium seçməlidir və dişdən nə qədər hazırlanır."
+meta_description: "E.max vinirlər əla görünür; sirkonium daha sərtdir. Kimə uyğundur, kim əvəzinə sirkonium seçməlidir və dişdən nə qədər hazırlanır."
 focus_keyword: "emax viner"
 featured_image_alt: "Dr. Dt. Devrim Biriken Sipahi işdə, İstanbul"
 faq:
   - q: "E.max vinirlər düzəldirsiniz?"
     a: "Bəli. E.max-ı daha yumşaq qida yeyən və önə itələmə vərdişi olmayan pasiyentlər üçün seçirik; digər pasiyentlərin əksəriyyəti üçün monolit sirkoniumu üstün tuturuq."
   - q: "E.max yoxsa sirkonium, hansı daha möhkəmdir?"
-    a: "Sirkonium daha sərt və daha davamlıdır. E.max daha kövrəkdir və çatlaya bilər."
+    a: "Sirkonium daha sərt və daha davamlıdır. Ən çox qopma verən keramikalar laylı olanlardır; tək blok e.max və tək blok sirkonium tədqiqatlarda bir-birinə yaxın beş illik nəticələr göstərir."
   - q: "Dişlərini qıcıldan adam e.max vinirləri ola bilərmi?"
     a: "Dişlərini qıcayan və ya qıcıldadan pasiyentlər üçün sirkoniumu üstün tuturuq."
   - q: "E.max vinirlər üçün dişdən nə qədər götürülür?"
     a: "Dişin səthindən təxminən 0.5 mm, yəni 1 mm-dən az. Kompozit lamina və bondinq dişlər cilalanmadan edilir."
   - q: "Önə itələmə vərdişi nədir?"
-    a: "Alt çənəni önə sürüşdürüb ön dişlərə yük salmaq. Ön dişlərlə bərk qidanı dişləməklə birlikdə bu, daha tez sınmağa meylli olan şüşə keramikə yük verir."
+    a: "Alt çənəni önə sürüşdürüb ön dişlərə yük salmaq. Ön dişlərlə bərk qidanı dişləməklə birlikdə bu, şüşə keramikə yük verir."
 ---
 ## Qısa cavab
 
-E.max şüşə keramikdir. Əla estetik nəticə verir, lakin sirkoniumdan daha kövrəkdir və çatlaya bilər. E.max düzəldirik, lakin pasiyentlərin əksəriyyəti üçün monolit sirkoniumu üstün tuturuq. E.max-ı daha yumşaq qida yeyən və önə itələmə vərdişi olmayan, yəni alt çənəsini önə sürüşdürüb ön dişlərə yük salmayan pasiyentlər üçün seçirik. Dişlərini qıcayan və ya qıcıldadan pasiyentlər üçün sirkoniumu üstün tuturuq. E.max vinirlərdə dişin səthindən təxminən 0.5 mm, yəni 1 mm-dən az götürürük.
+E.max şüşə keramikdir. Əla estetik nəticə verir; sirkonium daha sərtdir. E.max düzəldirik, lakin pasiyentlərin əksəriyyəti üçün monolit sirkoniumu üstün tuturuq. E.max-ı daha yumşaq qida yeyən və önə itələmə vərdişi olmayan, yəni alt çənəsini önə sürüşdürüb ön dişlərə yük salmayan pasiyentlər üçün seçirik. Dişlərini qıcayan və ya qıcıldadan pasiyentlər üçün sirkoniumu üstün tuturuq. E.max vinirlərdə dişin səthindən təxminən 0.5 mm, yəni 1 mm-dən az götürürük.
 
 **Əsas məqamlar**
 
-- E.max: əla estetikalı şüşə keramik, lakin daha kövrək; çatlaya bilər.
+- E.max: əla estetikalı şüşə keramik; sirkonium qədər sərt deyil.
 - Sirkonium: sərt və davamlı.
 - E.max daha yumşaq qida yeyən və önə itələmə vərdişi olmayan pasiyentlərə uyğundur.
 - Qıcamaq və ya qıcırtı: sirkoniumu üstün tuturuq.
@@ -33,11 +33,11 @@ E.max şüşə keramikdir. Əla estetik nəticə verir, lakin sirkoniumdan daha 
 
 ## E.max nədir?
 
-E.max vinirlər və tac üçün istifadə olunan şüşə keramikdir. Gücü onun görünüşündədir: çox yaxşı estetik nəticə verir. Zəifliyi sirkoniumdan daha kövrək olması və çatlaya bilməsidir. Müqayisədə sirkonium sərt və davamlıdır.
+E.max vinirlər və tac üçün istifadə olunan şüşə keramikdir. Gücü onun görünüşündədir: çox yaxşı estetik nəticə verir. Müqayisədə sirkonium sərt və davamlıdır. Ən çox qopma verən keramikalar laylı olanlardır, yəni üzərinə farfor qatı çəkilənlərdir. 2026-cı il icmalında tək blok şüşə keramik tacların 98,5 %-i və tək blok sirkonium tacların 96,8 %-i beş ildən sonra yerində idi (Pjetursson və b., International Journal of Prosthodontics, 2026).
 
 ## E.max vinirlər kimə uyğundur?
 
-E.max-ı daha yumşaq qida yeyən və önə itələmə vərdişi olmayan pasiyentlər üçün seçirik. Önə itələmə vərdişi alt çənəni önə sürüşdürüb ön dişlərə yük salmaq deməkdir. Bu vərdiş və ön dişlərlə bərk qidanı dişləmək daha tez sınmağa meylli olan şüşə keramikə yük verir.
+E.max-ı daha yumşaq qida yeyən və önə itələmə vərdişi olmayan pasiyentlər üçün seçirik. Önə itələmə vərdişi alt çənəni önə sürüşdürüb ön dişlərə yük salmaq deməkdir. Bu vərdiş və ön dişlərlə bərk qidanı dişləmək şüşə keramikə yük verir.
 
 Dişlərini qıcayan və ya qıcıldadan pasiyentlər üçün eyni səbəbdən sirkoniumu üstün tuturuq. Qıcamağı necə tanıdığımızı və müalicə etdiyimizi [diş qıcırtısı üçün gecə qoruyucusu](/az/blog/mualice-secimi/gece-qoruyucu-kapa-qicirtisi/) yazısında görə bilərsiniz.
 

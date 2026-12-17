@@ -1,30 +1,30 @@
 ---
 title: "E.max-Veneers: wann wir sie wählen, und wann Zirkonoxid besser ist"
 slug: emax-veneers-oder-zirkonoxid
-excerpt: "E.max ist eine Glaskeramik mit hervorragender Ästhetik, aber spröder als Zirkonoxid. Wir wählen sie für Patienten, die weichere Kost essen und den Unterkiefer nicht nach vorn schieben; bei Patienten, die pressen oder knirschen, bevorzugen wir Zirkonoxid. Etwa 0,5 mm der Zahnoberfläche werden präpariert."
+excerpt: "E.max ist eine Glaskeramik mit hervorragender Ästhetik; Zirkonoxid ist härter. Wir wählen sie für Patienten, die weichere Kost essen und den Unterkiefer nicht nach vorn schieben; bei Patienten, die pressen oder knirschen, bevorzugen wir Zirkonoxid. Etwa 0,5 mm der Zahnoberfläche werden präpariert."
 meta_title: "E.max-Veneers oder Zirkonoxid: wann welches besser ist"
-meta_description: "E.max-Veneers sehen hervorragend aus, sind aber spröder als Zirkonoxid. Für wen sie passen, wer Zirkonoxid wählen sollte und wie viel präpariert wird."
+meta_description: "E.max-Veneers sehen hervorragend aus; Zirkonoxid ist härter. Für wen e.max passt, wer Zirkonoxid wählen sollte und wie viel präpariert wird."
 focus_keyword: e.max Veneers
 featured_image_alt: "Dr. Dt. Devrim Biriken Sipahi bei der Arbeit, Istanbul"
 faq:
   - q: "Fertigen Sie e.max-Veneers an?"
     a: "Ja. Wir wählen e.max für Patienten, die weichere Kost essen und keine Vorschubgewohnheit haben; für die meisten anderen Patienten bevorzugen wir monolithisches Zirkonoxid."
   - q: "Was ist stärker, e.max oder Zirkonoxid?"
-    a: "Zirkonoxid ist härter und haltbarer. E.max ist spröder und kann brechen."
+    a: "Zirkonoxid ist härter und haltbarer. Am anfälligsten für Abplatzungen sind geschichtete Keramiken; einteiliges e.max und einteiliges Zirkonoxid zeigen in Studien ähnliche Fünfjahresergebnisse."
   - q: "Kann jemand, der mit den Zähnen knirscht, e.max-Veneers bekommen?"
     a: "Bei Patienten, die pressen oder knirschen, bevorzugen wir Zirkonoxid."
   - q: "Wie viel vom Zahn wird für e.max-Veneers abgetragen?"
     a: "Etwa 0,5 mm der Zahnoberfläche, weniger als 1 mm. Komposit-Lamina und Bonding werden ohne Beschleifen der Zähne durchgeführt."
   - q: "Was ist eine Vorschubgewohnheit?"
-    a: "Den Unterkiefer nach vorn zu schieben und damit die Frontzähne zu belasten. Zusammen mit dem Beißen harter Nahrung mit den Frontzähnen beansprucht das eine Glaskeramik, die eher bricht."
+    a: "Den Unterkiefer nach vorn zu schieben und damit die Frontzähne zu belasten. Zusammen mit dem Beißen harter Nahrung mit den Frontzähnen beansprucht das eine Glaskeramik."
 ---
 ## Die kurze Antwort
 
-E.max ist eine Glaskeramik. Sie liefert ein hervorragendes ästhetisches Ergebnis, ist aber spröder als Zirkonoxid und kann brechen. Wir fertigen e.max an, bevorzugen aber für die meisten Patienten monolithisches Zirkonoxid. Wir wählen e.max für Patienten, die weichere Kost essen und keine Vorschubgewohnheit haben, das heißt, die den Unterkiefer nicht nach vorn schieben und damit die Frontzähne belasten. Bei Patienten, die die Zähne zusammenpressen oder knirschen, bevorzugen wir Zirkonoxid. Bei e.max-Veneers tragen wir etwa 0,5 mm der Zahnoberfläche ab, weniger als 1 mm.
+E.max ist eine Glaskeramik. Sie liefert ein hervorragendes ästhetisches Ergebnis; Zirkonoxid ist härter. Wir fertigen e.max an, bevorzugen aber für die meisten Patienten monolithisches Zirkonoxid. Wir wählen e.max für Patienten, die weichere Kost essen und keine Vorschubgewohnheit haben, das heißt, die den Unterkiefer nicht nach vorn schieben und damit die Frontzähne belasten. Bei Patienten, die die Zähne zusammenpressen oder knirschen, bevorzugen wir Zirkonoxid. Bei e.max-Veneers tragen wir etwa 0,5 mm der Zahnoberfläche ab, weniger als 1 mm.
 
 **Das Wichtigste in Kürze**
 
-- E.max: eine Glaskeramik mit hervorragender Ästhetik, aber spröder; sie kann brechen.
+- E.max: eine Glaskeramik mit hervorragender Ästhetik; nicht so hart wie Zirkonoxid.
 - Zirkonoxid: hart und haltbar.
 - E.max passt zu Patienten, die weichere Kost essen und keine Vorschubgewohnheit haben.
 - Pressen oder Knirschen: Wir bevorzugen Zirkonoxid.
@@ -33,11 +33,11 @@ E.max ist eine Glaskeramik. Sie liefert ein hervorragendes ästhetisches Ergebni
 
 ## Was ist e.max?
 
-E.max ist eine Glaskeramik, die für Veneers und Kronen verwendet wird. Ihre Stärke ist ihr Aussehen: Sie liefert ein sehr gutes ästhetisches Ergebnis. Ihre Schwäche ist, dass sie spröder ist als Zirkonoxid und brechen kann. Zirkonoxid dagegen ist hart und haltbar.
+E.max ist eine Glaskeramik, die für Veneers und Kronen verwendet wird. Ihre Stärke ist ihr Aussehen: Sie liefert ein sehr gutes ästhetisches Ergebnis. Zirkonoxid dagegen ist hart und haltbar. Am anfälligsten für Abplatzungen sind geschichtete Keramiken, bei denen Porzellan aufgebaut wird. In einer Übersichtsarbeit von 2026 saßen nach fünf Jahren noch 98,5 % der einteiligen Glaskeramikkronen und 96,8 % der einteiligen Zirkonoxidkronen (Pjetursson et al., International Journal of Prosthodontics, 2026).
 
 ## Für wen sind e.max-Veneers?
 
-Wir wählen e.max für Patienten, die weichere Kost essen und keine Vorschubgewohnheit haben. Eine Vorschubgewohnheit bedeutet, den Unterkiefer nach vorn zu schieben und damit die Frontzähne zu belasten. Diese Gewohnheit und das Beißen harter Nahrung mit den Frontzähnen beanspruchen eine Glaskeramik, die eher bricht.
+Wir wählen e.max für Patienten, die weichere Kost essen und keine Vorschubgewohnheit haben. Eine Vorschubgewohnheit bedeutet, den Unterkiefer nach vorn zu schieben und damit die Frontzähne zu belasten. Diese Gewohnheit und das Beißen harter Nahrung mit den Frontzähnen beanspruchen eine Glaskeramik.
 
 Bei Patienten, die die Zähne zusammenpressen oder knirschen, bevorzugen wir aus demselben Grund Zirkonoxid. Wie wir Pressen erkennen und behandeln, steht in [Knirscherschiene bei Bruxismus](/de/blog/behandlungsentscheidungen/knirscherschiene-bruxismus/).
 

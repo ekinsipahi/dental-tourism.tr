@@ -58,7 +58,7 @@ Birincisi, təsirinin keçməsidir. Təsir getdikdə inyeksiya təkrarlanmalıd�
 
 ## Dişlərinizi qıcayırsınızsa tac və vinirlər
 
-Qıcamaq və qıcırtı material seçərkən vacibdir. E.max şüşə keramikdir, əla görünür, lakin sirkoniumdan daha kövrəkdir. Dişlərini qıcayan və ya qıcıldadan pasiyentlər üçün sirkoniumu üstün tuturuq. Seçimi [e.max vinirlər: onları nə vaxt seçirik və nə vaxt sirkonium daha yaxşıdır](/az/blog/mualice-secimi/emax-vinirler/) yazısında izah edirik. Qıcırtı [diş ətinin çəkilməsində](/az/blog/mualice-secimi/dis-eti-cekilmesi-mualicesi/) də rol oynaya bilər.
+Qıcamaq və qıcırtı material seçərkən vacibdir. E.max şüşə keramikdir, əla görünür, lakin sirkonium daha sərtdir. Dişlərini qıcayan və ya qıcıldadan pasiyentlər üçün sirkoniumu üstün tuturuq. Seçimi [e.max vinirlər: onları nə vaxt seçirik və nə vaxt sirkonium daha yaxşıdır](/az/blog/mualice-secimi/emax-vinirler/) yazısında izah edirik. Qıcırtı [diş ətinin çəkilməsində](/az/blog/mualice-secimi/dis-eti-cekilmesi-mualicesi/) də rol oynaya bilər.
 
 ## Xaricdən gəlirsinizsə
 

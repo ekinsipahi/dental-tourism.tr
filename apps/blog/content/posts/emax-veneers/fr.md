@@ -1,30 +1,30 @@
 ---
 title: "Facettes e.max : quand nous les choisissons, et quand la zircone est préférable"
 slug: facettes-emax
-excerpt: "L’e.max est une vitrocéramique d’excellent rendu esthétique, mais plus fragile que la zircone. Nous la choisissons pour les patients qui mangent des aliments plus mous et ne poussent pas la mâchoire inférieure vers l’avant ; pour ceux qui serrent ou grincent des dents, nous préférons la zircone. Environ 0,5 mm de la surface de la dent est préparé."
+excerpt: "L’e.max est une vitrocéramique d’excellent rendu esthétique ; la zircone est plus dure. Nous la choisissons pour les patients qui mangent des aliments plus mous et ne poussent pas la mâchoire inférieure vers l’avant ; pour ceux qui serrent ou grincent des dents, nous préférons la zircone. Environ 0,5 mm de la surface de la dent est préparé."
 meta_title: "Facettes e.max : quand les choisir plutôt que la zircone"
-meta_description: "Les facettes e.max sont esthétiques mais plus fragiles que la zircone. À qui elles conviennent, qui préférer la zircone, et quelle épaisseur est préparée."
+meta_description: "Les facettes e.max sont très esthétiques ; la zircone est plus dure. À qui l’e.max convient, qui devrait choisir la zircone, et quelle épaisseur est préparée."
 focus_keyword: facettes e.max
 featured_image_alt: "Dr. Dt. Devrim Biriken Sipahi au travail, Istanbul"
 faq:
   - q: "Faites-vous des facettes e.max ?"
     a: "Oui. Nous choisissons l’e.max pour les patients qui mangent des aliments plus mous et n’ont pas d’habitude de propulsion de la mâchoire ; pour la plupart des autres patients, nous préférons la zircone monolithique."
   - q: "Qu’est-ce qui est le plus solide, l’e.max ou la zircone ?"
-    a: "La zircone est plus dure et plus durable. L’e.max est plus fragile et peut se fissurer."
+    a: "La zircone est plus dure et plus durable. Les céramiques les plus exposées aux éclats sont les céramiques stratifiées ; l’e.max monolithique et la zircone monolithique donnent des résultats similaires à cinq ans dans les études."
   - q: "Quelqu’un qui grince des dents peut-il avoir des facettes e.max ?"
     a: "Pour les patients qui serrent ou grincent des dents, nous préférons la zircone."
   - q: "Quelle épaisseur de dent est retirée pour des facettes e.max ?"
     a: "Environ 0,5 mm de la surface de la dent, moins de 1 mm. Les lamelles en composite et le composite collé se font sans tailler les dents."
   - q: "Qu’est-ce qu’une habitude de propulsion de la mâchoire ?"
-    a: "Faire glisser la mâchoire inférieure vers l’avant et solliciter ainsi les dents de devant. Avec le fait de mordre des aliments durs avec les dents de devant, cela sollicite une vitrocéramique, plus sujette à la casse."
+    a: "Faire glisser la mâchoire inférieure vers l’avant et solliciter ainsi les dents de devant. Avec le fait de mordre des aliments durs avec les dents de devant, cela sollicite une vitrocéramique."
 ---
 ## La réponse courte
 
-L’e.max est une vitrocéramique. Elle donne un excellent résultat esthétique, mais elle est plus fragile que la zircone et peut se fissurer. Nous réalisons de l’e.max, mais pour la plupart des patients nous préférons la zircone monolithique. Nous choisissons l’e.max pour les patients qui mangent des aliments plus mous et n’ont pas d’habitude de propulsion de la mâchoire, c’est-à-dire qui ne font pas glisser la mâchoire inférieure vers l’avant en sollicitant les dents de devant. Pour les patients qui serrent ou grincent des dents, nous préférons la zircone. Avec des facettes e.max, nous retirons environ 0,5 mm de la surface de la dent, moins de 1 mm.
+L’e.max est une vitrocéramique. Elle donne un excellent résultat esthétique ; la zircone est plus dure. Nous réalisons de l’e.max, mais pour la plupart des patients nous préférons la zircone monolithique. Nous choisissons l’e.max pour les patients qui mangent des aliments plus mous et n’ont pas d’habitude de propulsion de la mâchoire, c’est-à-dire qui ne font pas glisser la mâchoire inférieure vers l’avant en sollicitant les dents de devant. Pour les patients qui serrent ou grincent des dents, nous préférons la zircone. Avec des facettes e.max, nous retirons environ 0,5 mm de la surface de la dent, moins de 1 mm.
 
 **Points clés**
 
-- E.max : une vitrocéramique d’excellent rendu esthétique, mais plus fragile ; elle peut se fissurer.
+- E.max : une vitrocéramique d’excellent rendu esthétique ; moins dure que la zircone.
 - Zircone : dure et durable.
 - L’e.max convient aux patients qui mangent des aliments plus mous et n’ont pas d’habitude de propulsion de la mâchoire.
 - Serrement ou grincement des dents : nous préférons la zircone.
@@ -33,11 +33,11 @@ L’e.max est une vitrocéramique. Elle donne un excellent résultat esthétique
 
 ## Qu’est-ce que l’e.max ?
 
-L’e.max est une vitrocéramique utilisée pour les facettes et les couronnes. Sa force est son aspect : elle donne un très bon résultat esthétique. Sa faiblesse est d’être plus fragile que la zircone et de pouvoir se fissurer. La zircone, en comparaison, est dure et durable.
+L’e.max est une vitrocéramique utilisée pour les facettes et les couronnes. Sa force est son aspect : elle donne un très bon résultat esthétique. La zircone, en comparaison, est dure et durable. Les céramiques les plus exposées aux éclats sont les céramiques stratifiées, où de la porcelaine est montée par-dessus. Dans une revue de 2026, 98,5 % des couronnes monolithiques en vitrocéramique et 96,8 % des couronnes monolithiques en zircone étaient toujours en place après cinq ans (Pjetursson et al., International Journal of Prosthodontics, 2026).
 
 ## À qui s’adressent les facettes e.max ?
 
-Nous choisissons l’e.max pour les patients qui mangent des aliments plus mous et n’ont pas d’habitude de propulsion de la mâchoire. Une habitude de propulsion consiste à faire glisser la mâchoire inférieure vers l’avant en sollicitant ainsi les dents de devant. Cette habitude, et le fait de mordre des aliments durs avec les dents de devant, sollicitent une vitrocéramique, plus sujette à la casse.
+Nous choisissons l’e.max pour les patients qui mangent des aliments plus mous et n’ont pas d’habitude de propulsion de la mâchoire. Une habitude de propulsion consiste à faire glisser la mâchoire inférieure vers l’avant en sollicitant ainsi les dents de devant. Cette habitude, et le fait de mordre des aliments durs avec les dents de devant, sollicitent une vitrocéramique.
 
 Pour les patients qui serrent ou grincent des dents, nous préférons la zircone pour la même raison. La façon dont nous reconnaissons et traitons le serrement est décrite dans [gouttière de nuit pour le bruxisme](/fr/blog/choix-de-traitement/gouttiere-bruxisme-nuit/).
 

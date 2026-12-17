@@ -1,30 +1,30 @@
 ---
 title: "E.max-fasader: när vi väljer dem, och när zirkonia är bättre"
 slug: emax-fasader
-excerpt: "E.max är en glaskeramik med utmärkt estetik, men den är sprödare än zirkonia. Vi väljer den för patienter som äter mjukare kost och inte skjuter underkäken framåt; för den som biter ihop eller gnisslar tänder föredrar vi zirkonia. Ungefär 0,5 mm av tandytan slipas."
+excerpt: "E.max är en glaskeramik med utmärkt estetik; zirkonia är hårdare. Vi väljer den för patienter som äter mjukare kost och inte skjuter underkäken framåt; för den som biter ihop eller gnisslar tänder föredrar vi zirkonia. Ungefär 0,5 mm av tandytan slipas."
 meta_title: "E.max-fasader: när du ska välja dem framför zirkonia"
-meta_description: "E.max-fasader ser utmärkta ut men är sprödare än zirkonia. Vem de passar, vem som bör välja zirkonia i stället och hur mycket av tanden som slipas."
+meta_description: "E.max-fasader ser utmärkta ut; zirkonia är hårdare. Vem de passar, vem som bör välja zirkonia i stället och hur mycket av tanden som slipas."
 focus_keyword: emax fasader
 featured_image_alt: "Dr. Dt. Devrim Biriken Sipahi i arbete, Istanbul"
 faq:
   - q: "Gör ni e.max-fasader?"
     a: "Ja. Vi väljer e.max för patienter som äter mjukare kost och inte har en protrusiv ovana; för de flesta andra patienter föredrar vi monolitisk zirkonia."
   - q: "Vilket är starkast, e.max eller zirkonia?"
-    a: "Zirkonia är hårdare och mer hållbar. E.max är sprödare och kan spricka."
+    a: "Zirkonia är hårdare och mer hållbar. De keramer som oftast flisar är de skiktade; e.max i ett stycke och zirkonia i ett stycke visar likartade femårsresultat i studier."
   - q: "Kan den som gnisslar tänder få e.max-fasader?"
     a: "För patienter som biter ihop eller gnisslar tänder föredrar vi zirkonia."
   - q: "Hur mycket av tanden tas bort för e.max-fasader?"
     a: "Ungefär 0,5 mm av tandytan, mindre än 1 mm. Kompositlamina och bonding görs utan att tänderna slipas."
   - q: "Vad är en protrusiv ovana?"
-    a: "Att skjuta underkäken framåt och belasta framtänderna med den. Tillsammans med att bita i hård mat med framtänderna belastar det en glaskeramik, som är mer benägen att gå sönder."
+    a: "Att skjuta underkäken framåt och belasta framtänderna med den. Tillsammans med att bita i hård mat med framtänderna belastar det en glaskeramik."
 ---
 ## Det korta svaret
 
-E.max är en glaskeramik. Den ger ett utmärkt estetiskt resultat, men den är sprödare än zirkonia och kan spricka. Vi gör e.max, men för de flesta patienter föredrar vi monolitisk zirkonia. Vi väljer e.max för patienter som äter mjukare kost och inte har en protrusiv ovana, det vill säga som inte skjuter underkäken framåt och belastar framtänderna. För patienter som biter ihop eller gnisslar tänder föredrar vi zirkonia. Med e.max-fasader tar vi bort ungefär 0,5 mm av tandytan, mindre än 1 mm.
+E.max är en glaskeramik. Den ger ett utmärkt estetiskt resultat; zirkonia är hårdare. Vi gör e.max, men för de flesta patienter föredrar vi monolitisk zirkonia. Vi väljer e.max för patienter som äter mjukare kost och inte har en protrusiv ovana, det vill säga som inte skjuter underkäken framåt och belastar framtänderna. För patienter som biter ihop eller gnisslar tänder föredrar vi zirkonia. Med e.max-fasader tar vi bort ungefär 0,5 mm av tandytan, mindre än 1 mm.
 
 **Viktigast att veta**
 
-- E.max: en glaskeramik med utmärkt estetik, men sprödare; den kan spricka.
+- E.max: en glaskeramik med utmärkt estetik; inte lika hård som zirkonia.
 - Zirkonia: hård och hållbar.
 - E.max passar patienter som äter mjukare kost och inte har någon protrusiv ovana.
 - Sammanbitning eller tandgnissling: vi föredrar zirkonia.
@@ -33,11 +33,11 @@ E.max är en glaskeramik. Den ger ett utmärkt estetiskt resultat, men den är s
 
 ## Vad är e.max?
 
-E.max är en glaskeramik som används till fasader och kronor. Dess styrka är utseendet: den ger ett mycket bra estetiskt resultat. Dess svaghet är att den är sprödare än zirkonia och kan spricka. Zirkonia är i jämförelse hård och hållbar.
+E.max är en glaskeramik som används till fasader och kronor. Dess styrka är utseendet: den ger ett mycket bra estetiskt resultat. Zirkonia är i jämförelse hård och hållbar. De keramer som oftast flisar är de skiktade, där porslin byggs upp ovanpå. I en översikt från 2026 satt 98,5 % av glaskeramiska kronor i ett stycke och 96,8 % av zirkoniakronor i ett stycke kvar efter fem år (Pjetursson m.fl., International Journal of Prosthodontics, 2026).
 
 ## Vem är e.max-fasader till för?
 
-Vi väljer e.max för patienter som äter mjukare kost och inte har en protrusiv ovana. En protrusiv ovana innebär att skjuta underkäken framåt och belasta framtänderna med den. Den ovanan, och att bita i hård mat med framtänderna, belastar en glaskeramik, som är mer benägen att gå sönder.
+Vi väljer e.max för patienter som äter mjukare kost och inte har en protrusiv ovana. En protrusiv ovana innebär att skjuta underkäken framåt och belasta framtänderna med den. Den ovanan, och att bita i hård mat med framtänderna, belastar en glaskeramik.
 
 För patienter som biter ihop eller gnisslar tänder föredrar vi zirkonia av samma skäl. Hur vi känner igen och behandlar sammanbitning finns i [bettskena vid bruxism](/sv/blog/behandlingsval/bettskena-vid-bruxism/).
 

@@ -1,30 +1,30 @@
 ---
 title: "E.max-facader: hvornår vi vælger dem, og hvornår zirkonia er bedre"
 slug: emax-facader
-excerpt: "E.max er en glaskeramik med fremragende æstetik, men den er mere skrøbelig end zirkonia. Vi vælger den til patienter, der spiser blødere kost og ikke skyder underkæben frem; til dem, der bider sammen eller skærer tænder, foretrækker vi zirkonia. Omkring 0,5 mm af tandens overflade præpareres."
+excerpt: "E.max er en glaskeramik med fremragende æstetik; zirkonia er hårdere. Vi vælger den til patienter, der spiser blødere kost og ikke skyder underkæben frem; til dem, der bider sammen eller skærer tænder, foretrækker vi zirkonia. Omkring 0,5 mm af tandens overflade præpareres."
 meta_title: "E.max-facader: hvornår du bør vælge dem frem for zirkonia"
-meta_description: "E.max-facader ser fremragende ud, men er mere skrøbelige end zirkonia. Hvem de passer til, hvem der bør vælge zirkonia, og hvor meget der præpareres."
+meta_description: "E.max-facader ser fremragende ud; zirkonia er hårdere. Hvem de passer til, hvem der bør vælge zirkonia, og hvor meget der præpareres."
 focus_keyword: emax facader
 featured_image_alt: "Dr. Dt. Devrim Biriken Sipahi i arbejde, Istanbul"
 faq:
   - q: "Laver I e.max-facader?"
     a: "Ja. Vi vælger e.max til patienter, der spiser blødere kost og ikke har en protrusiv uvane; til de fleste andre patienter foretrækker vi monolitisk zirkonia."
   - q: "Hvad er stærkest, e.max eller zirkonia?"
-    a: "Zirkonia er hårdere og mere holdbar. E.max er mere skrøbelig og kan revne."
+    a: "Zirkonia er hårdere og mere holdbar. De keramer, der oftest får afsplintringer, er de lagdelte; e.max i ét stykke og zirkonia i ét stykke viser ensartede femårsresultater i undersøgelser."
   - q: "Kan en person, der skærer tænder, få e.max-facader?"
     a: "Til patienter, der bider sammen eller skærer tænder, foretrækker vi zirkonia."
   - q: "Hvor meget af tanden fjernes til e.max-facader?"
     a: "Omkring 0,5 mm af tandens overflade, mindre end 1 mm. Kompositlamina og bonding udføres uden at file tænderne."
   - q: "Hvad er en protrusiv uvane?"
-    a: "At skyde underkæben frem og belaste fortænderne med den. Sammen med at bide i hård mad med fortænderne belaster det en glaskeramik, som er mere tilbøjelig til at gå i stykker."
+    a: "At skyde underkæben frem og belaste fortænderne med den. Sammen med at bide i hård mad med fortænderne belaster det en glaskeramik."
 ---
 ## Det korte svar
 
-E.max er en glaskeramik. Den giver et fremragende æstetisk resultat, men den er mere skrøbelig end zirkonia og kan revne. Vi laver e.max, men til de fleste patienter foretrækker vi monolitisk zirkonia. Vi vælger e.max til patienter, der spiser blødere kost og ikke har en protrusiv uvane, altså ikke skyder underkæben frem og belaster fortænderne. Til patienter, der bider sammen eller skærer tænder, foretrækker vi zirkonia. Med e.max-facader fjerner vi omkring 0,5 mm af tandens overflade, mindre end 1 mm.
+E.max er en glaskeramik. Den giver et fremragende æstetisk resultat; zirkonia er hårdere. Vi laver e.max, men til de fleste patienter foretrækker vi monolitisk zirkonia. Vi vælger e.max til patienter, der spiser blødere kost og ikke har en protrusiv uvane, altså ikke skyder underkæben frem og belaster fortænderne. Til patienter, der bider sammen eller skærer tænder, foretrækker vi zirkonia. Med e.max-facader fjerner vi omkring 0,5 mm af tandens overflade, mindre end 1 mm.
 
 **Vigtigste punkter**
 
-- E.max: en glaskeramik med fremragende æstetik, men mere skrøbelig; den kan revne.
+- E.max: en glaskeramik med fremragende æstetik; ikke lige så hård som zirkonia.
 - Zirkonia: hård og holdbar.
 - E.max passer til patienter, der spiser blødere kost og ikke har nogen protrusiv uvane.
 - Sammenbidning eller tænderskæren: vi foretrækker zirkonia.
@@ -33,11 +33,11 @@ E.max er en glaskeramik. Den giver et fremragende æstetisk resultat, men den er
 
 ## Hvad er e.max?
 
-E.max er en glaskeramik, der bruges til facader og kroner. Dens styrke er udseendet: den giver et meget flot æstetisk resultat. Dens svaghed er, at den er mere skrøbelig end zirkonia og kan revne. Zirkonia er til sammenligning hård og holdbar.
+E.max er en glaskeramik, der bruges til facader og kroner. Dens styrke er udseendet: den giver et meget flot æstetisk resultat. Zirkonia er til sammenligning hård og holdbar. De keramer, der oftest får afsplintringer, er de lagdelte, hvor porcelæn er bygget op oven på. I en oversigt fra 2026 sad 98,5 % af glaskeramiske kroner i ét stykke og 96,8 % af zirkoniakroner i ét stykke stadig fast efter fem år (Pjetursson m.fl., International Journal of Prosthodontics, 2026).
 
 ## Hvem er e.max-facader til?
 
-Vi vælger e.max til patienter, der spiser blødere kost og ikke har en protrusiv uvane. En protrusiv uvane betyder at skyde underkæben frem og belaste fortænderne med den. Den uvane, og at bide i hård mad med fortænderne, belaster en glaskeramik, som er mere tilbøjelig til at gå i stykker.
+Vi vælger e.max til patienter, der spiser blødere kost og ikke har en protrusiv uvane. En protrusiv uvane betyder at skyde underkæben frem og belaste fortænderne med den. Den uvane, og at bide i hård mad med fortænderne, belaster en glaskeramik.
 
 Til patienter, der bider sammen eller skærer tænder, foretrækker vi zirkonia af samme grund. Hvordan vi genkender og behandler sammenbidning, står i [bideskinne ved tænderskæren](/da/blog/behandlingsvalg/bideskinne-ved-taenderskaeren/).
 

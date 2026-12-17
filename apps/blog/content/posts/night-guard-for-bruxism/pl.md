@@ -58,7 +58,7 @@ Drugi dotyczy tego, co dzieje się z innymi mięśniami. Gdy mięsień żwacz je
 
 ## Korony i licówki, jeśli zgrzytasz zębami
 
-Zaciskanie i zgrzytanie mają znaczenie przy wyborze materiału. E.max, ceramika szklana, wygląda znakomicie, ale jest bardziej krucha niż cyrkon. U pacjentów, którzy zaciskają zęby lub nimi zgrzytają, wolimy cyrkon. Wybór wyjaśniamy w tekście [licówki e.max: kiedy je wybieramy, a kiedy lepszy jest cyrkon](/pl/blog/decyzje-o-leczeniu/licowki-emax/). Zgrzytanie może też odgrywać rolę w [recesji dziąseł](/pl/blog/decyzje-o-leczeniu/recesja-dziasel-leczenie/).
+Zaciskanie i zgrzytanie mają znaczenie przy wyborze materiału. E.max, ceramika szklana, wygląda znakomicie, ale cyrkon jest twardszy. U pacjentów, którzy zaciskają zęby lub nimi zgrzytają, wolimy cyrkon. Wybór wyjaśniamy w tekście [licówki e.max: kiedy je wybieramy, a kiedy lepszy jest cyrkon](/pl/blog/decyzje-o-leczeniu/licowki-emax/). Zgrzytanie może też odgrywać rolę w [recesji dziąseł](/pl/blog/decyzje-o-leczeniu/recesja-dziasel-leczenie/).
 
 ## Jeśli przyjeżdżasz z zagranicy
 

@@ -58,7 +58,7 @@ La seconde concerne ce qui arrive aux autres muscles. Lorsque le masséter est a
 
 ## Couronnes et facettes si vous grincez des dents
 
-Le serrement et le grincement comptent dans le choix du matériau. L’e.max, une vitrocéramique, offre un excellent rendu mais est plus fragile que la zircone. Pour les patients qui serrent ou grincent des dents, nous préférons la zircone. Nous expliquons ce choix dans [facettes e.max : quand nous les choisissons, et quand la zircone est préférable](/fr/blog/choix-de-traitement/facettes-emax/). Le grincement peut aussi jouer un rôle dans les [gencives qui reculent](/fr/blog/choix-de-traitement/traitement-gencives-qui-reculent/).
+Le serrement et le grincement comptent dans le choix du matériau. L’e.max, une vitrocéramique, offre un excellent rendu, mais la zircone est plus dure. Pour les patients qui serrent ou grincent des dents, nous préférons la zircone. Nous expliquons ce choix dans [facettes e.max : quand nous les choisissons, et quand la zircone est préférable](/fr/blog/choix-de-traitement/facettes-emax/). Le grincement peut aussi jouer un rôle dans les [gencives qui reculent](/fr/blog/choix-de-traitement/traitement-gencives-qui-reculent/).
 
 ## Si vous venez de l’étranger
 

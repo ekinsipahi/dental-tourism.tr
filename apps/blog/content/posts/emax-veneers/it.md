@@ -1,30 +1,30 @@
 ---
 title: "Faccette e.max: quando le scegliamo e quando è meglio la zirconia"
 slug: faccette-emax
-excerpt: "L’e.max è una ceramica vetrosa dall’estetica eccellente, ma più fragile della zirconia. La scegliamo per i pazienti che mangiano cibi più morbidi e non spingono in avanti la mandibola; per chi serra o digrigna i denti preferiamo la zirconia. Si prepara circa 0,5 mm della superficie del dente."
+excerpt: "L’e.max è una ceramica vetrosa dall’estetica eccellente; la zirconia è più dura. La scegliamo per i pazienti che mangiano cibi più morbidi e non spingono in avanti la mandibola; per chi serra o digrigna i denti preferiamo la zirconia. Si prepara circa 0,5 mm della superficie del dente."
 meta_title: "Faccette e.max: quando sceglierle rispetto alla zirconia"
-meta_description: "Le faccette e.max sono estetiche ma più fragili della zirconia. A chi sono adatte, chi dovrebbe preferire la zirconia e quanto dente si prepara."
+meta_description: "Le faccette e.max sono molto estetiche; la zirconia è più dura. A chi è adatto l’e.max, chi dovrebbe preferire la zirconia e quanto dente si prepara."
 focus_keyword: faccette e.max
 featured_image_alt: "Dr. Dt. Devrim Biriken Sipahi al lavoro, Istanbul"
 faq:
   - q: "Realizzate faccette e.max?"
     a: "Sì. Scegliamo l’e.max per i pazienti che mangiano cibi più morbidi e non hanno l’abitudine di spingere in avanti la mandibola; per la maggior parte degli altri pazienti preferiamo la zirconia monolitica."
   - q: "Che cosa è più resistente, l’e.max o la zirconia?"
-    a: "La zirconia è più dura e più durevole. L’e.max è più fragile e può incrinarsi."
+    a: "La zirconia è più dura e più durevole. Le ceramiche più soggette a scheggiarsi sono quelle stratificate; l’e.max monolitico e la zirconia monolitica mostrano negli studi risultati simili a cinque anni."
   - q: "Chi digrigna i denti può avere faccette e.max?"
     a: "Per i pazienti che serrano o digrignano i denti preferiamo la zirconia."
   - q: "Quanto dente viene asportato per le faccette e.max?"
     a: "Circa 0,5 mm della superficie del dente, meno di 1 mm. Le lamine in composito e il bonding si fanno senza limare i denti."
   - q: "Che cos’è l’abitudine di spingere in avanti la mandibola?"
-    a: "Far scivolare in avanti la mandibola e caricare così i denti anteriori. Insieme al mordere cibi duri con i denti anteriori, mette sotto sforzo una ceramica vetrosa, più soggetta a rompersi."
+    a: "Far scivolare in avanti la mandibola e caricare così i denti anteriori. Insieme al mordere cibi duri con i denti anteriori, mette sotto sforzo una ceramica vetrosa."
 ---
 ## La risposta breve
 
-L’e.max è una ceramica vetrosa. Dà un risultato estetico eccellente, ma è più fragile della zirconia e può incrinarsi. Realizziamo l’e.max, ma per la maggior parte dei pazienti preferiamo la zirconia monolitica. Scegliamo l’e.max per i pazienti che mangiano cibi più morbidi e non hanno l’abitudine di spingere in avanti la mandibola, cioè che non fanno scivolare in avanti la mandibola caricando i denti anteriori. Per i pazienti che serrano o digrignano i denti preferiamo la zirconia. Con le faccette e.max asportiamo circa 0,5 mm della superficie del dente, meno di 1 mm.
+L’e.max è una ceramica vetrosa. Dà un risultato estetico eccellente; la zirconia è più dura. Realizziamo l’e.max, ma per la maggior parte dei pazienti preferiamo la zirconia monolitica. Scegliamo l’e.max per i pazienti che mangiano cibi più morbidi e non hanno l’abitudine di spingere in avanti la mandibola, cioè che non fanno scivolare in avanti la mandibola caricando i denti anteriori. Per i pazienti che serrano o digrignano i denti preferiamo la zirconia. Con le faccette e.max asportiamo circa 0,5 mm della superficie del dente, meno di 1 mm.
 
 **Punti chiave**
 
-- E.max: una ceramica vetrosa dall’estetica eccellente, ma più fragile; può incrinarsi.
+- E.max: una ceramica vetrosa dall’estetica eccellente; non dura come la zirconia.
 - Zirconia: dura e durevole.
 - L’e.max è adatto ai pazienti che mangiano cibi più morbidi e non hanno l’abitudine di spingere in avanti la mandibola.
 - Serramento o digrignamento: preferiamo la zirconia.
@@ -33,11 +33,11 @@ L’e.max è una ceramica vetrosa. Dà un risultato estetico eccellente, ma è p
 
 ## Che cos’è l’e.max?
 
-L’e.max è una ceramica vetrosa usata per faccette e corone. Il suo punto di forza è l’aspetto: dà un ottimo risultato estetico. Il suo punto debole è che è più fragile della zirconia e può incrinarsi. La zirconia, al confronto, è dura e durevole.
+L’e.max è una ceramica vetrosa usata per faccette e corone. Il suo punto di forza è l’aspetto: dà un ottimo risultato estetico. La zirconia, al confronto, è dura e durevole. Le ceramiche più soggette a scheggiarsi sono quelle stratificate, con porcellana costruita sopra. In una revisione del 2026, dopo cinque anni erano ancora in sede il 98,5 % delle corone monolitiche in ceramica vetrosa e il 96,8 % delle corone monolitiche in zirconia (Pjetursson et al., International Journal of Prosthodontics, 2026).
 
 ## A chi sono adatte le faccette e.max?
 
-Scegliamo l’e.max per i pazienti che mangiano cibi più morbidi e non hanno l’abitudine di spingere in avanti la mandibola. Questa abitudine consiste nel far scivolare in avanti la mandibola caricando così i denti anteriori. Tale abitudine, e il mordere cibi duri con i denti anteriori, mettono sotto sforzo una ceramica vetrosa, più soggetta a rompersi.
+Scegliamo l’e.max per i pazienti che mangiano cibi più morbidi e non hanno l’abitudine di spingere in avanti la mandibola. Questa abitudine consiste nel far scivolare in avanti la mandibola caricando così i denti anteriori. Tale abitudine, e il mordere cibi duri con i denti anteriori, mettono sotto sforzo una ceramica vetrosa.
 
 Per i pazienti che serrano o digrignano i denti preferiamo la zirconia per lo stesso motivo. Come riconosciamo e trattiamo il serramento è spiegato in [bite notturno per il bruxismo](/it/blog/scelte-di-trattamento/bite-notturno-bruxismo/).
 

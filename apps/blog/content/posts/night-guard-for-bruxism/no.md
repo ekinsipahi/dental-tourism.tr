@@ -58,7 +58,7 @@ Den andre er hva som skjer med de andre musklene. Når masseter svekkes, kan de 
 
 ## Kroner og fasetter hvis du gnisser tenner
 
-Sammenbiting og gnissing har betydning når man velger materiale. E.max, en glasskeramikk, ser utmerket ut, men er sprøere enn zirkonia. For pasienter som biter sammen eller gnisser tenner foretrekker vi zirkonia. Vi forklarer valget i [e.max-fasetter: når vi velger dem, og når zirkonia er bedre](/no/blog/behandlingsvalg/emax-fasetter-eller-zirkonia/). Gnissing kan også spille inn i [tannkjøtt som trekker seg tilbake](/no/blog/behandlingsvalg/tannkjott-som-trekker-seg-tilbake/).
+Sammenbiting og gnissing har betydning når man velger materiale. E.max, en glasskeramikk, ser utmerket ut, men zirkonia er hardere. For pasienter som biter sammen eller gnisser tenner foretrekker vi zirkonia. Vi forklarer valget i [e.max-fasetter: når vi velger dem, og når zirkonia er bedre](/no/blog/behandlingsvalg/emax-fasetter-eller-zirkonia/). Gnissing kan også spille inn i [tannkjøtt som trekker seg tilbake](/no/blog/behandlingsvalg/tannkjott-som-trekker-seg-tilbake/).
 
 ## Hvis du kommer fra utlandet
 
